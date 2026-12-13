@@ -136,10 +136,10 @@ c:r`$t=3$ 이면 $x=3,\,-1$ 로 실근 ✓`,k:r`치환한 뒤 어느 이차방�
 450:{h:r`$x^2+x$ 를 치환해요. 두 허근은 서로 켤레예요.`,
 p:r`$(x^2+x-1)(x^2+x+3)-5=0$ 의 서로 다른 두 허근 $\alpha,\ \beta$
 구하는 것: $\alpha\overline{\alpha}+\beta\overline{\beta}$`,
-d:r`① $x^2+x=X$ ② 허근이 나오는 식 ③ $\overline{\alpha}=\beta$ 이용`,
-s:r`$x^2+x=X$ 로 놓으면
-$$(X-1)(X+3)-5=0$$
-$$(X+4)(X-2)=0$$
+d:r`① $x^2+x=t$ ② 허근이 나오는 식 ③ $\overline{\alpha}=\beta$ 이용`,
+s:r`$x^2+x=t$ 로 놓으면
+$$(t-1)(t+3)-5=0$$
+$$(t+4)(t-2)=0$$
 허근은 $x^2+x+4=0$ 의 근이므로
 $$\alpha\beta=4,\quad\overline{\alpha}=\beta,\ \overline{\beta}=\alpha$$
 $$\therefore\ \alpha\overline{\alpha}+\beta\overline{\beta}=2\alpha\beta=8$$`,
@@ -149,9 +149,9 @@ p:r`$(x-2)(x-3)(x+5)(x+6)+12=0$
 구하는 것: 모든 실근의 곱`,
 d:r`① $(x-2)(x+5)$ 와 $(x-3)(x+6)$ 짝짓기 ② $x^2+3x$ 치환 ③ 근의 곱`,
 s:r`$$(x^2+3x-10)(x^2+3x-18)+12=0$$
-$x^2+3x=X$ 로 놓으면
-$$X^2-28X+192=0$$
-$$(X-12)(X-16)=0$$
+$x^2+3x=t$ 로 놓으면
+$$t^2-28t+192=0$$
+$$(t-12)(t-16)=0$$
 $x^2+3x-12=0$, $x^2+3x-16=0$ 은 모두 실근을 가지므로
 $$(-12)\times(-16)=192$$`,
 c:r`두 방정식의 판별식 $57>0,\ 73>0$ ✓`,k:r`$-2+5=-3+6$ 이 되도록 짝짓는다.`,a:r`⑤ $192$`},
@@ -161,18 +161,18 @@ p:r`$(x^2-4x+3)(x^2-6x+8)=120$ 의 한 허근 $\omega$
 d:r`① 일차식 4개로 분해 ② $x^2-5x$ 치환 ③ 허근이 나오는 식`,
 s:r`$$(x-1)(x-3)(x-2)(x-4)=120$$
 $$(x^2-5x+4)(x^2-5x+6)=120$$
-$x^2-5x=X$ 로 놓으면
-$$X^2+10X-96=0$$
-$$(X+16)(X-6)=0$$
+$x^2-5x=t$ 로 놓으면
+$$t^2+10t-96=0$$
+$$(t+16)(t-6)=0$$
 허근은 $x^2-5x+16=0$ 의 근이므로
 $$\therefore\ \omega^2-5\omega=-16$$`,
-c:r`$x^2-5x+16=0$ 의 판별식 $-39<0$ ✓`,k:r`구하는 식이 $X$ 와 같으면 근을 직접 구하지 않아도 된다.`,a:r`① $-16$`},
-453:{h:r`$x^2=X$ 로 치환해요.`,
+c:r`$x^2-5x+16=0$ 의 판별식 $-39<0$ ✓`,k:r`구하는 식이 $t$ 와 같으면 근을 직접 구하지 않아도 된다.`,a:r`① $-16$`},
+453:{h:r`$x^2=t$ 로 치환해요.`,
 p:r`$x^4-17x^2+16=0$ 의 네 근 $\alpha,\ \beta,\ \gamma,\ \delta$
 구하는 것: $|\alpha|+|\beta|+|\gamma|+|\delta|$`,
-d:r`① $x^2=X$ ② 인수분해 ③ 절댓값의 합`,
-s:r`$x^2=X$ 로 놓으면
-$$(X-1)(X-16)=0$$
+d:r`① $x^2=t$ ② 인수분해 ③ 절댓값의 합`,
+s:r`$x^2=t$ 로 놓으면
+$$(t-1)(t-16)=0$$
 $$x=\pm1,\ \pm4$$
 $$\therefore\ 1+1+4+4=10$$`,
 c:r`$256-272+16=0$ ✓`,k:r`복이차식은 $x^2$ 치환이 기본이다.`,a:r`④ $10$`},
@@ -618,18 +618,18 @@ p:r`가로가 $16$ 인 직사각형을 대각선으로 접기
 세로는 자연수
 구하는 것: 세로의 길이`,
 d:r`① 세로를 $x$ 로 놓기 ② 직각삼각형의 세 변 ③ 피타고라스`,
-s:r`@F세로를 $x$ 라 하면 색칠한 직각삼각형의 한 변 $\mathrm{PD}=x$
+s:r`@F세로를 $x$ 라 하면 색칠한 직각삼각형의 한 변 $\overline{\mathrm{PD}}=x$
 넓이가 $24$ 이므로
-$$\mathrm{PQ}=\dfrac{48}{x}$$
-접은 도형이라 $\mathrm{QB}=\mathrm{QD}$ 이고
-$$\mathrm{QD}=16-\dfrac{48}{x}$$
+$$\overline{\mathrm{PQ}}=\dfrac{48}{x}$$
+접은 도형이라 $\overline{\mathrm{QB}}=\overline{\mathrm{QD}}$ 이고
+$$\overline{\mathrm{QD}}=16-\dfrac{48}{x}$$
 직각삼각형 $\mathrm{PQD}$ 에서
 $$\left(16-\dfrac{48}{x}\right)^2=\left(\dfrac{48}{x}\right)^2+x^2$$
 $$x^3-256x+1536=0$$
 $$(x-8)(x^2+8x-192)=0$$
 $x$ 는 자연수이므로 $x=8$`,
-f:{pts:{A:[0,8],B:[0,0],C:[16,0],D:[16,8],Q:[6,8],P:[9.6,12.8]},lines:[["A","B"],["B","C"],["C","D"],["D","A"],["B","D"],["B","P"],["P","D"]],fill:["P","Q","D"],right:[["Q","P","D"]],len:[["B","C","16"]]},
-c:r`$\mathrm{PQ}=6,\ \mathrm{PD}=8,\ \mathrm{QD}=10$ ✓`,k:r`접기 문제는 합동인 변을 먼저 표시한다.`,a:r`$8$`},
+f:{pts:{A:[0,8],B:[0,0],C:[16,0],D:[16,8],Q:[6,8],P:[9.6,12.8]},lines:[["A","B"],["B","C"],["C","D"],["D","A"],["B","D"],["B","P"],["P","D"]],fill:["P","Q","D"],right:[["Q","P","D"]],len:[["B","C","16"],["P","D","x"],["P","Q","\\dfrac{48}{x}"]]},
+c:r`$\overline{\mathrm{PQ}}=6,\ \overline{\mathrm{PD}}=8,\ \overline{\mathrm{QD}}=10$ ✓`,k:r`접기 문제는 합동인 변을 먼저 표시한다.`,a:r`$8$`},
 491:{h:r`A의 물의 부피와 B에 담긴 물의 부피가 같아요.`,
 p:r`A: 밑면 반지름 $4$ 높이 $16$ (물이 가득)
 B: 밑면 반지름과 높이가 모두 $x$
@@ -1293,13 +1293,14 @@ s:r`$$(|x|-1)(|x|-4)\le0$$
 $$1\le|x|\le4$$
 정수는 $\pm1,\pm2,\pm3,\pm4$ 의 $8$개`,
 c:r`$x=0$: $4\le0$ 거짓 ✓`,k:r`$|x|$ 를 한 문자로`,a:r`$8$`},
-553:{h:r`$[x]$ 를 한 문자로 놓아요.`,
+553:{h:r`$[x]=t$ 로 놓아요. $t$ 는 정수예요.`,
 p:r`$[x]^2+[x]-6<0$ 의 해가 $a\le x<b$
 구하는 것: $ab$`,
-d:r`① 인수분해 ② 정수 ③ $x$ 범위`,
-s:r`$$([x]+3)([x]-2)<0$$
-$$-3<[x]<2$$
-$$[x]=-2,-1,0,1$$
+d:r`① $[x]=t$ 인수분해 ② 정수 $t$ ③ $x$ 범위`,
+s:r`$[x]=t$ 로 놓으면
+$$(t+3)(t-2)<0$$
+$$-3<t<2$$
+$$t=-2,-1,0,1$$
 $$-2\le x<2$$
 $$\therefore\ ab=-4$$`,
 c:r`$x=2$: $4+2-6=0$ 이라 제외 ✓`,k:r`$[x]=n$ → $n\le x<n+1$`,a:r`③ $-4$`},
@@ -1576,11 +1577,20 @@ $|x-4|\le1$ 에서 $f(x)\le g(x)$ 가 항상 성립
 d:r`① 식 정리 ② $a$ 의 부호로 나누기 ③ 범위`,
 s:r`$$g(x)-f(x)=2(x-3a)(x+a)\ge0$$
 이 $3\le x\le5$ 에서 성립해야 한다.
-$a>0$: $3a\le3$ 에서 $0<a\le1$
-$a=0$: 성립
-$a<0$: $-a\le3$ 에서 $-3\le a<0$
+(ⅰ) $a>0$
+$3a\le3$ 에서 $0<a\le1$
+@G
+(ⅱ) $a=0$
+$2x^2\ge0$ 이므로 성립
+@G
+(ⅲ) $a<0$
+$-a\le3$ 에서 $-3\le a<0$
+@G
 $$-3\le a\le1$$
 $$\therefore\ \alpha+\beta=-2$$`,
+g:[{h:"x",v:"y",x:[-1.8,5.6],c:[[x=>(x-(2.0))*(x+(0.6666666666666666)),3,5]],dash:x=>(x-(2.0))*(x+(0.6666666666666666)),xl:[[3,"3",3.6666666666666665],[5,"5",17.0],[2.0,"3a",0],[-0.6666666666666666,"-a",0]],pt:[]},
+{h:"x",v:"y",x:[-3,5.6],c:[[x=>(x-(0))*(x+(0)),3,5]],dash:x=>(x-(0))*(x+(0)),xl:[[3,"3",9],[5,"5",25]],pt:[]},
+{h:"x",v:"y",x:[-7,6],c:[[x=>(x-(-6))*(x+(-2)),3,5]],dash:x=>(x-(-6))*(x+(-2)),xl:[[3,"3",9],[5,"5",33],[-6,"3a",0],[2,"-a",0]],pt:[]}],
 c:r`$a=1$: $(x-3)(x+1)\ge0$ ✓`,k:r`두 근의 크기는 $a$ 의 부호에 따라 바뀐다.`,a:r`① $-2$`},
 581:{h:r`각각 풀고 겹치는 부분`,
 p:r`$\begin{cases}2x+1<x-2\\x^2+7x-8<0\end{cases}$ 의 해 $\alpha<x<\beta$
@@ -1894,6 +1904,7 @@ const path=(p,st)=>`<path d="M${p.map(q=>X(q[0])+" "+Y(q[1])).join("L")}" fill="
 let L="",o=`<svg viewBox="0 0 360 250" role="img" aria-label="그래프"><path d="M358 ${Y(0)}l-11 -5v10zM${X(0)} 1l-5 11h10z" fill="var(--sub)"/><path d="M10 ${Y(0)}H350M${X(0)} 6V240" stroke="var(--sub)" fill="none"/>`;
 const ax=(x,y,t)=>L+=`<span class="ax" style="left:${x/3.6}%;top:${y/2.5}%">${katex.renderToString(t)}</span>`;ax(352,Y(0)-11,g.h);ax(X(0)+13,9,g.v);ax(X(0)+(g.or?10:-9),Y(0)+10,"\\mathrm{O}");if(g.dash){const p=[];for(let i=0;i<=80;i++){const x=xs[0]+(xs[1]-xs[0])*i/80,y=g.dash(x);p.push([x,y])}o+=path(p,'stroke="var(--sub)" stroke-dasharray="3 4"')}
 f.forEach(p=>o+=path(p,'stroke="var(--main)" stroke-width="3"'));if(g.k){o+=`<path d="M20 ${Y(g.k[0])}H340" stroke="#d9772b" stroke-width="2"/>`;ax(326,Y(g.k[0])-11,g.k[1])}
+for(const [x,t,y] of (g.xl||[])){const a=X(x),z=Y(0),up=y<0;o+=`<path d="M${a} ${z}V${Y(y)}" stroke="var(--sub)" stroke-dasharray="4 3"/><path d="M${a} ${z-4}v8" stroke="var(--ink)"/>`;L+=`<span class="lb" style="left:${a/3.6}%;top:${z/2.5}%;transform:translate(-50%,${up?"calc(-100% - 6px)":"6px"})">${katex.renderToString(t)}</span>`}
 g.pt.forEach(([x,y,t,open],i)=>{const a=X(x),b=Y(y),end=a>270?"end":a<90?"start":"middle";o+=`<path d="M${a} ${Y(0)}V${b}" stroke="var(--sub)" stroke-dasharray="4 3"/><circle cx="${a}" cy="${b}" r="4" stroke="var(--main)" stroke-width="2" fill="${open?"var(--card)":"var(--main)"}"/>`;if(t)L+=`<span class="lb" style="left:${a/3.6}%;top:${b/2.5}%;transform:translate(${x===0?"calc(-100% - 8px),-50%":(a>270?"-90%":a<90?"-10%":"-50%")+","+(y<=0?"8px":"calc(-100% - 6px)")})">${katex.renderToString(t,{throwOnError:false})}</span>`});
 return `<div class="gw">${o}</svg>${L}</div>`}
 function fig(g){const P=Object.values(g.pts),xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),x0=Math.min(...xs),y1=Math.max(...ys),u=Math.min(290/(Math.max(...xs)-x0),200/(y1-Math.min(...ys))),H=(y1-Math.min(...ys))*u+90;
@@ -1927,9 +1938,17 @@ const w=x=>{const e=line();draw(e,x);const v=wide(e);e.remove();return v};
 let parts=cut(a.textContent,REL).flatMap((p,i)=>w(p)>W-(i?0:40)?cut(p,ADD):[p]),cur="",rows=[];
 parts.forEach(p=>{if(cur&&w(cur+p)>W-(rows.length?0:40)){rows.push(cur);cur=p}else cur+=p});rows.push(cur);
 rows.forEach((x,i)=>{if(i)box.append(document.createElement("br"));const e=line();draw(e,x);const v=wide(e);if(v>W)e.style.fontSize=(W/v*.98)+"em"});old.remove()})}
+/* 화살표가 줄 끝에 혼자 남지 않게 뒤의 짧은 수식과 묶기 */
+function glue(d){const W=d.clientWidth;d.querySelectorAll(".katex").forEach(k=>{const m=k.previousSibling?k:k.parentElement,t=m.previousSibling;if(!t||t.nodeType!==3||!/→\u00a0$/.test(t.data)||k.getBoundingClientRect().width>W-60)return;
+const w=document.createElement("span");w.style.whiteSpace="nowrap";t.data=t.data.slice(0,-2);w.append("→\u00a0");m.before(w);w.append(m)})}
+/* 콤마 뒤 줄바꿈 (좌표·괄호 안 콤마는 그대로) */
+function parts(m){if(/\\begin/.test(m))return[m];const o=[];let d=0,last=0;const tk=/\\left|\\right|,(?:\\qquad|\\quad|\\[ ;,]| )+|\\\{|\\\}|\\[a-zA-Z]+|\\[\s\S]|[\s\S]/g;let x;while((x=tk.exec(m))){const t=x[0];
+if(t==="{"||t==="("||t==="["||t==="\\{"||t==="\\left")d++;else if(t==="}"||t===")"||t==="]"||t==="\\}"||t==="\\right")d--;else if(t[0]===","&&t.length>1&&d<=0){o.push(m.slice(last,x.index));last=x.index+t.length}}
+o.push(m.slice(last));return o.every(v=>/[=<>]|\\(le|ge|ne|neq|leq|geq)(?![a-z])/.test(v))?o:[m]}
+function br(text){return text.split(/(\$\$[^$]*\$\$|\$[^$]*\$)/).map((t,i)=>{if(!(i%2))return t.replace(/,[ \t]+/g,"\n").replace(/,$/,"\n");const q=t.startsWith("$$")?"$$":"$";return parts(t.slice(q.length,-q.length)).map(v=>q+v+q).join("\n")}).join("")}
 function box(title,color,text,g,F){const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
-d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").split("$").map((t,i)=>i%2?t:t.replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/(?<![\n \t])[ \t]*→[ \t]*/g,"\n→ ")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace("@G",g?graph(g):"").replace("@F",F?fig(F):"");
-$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});fit(d);document.fonts&&document.fonts.ready.then(()=>fit(d))}
+let gi=0;d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").split("$").map((t,i)=>i%2?t:t.replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/[ \t]*→[ \t]*/g," →\u00a0")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace(/@G/g,()=>g?graph([].concat(g)[gi++]):"").replace("@F",F?fig(F):"");
+$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});glue(d);fit(d);document.fonts&&document.fonts.ready.then(()=>fit(d))}
 let cur=null;
 function place(n){const nav=$("nav"),out=$("out"),bs=[...nav.children].filter(x=>x!==out),cols=getComputedStyle(nav).gridTemplateColumns.split(" ").length,i=bs.findIndex(b=>b.textContent==n),e=Math.min(bs.length-1,Math.floor(i/cols)*cols+cols-1);bs[e].after(out);return bs[i]}
 function show(n){const q=Q[n];cur=n;$("out").classList.toggle("hw",true);for(const b of $("nav").children)b.setAttribute("aria-pressed",b.textContent==n);const pb=place(n);setTimeout(()=>{try{pb.scrollIntoView({block:"start",behavior:"smooth"})}catch(e){}},50);
@@ -1937,7 +1956,7 @@ $("out").textContent="";T0=Date.now();log("문제열기",n);
 const nx=(label,fn)=>{const b=document.createElement("button");b.id="full";b.textContent=label;b.onclick=()=>{b.remove();fn()};$("out").append(b)};
 nx("❓ 힌트 보기",()=>{log("힌트_"+Math.round((Date.now()-T0)/1000)+"초",n);box("❓ 힌트","#c99520",q.h);
 nx("👉 이렇게 풀자 보기",()=>{log("이렇게풀자_"+Math.round((Date.now()-T0)/1000)+"초",n);box("📖 문제 읽기","#6b7f99",q.p.split("$").map((t,i)=>i%2?t:t.replace(/,[ \t]*/g,"\n")).join("$"));box("👉 이렇게 풀자","#3b82c4",q.d.replace(/\s*([①②③])/g,"\n$1").trim());
-nx("📖 전체 해설 보기",()=>{log("전체풀이_"+Math.round((Date.now()-T0)/1000)+"초",n);box("✏️ 이슬샘 풀이","#3f9a63",q.s,q.g,q.f);box("🔍 맞는지 확인!","#8a8f8e",q.c);box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",q.k);box("✅ 정답","#cc5a52",q.a);fb(n)})})})}
+nx("📖 전체 해설 보기",()=>{log("전체풀이_"+Math.round((Date.now()-T0)/1000)+"초",n);box("✏️ 이슬샘 풀이","#3f9a63",br(q.s),q.g,q.f);box("🔍 맞는지 확인!","#8a8f8e",br(q.c));box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",br(q.k));box("✅ 정답","#cc5a52",q.a);fb(n)})})})}
 for(const n in Q){const b=document.createElement("button");b.textContent=n;b.onclick=()=>{if(cur==n){cur=null;$("out").textContent="";b.setAttribute("aria-pressed",false)}else show(n)};$("nav").insertBefore(b,$("out"))}
 document.fonts.load("19px Nalgae","가").finally(()=>{try{me=JSON.parse(localStorage.getItem("iseul_me")||"null")}catch(e){me=null}me&&me.n&&ROSTER[me.c]?start():gate()});
 </script></body></html>
