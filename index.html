@@ -1,0 +1,1943 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><title>이슬샘 문제 해설집 (A반 공수1 정규수업)</title>
+<meta name="claude:search" content="문제 번호를 누르면 미리 만들어 둔 수학 풀이를 보여주는 해설 페이지. 여러가지 방정식과 부등식 단원이며 힌트 보기와 그래프가 있다.">
+<meta property="og:type" content="website"><meta property="og:title" content="이슬샘 문제 해설집 (A반 공수1 정규수업)"><meta property="og:description" content="이슬샘 수업 친구들의 과제를 돕는 해설집이에요. 충분히 고민한 뒤 막힐 때만 열어 보세요!"><meta property="og:image" content="https://yisrisri.github.io/hae-m3p9d/iseul-character.png"><meta property="og:url" content="https://yisrisri.github.io/hae-m3p9d/">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+:root{--bg:#f4f7f6;--card:#fff;--ink:#17211f;--sub:#5b6b68;--main:#0f6e64;--line:#cfdedb}
+@media (prefers-color-scheme:dark){:root{--bg:#101716;--card:#19221f;--ink:#e8f0ee;--sub:#a3b5b1;--main:#3fb5a6;--line:#2e3f3b}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.8 system-ui,sans-serif;word-break:keep-all}
+main{max-width:640px;margin:0 auto;padding:14px}
+header{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b5a52,#1a9b8c);color:#fff;border-radius:18px;padding:18px 108px 16px 18px;min-height:128px;margin:2px 0 10px;box-shadow:0 4px 14px rgba(15,110,100,.25)}
+header::after{content:"y = ax² + bx + c";position:absolute;left:14px;bottom:-4px;font:italic 700 26px/1 KaTeX_Main,serif;color:#fff;opacity:.13;white-space:nowrap;pointer-events:none}
+.tag{display:inline-block;font-size:12px;background:rgba(255,255,255,.2);border-radius:20px;padding:0 10px;line-height:1.7}
+.ch{position:absolute;right:8px;bottom:0;height:116px;width:auto;filter:drop-shadow(0 2px 4px rgba(0,0,0,.25))}
+h1{font:400 28px/1.25 Nalgae,system-ui,sans-serif;margin:6px 0 0;letter-spacing:-.5px}
+header .sub{font-size:15px;opacity:.9}
+.chip{display:inline-block;margin-top:10px;font-size:13px;font-weight:700;background:#fff;color:#0b5a52;border-radius:8px;padding:0 10px;line-height:1.8}
+.guide{margin:0 0 4px;font-size:14px;color:var(--sub);line-height:1.6}.guide b{color:var(--main)}.intro{margin:0 0 10px;padding:12px 14px;background:#fff8e6;border:1px solid #f0dca0;border-radius:12px;font-size:14px;line-height:1.7;color:#5a4a1a}.intro b{color:#b8741a}
+footer{text-align:center;color:var(--sub);font-size:13px;margin:18px 0 6px}
+#gate{background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:16px;margin:0 0 10px}
+#gate h2{margin:0 0 4px;font:400 24px Nalgae,system-ui,sans-serif}
+#gate p{margin:4px 0 10px;color:var(--sub);font-size:14px;line-height:1.6}
+#gate .row,#gate .names{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+#gate input{width:100%;box-sizing:border-box;font:inherit;font-size:18px;letter-spacing:4px;text-align:center;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);margin-top:6px}
+#go{width:100%;margin-top:10px;padding:12px;background:var(--main);color:var(--bg);font-weight:700;border:0}
+#go:disabled{opacity:.4}
+#who{font-size:13px;color:var(--sub);margin:0 0 6px}#who a{color:var(--main);cursor:pointer;text-decoration:underline}
+.fb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:6px 0}
+#nav{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:12px 0}#out{grid-column:1/-1;min-width:0}
+button{font:inherit;padding:8px 0;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}
+button[aria-pressed=true]{background:var(--main);color:var(--bg);font-weight:700}
+.s{background:var(--card);border:1.5px solid var(--k);border-radius:12px;padding:8px 10px;margin:0 0 10px}
+.s>b{display:inline-block;background:color-mix(in srgb,var(--k) 18%,transparent);border-radius:6px;padding:0 8px}
+.katex-html{white-space:nowrap}
+.fit .ln{display:inline-block}.fit.mid{display:block;text-align:center;margin:.4em 0}
+.katex-display{overflow-x:auto;overflow-y:hidden;margin:.4em 0;padding:2px 0}
+svg[role=img]{display:block;width:100%;max-width:360px;margin:6px auto;fill:var(--ink);font-size:13px}
+.gw{position:relative;max-width:360px;margin:6px auto}.gw svg{margin:0}.ax{position:absolute;white-space:nowrap;font-size:13px;line-height:1.2;transform:translate(-50%,-50%)}.gw text{font-family:KaTeX_Main,serif;font-size:15px}.lb{position:absolute;white-space:nowrap;font-size:12px;line-height:1.2;background:var(--card);border-radius:4px;padding:0 2px}.lb .katex-display{margin:0}
+#full{width:100%;margin-bottom:10px}
+@font-face{font-family:Nalgae;src:url(nalgae.ttf)}
+.hw .s{font-family:Nalgae,system-ui,sans-serif;font-size:19px;line-height:1.9}
+.hw .katex .hangul_fallback{font-family:Nalgae}
+.hw .s .katex{color:#2747c9}.hw .lb .katex,.hw .ax .katex{color:inherit}
+@media (prefers-color-scheme:dark){.hw .s .katex{color:#9db2ff}.hw .lb .katex,.hw .ax .katex{color:inherit}}
+.hw .s>b{margin-bottom:6px}
+.hw .pt{font-family:Nalgae,system-ui,sans-serif}
+.hw .s .katex{font-size:1em}
+.hw .katex-display>.katex{font-size:1em}
+.hw .lb .katex,.hw .ax .katex{font-size:1.21em}
+</style></head><body><main>
+<header><img class="ch" src="iseul-character.png" alt="이슬샘"><span class="tag">학림수학</span><h1>수학은 이슬샘~!</h1><div class="sub">이슬샘 문제 해설집<br>(A반 공수1 정규수업)</div><span class="chip">여러가지 방정식과 부등식</span></header>
+<section id="gate" hidden></section><div id="app" hidden><div id="who"></div><p class="intro">이 페이지는 이슬샘 수업을 듣는 친구들의 과제를 돕기 위해 만들었어요.<br><b>해설부터 보면 내 실력이 안 늘어요!</b><br>끝까지 고민해 보고, 꼭 막힐 때만<br><b>힌트 → 이렇게 풀자 → 전체 해설</b> 순서로 열어 보세요.😊<br><b>🔒 외부 공유 금지!</b> 우리 반 친구들만 봐요.</p><p class="guide"><b>①</b> 문제 번호 선택 → <b>②</b> 힌트 보기 → <b>③</b> 이렇게 풀자 →<br><b>④</b> 스스로 풀고 전체 해설로 확인</p>
+<div id="nav"><div id="out"></div></div>
+<footer>학림수학 김이슬T · 010-3399-3825</footer></div><iframe name="hf" hidden></iframe>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script>
+const r=String.raw;
+// h:힌트 p:문제읽기 d:설계 s:풀이 g:그래프 c:검산 k:POINT a:답
+const Q={
+443:{h:r`앞의 두 항과 뒤의 두 항을 묶어 인수분해해요.`,
+p:r`$x^3-x^2-4x+4=0$ 의 세 근 중 가장 큰 근 $\alpha$
+가장 작은 근 $\beta$
+구하는 것: $\alpha-\beta$`,
+d:r`① 두 항씩 묶기 ② 인수분해 ③ 가장 큰 근과 작은 근 고르기`,
+s:r`$$x^2(x-1)-4(x-1)=0$$
+$$(x-1)(x+2)(x-2)=0$$
+$$x=-2,\ 1,\ 2$$
+$$\therefore\ \alpha-\beta=2-(-2)=4$$`,
+c:r`$x=-2$: $-8-4+8+4=0$ ✓`,k:r`공통인수가 보이면 조립제법 없이 묶어서 푼다.`,a:r`⑤ $4$`},
+444:{h:r`$x=1$ 을 넣어 보세요.`,
+p:r`$x^3-3x^2-5x+7=0$ 의 세 실근 $\alpha<\beta<\gamma$
+구하는 것: $\alpha+2\beta+\gamma$`,
+d:r`① 근 하나 찾기 ② 조립제법 ③ 크기순으로 놓기`,
+s:r`$x=1$ 이 근이므로
+$$(x-1)(x^2-2x-7)=0$$
+$$x=1,\quad x=1\pm2\sqrt2$$
+크기순으로
+$$\alpha=1-2\sqrt2,\ \beta=1,\ \gamma=1+2\sqrt2$$
+$$\therefore\ \alpha+2\beta+\gamma=4$$`,
+c:r`세 근의 합 $3=-(-3)$ ✓`,k:r`$\alpha+\gamma=2$ 처럼 켤레인 근은 더하면 간단해진다.`,a:r`④ $4$`},
+445:{h:r`좌변을 $(x-\alpha)(x-\beta)(x-\gamma)$ 로 놓고 $x=-3$ 을 넣어요.`,
+p:r`$x^3+2x^2-3x+4=0$ 의 세 근 $\alpha,\ \beta,\ \gamma$
+구하는 것: $(3+\alpha)(3+\beta)(3+\gamma)$`,
+d:r`① 인수분해 꼴로 놓기 ② $x=-3$ 대입 ③ 부호 정리`,
+s:r`$$x^3+2x^2-3x+4=(x-\alpha)(x-\beta)(x-\gamma)$$
+양변에 $x=-3$ 을 대입하면
+$$4=(-3-\alpha)(-3-\beta)(-3-\gamma)$$
+$$4=-(3+\alpha)(3+\beta)(3+\gamma)$$
+$$\therefore\ (3+\alpha)(3+\beta)(3+\gamma)=-4$$`,
+c:r`근과 계수의 관계로 전개해도 $27-18-9-4=-4$ ✓`,k:r`$(k+\alpha)$ 꼴의 곱은 $x=-k$ 를 대입한다.`,a:r`② $-4$`},
+446:{h:r`실근 하나를 먼저 찾으면 허근은 이차방정식의 근이에요.`,
+p:r`$x^3-2x^2+3x-2=0$ 의 두 허근 $\alpha,\ \beta$
+구하는 것: $\alpha^3+\beta^3$`,
+d:r`① 조립제법 ② 이차방정식의 합과 곱 ③ 세제곱의 합`,
+s:r`$$(x-1)(x^2-x+2)=0$$
+두 허근은 $x^2-x+2=0$ 의 근이므로
+$$\alpha+\beta=1,\ \alpha\beta=2$$
+$$\alpha^3+\beta^3=(\alpha+\beta)^3-3\alpha\beta(\alpha+\beta)$$
+$$=1-6=-5$$`,
+c:r`$x^2-x+2=0$ 의 판별식 $-7<0$ 이므로 허근 ✓`,k:r`허근 두 개는 남은 이차식에서 나온다.`,a:r`① $-5$`},
+447:{h:r`$x=1$ 과 $x=-1$ 을 넣어 보세요.`,
+p:r`$x^4-5x^3+5x^2+5x-6=0$ 의 네 실근 중 가장 작은 근 $\alpha$
+가장 큰 근 $\beta$
+구하는 것: $\beta-\alpha$`,
+d:r`① 근 두 개 찾기 ② 조립제법 두 번 ③ 남은 이차식 인수분해`,
+s:r`$x=1,\ x=-1$ 이 근이므로
+$$(x+1)(x-1)(x^2-5x+6)=0$$
+$$(x+1)(x-1)(x-2)(x-3)=0$$
+$$\alpha=-1,\ \beta=3$$
+$$\therefore\ \beta-\alpha=4$$`,
+c:r`네 근의 합 $-1+1+2+3=5$ ✓`,k:r`사차식은 근 두 개를 찾으면 이차식이 남는다.`,a:r`④ $4$`},
+448:{h:r`$x=1$ 과 $x=-3$ 이 근이에요.`,
+p:r`$x^4+2x^3-5x^2-4x+6=0$ 의 네 실근 중 가장 큰 근 $\alpha$
+가장 작은 근 $\beta$
+구하는 것: $\alpha^2+\beta^2$`,
+d:r`① 조립제법 두 번 ② 네 근 구하기 ③ 크기 비교`,
+s:r`$$(x-1)(x+3)(x^2-2)=0$$
+$$x=-3,\ -\sqrt2,\ 1,\ \sqrt2$$
+가장 큰 근 $\alpha=\sqrt2$
+가장 작은 근 $\beta=-3$
+$$\therefore\ \alpha^2+\beta^2=2+9=11$$`,
+c:r`네 근의 곱 $(-3)(1)(-2)=6$ ✓`,k:r`$\sqrt2\approx1.41$ 이므로 $1$ 보다 크다.`,a:r`② $11$`},
+449:{h:r`$x^2-2x$ 를 한 문자로 치환해요.`,
+p:r`$(x^2-2x)^2+2(x^2-2x)-15=0$ 의 서로 다른 두 허근 $\alpha,\ \beta$
+구하는 것: $\alpha^3+\beta^3$`,
+d:r`① $x^2-2x=t$ ② 인수분해 ③ 허근이 나오는 식 고르기`,
+s:r`$x^2-2x=t$ 로 놓으면
+$$t^2+2t-15=0$$
+$$(t+5)(t-3)=0$$
+허근은 $x^2-2x+5=0$ 에서 나오므로
+$$\alpha+\beta=2,\ \alpha\beta=5$$
+$$\alpha^3+\beta^3=2^3-3\cdot5\cdot2=-22$$`,
+c:r`$t=3$ 이면 $x=3,\,-1$ 로 실근 ✓`,k:r`치환한 뒤 어느 이차방정식이 허근인지 판별식으로 확인한다.`,a:r`$-22$`},
+450:{h:r`$x^2+x$ 를 치환해요. 두 허근은 서로 켤레예요.`,
+p:r`$(x^2+x-1)(x^2+x+3)-5=0$ 의 서로 다른 두 허근 $\alpha,\ \beta$
+구하는 것: $\alpha\overline{\alpha}+\beta\overline{\beta}$`,
+d:r`① $x^2+x=X$ ② 허근이 나오는 식 ③ $\overline{\alpha}=\beta$ 이용`,
+s:r`$x^2+x=X$ 로 놓으면
+$$(X-1)(X+3)-5=0$$
+$$(X+4)(X-2)=0$$
+허근은 $x^2+x+4=0$ 의 근이므로
+$$\alpha\beta=4,\quad\overline{\alpha}=\beta,\ \overline{\beta}=\alpha$$
+$$\therefore\ \alpha\overline{\alpha}+\beta\overline{\beta}=2\alpha\beta=8$$`,
+c:r`$\alpha=\dfrac{-1+\sqrt{15}i}{2}$ 이면 $\alpha\overline{\alpha}=\dfrac{1+15}{4}=4$ ✓`,k:r`실수 계수 이차방정식의 두 허근은 서로 켤레이다.`,a:r`⑤ $8$`},
+451:{h:r`상수항의 합이 같아지도록 두 개씩 짝지어요.`,
+p:r`$(x-2)(x-3)(x+5)(x+6)+12=0$
+구하는 것: 모든 실근의 곱`,
+d:r`① $(x-2)(x+5)$ 와 $(x-3)(x+6)$ 짝짓기 ② $x^2+3x$ 치환 ③ 근의 곱`,
+s:r`$$(x^2+3x-10)(x^2+3x-18)+12=0$$
+$x^2+3x=X$ 로 놓으면
+$$X^2-28X+192=0$$
+$$(X-12)(X-16)=0$$
+$x^2+3x-12=0$, $x^2+3x-16=0$ 은 모두 실근을 가지므로
+$$(-12)\times(-16)=192$$`,
+c:r`두 방정식의 판별식 $57>0,\ 73>0$ ✓`,k:r`$-2+5=-3+6$ 이 되도록 짝짓는다.`,a:r`⑤ $192$`},
+452:{h:r`각 괄호를 인수분해한 뒤 다시 짝지어요.`,
+p:r`$(x^2-4x+3)(x^2-6x+8)=120$ 의 한 허근 $\omega$
+구하는 것: $\omega^2-5\omega$`,
+d:r`① 일차식 4개로 분해 ② $x^2-5x$ 치환 ③ 허근이 나오는 식`,
+s:r`$$(x-1)(x-3)(x-2)(x-4)=120$$
+$$(x^2-5x+4)(x^2-5x+6)=120$$
+$x^2-5x=X$ 로 놓으면
+$$X^2+10X-96=0$$
+$$(X+16)(X-6)=0$$
+허근은 $x^2-5x+16=0$ 의 근이므로
+$$\therefore\ \omega^2-5\omega=-16$$`,
+c:r`$x^2-5x+16=0$ 의 판별식 $-39<0$ ✓`,k:r`구하는 식이 $X$ 와 같으면 근을 직접 구하지 않아도 된다.`,a:r`① $-16$`},
+453:{h:r`$x^2=X$ 로 치환해요.`,
+p:r`$x^4-17x^2+16=0$ 의 네 근 $\alpha,\ \beta,\ \gamma,\ \delta$
+구하는 것: $|\alpha|+|\beta|+|\gamma|+|\delta|$`,
+d:r`① $x^2=X$ ② 인수분해 ③ 절댓값의 합`,
+s:r`$x^2=X$ 로 놓으면
+$$(X-1)(X-16)=0$$
+$$x=\pm1,\ \pm4$$
+$$\therefore\ 1+1+4+4=10$$`,
+c:r`$256-272+16=0$ ✓`,k:r`복이차식은 $x^2$ 치환이 기본이다.`,a:r`④ $10$`},
+454:{h:r`$x=3$ 과 $x=-1$ 을 넣어 보세요.`,
+p:r`$x^4-4x^3+6x^2-4x-15=0$ 의 근을 모두 고르기
+ㄱ. $1$
+ㄴ. $2+i$
+ㄷ. $3$
+ㄹ. $1-2i$`,
+d:r`① 조립제법 두 번 ② 남은 이차식 풀기 ③ 보기와 비교`,
+s:r`$$(x-3)(x+1)(x^2-2x+5)=0$$
+$$x=3,\ -1,\ 1\pm2i$$
+따라서 근인 것은 ㄷ, ㄹ 이다.`,
+c:r`네 근의 합 $3-1+2=4$ ✓`,k:r`$(x-1)^4=16$ 으로 보고 풀 수도 있다.`,a:r`⑤ ㄷ, ㄹ`},
+455:{h:r`$x=2$ 와 $x=-1$ 이 근이에요.`,
+p:r`$x^4-3x^3+3x^2+x-6=0$
+구하는 것: 근이 아닌 것`,
+d:r`① 조립제법 두 번 ② 남은 이차식 풀기 ③ 보기와 비교`,
+s:r`$$(x-2)(x+1)(x^2-2x+3)=0$$
+$$x=2,\ -1,\ 1\pm\sqrt2\,i$$
+보기 중 $3$ 은 근이 아니다.`,
+c:r`$x=3$: $81-81+27+3-6=24\ne0$ ✓`,k:r`근이 아닌 것은 대입해서 바로 확인할 수도 있다.`,a:r`② $3$`},
+456:{h:r`$x=1$ 을 대입해 $a$ 부터 구해요.`,
+p:r`$x^3+x^2-8x+a=0$ 의 한 근이 $1$
+($a$는 실수)
+구하는 것: 나머지 두 근의 곱`,
+d:r`① $x=1$ 대입 ② 조립제법 ③ 근과 계수의 관계`,
+s:r`$$1+1-8+a=0\ \Rightarrow\ a=6$$
+$$(x-1)(x^2+2x-6)=0$$
+나머지 두 근은 $x^2+2x-6=0$ 의 근이므로 곱은
+$$-6$$`,
+c:r`세 근의 곱 $1\cdot(-6)=-6=-a$ ✓`,k:r`한 근을 알면 조립제법으로 이차식을 남긴다.`,a:r`③ $-6$`},
+457:{h:r`두 근을 대입해 $a,\ b$ 를 연립해요.`,
+p:r`$x^4-3x^3+ax^2-x+b=0$ 의 두 근이 $2,\ -1$
+(계수는 실수)
+나머지 두 근 $\alpha,\ \beta$
+구하는 것: $\alpha^3+\beta^3$`,
+d:r`① $x=2,\ -1$ 대입 ② $(x-2)(x+1)$ 로 나누기 ③ 합과 곱`,
+s:r`$x=2$: $4a+b=10$
+$x=-1$: $a+b=-5$
+$$a=5,\ b=-10$$
+$$(x-2)(x+1)(x^2-2x+5)=0$$
+$$\alpha+\beta=2,\ \alpha\beta=5$$
+$$\alpha^3+\beta^3=8-30=-22$$`,
+c:r`상수항 $(-2)\cdot5=-10=b$ ✓`,k:r`두 근을 알면 $(x-2)(x+1)$ 로 나눈 몫이 남은 근을 준다.`,a:r`④ $-22$`},
+458:{h:r`주어진 근을 대입해 $a$ 부터 구해요.`,
+p:r`(1) $x^3+ax-4=0$ 의 한 근이 $2$
+나머지 두 근 $\alpha,\ \beta$
+($a$는 실수)
+(2) $x^3+ax^2+2=0$ 의 세 근이 $1,\ \alpha,\ \beta$
+구하는 것: (1) $a+\alpha+\beta$ (2) $\alpha^2+\beta^2$`,
+d:r`① 대입 ② 조립제법 ③ 합과 곱`,
+s:r`(1) $x=2$ 를 대입하면 $8+2a-4=0$
+$$a=-2$$
+$$(x-2)(x^2+2x+2)=0$$
+$$\alpha+\beta=-2$$
+$$\therefore\ a+\alpha+\beta=-4$$
+(2) $x=1$ 을 대입하면 $1+a+2=0$
+$$a=-3$$
+$$(x-1)(x^2-2x-2)=0$$
+$$\alpha+\beta=2,\ \alpha\beta=-2$$
+$$\therefore\ \alpha^2+\beta^2=4+4=8$$`,
+c:r`(2) $1-3+2=0$ ✓`,k:r`$\alpha^2+\beta^2=(\alpha+\beta)^2-2\alpha\beta$`,a:r`(1) ③ $-4$ (2) ③ $8$`},
+459:{h:r`계수가 유리수이니 $1-\sqrt3$ 도 근이에요.`,
+p:r`$x^3+ax^2+bx-4=0$ 의 한 근이 $1+\sqrt3$
+($a,\ b$는 유리수)
+구하는 것: $a-b$`,
+d:r`① 켤레근 ② 세 근의 곱으로 나머지 근 ③ 근과 계수의 관계`,
+s:r`다른 근은 $1-\sqrt3$, 나머지 한 근을 $k$ 라 하면
+$$(1+\sqrt3)(1-\sqrt3)k=4$$
+$$k=-2$$
+$$-a=2+(-2)=0\ \Rightarrow\ a=0$$
+$$b=-2+2\cdot(-2)=-6$$
+$$\therefore\ a-b=6$$`,
+c:r`$(x^2-2x-2)(x+2)=x^3-6x-4$ ✓`,k:r`유리수 계수 → $p+q\sqrt m$ 의 켤레도 근`,a:r`④ $6$`},
+460:{h:r`계수가 실수이니 $2+i$ 도 근이에요.`,
+p:r`$x^3+ax^2+bx+10=0$ 의 한 근이 $2-i$
+($a,\ b$는 실수)
+구하는 것: 나머지 두 근의 합`,
+d:r`① 켤레근 ② 세 근의 곱 ③ 두 근 더하기`,
+s:r`다른 근은 $2+i$, 나머지 실근을 $k$ 라 하면
+$$(2-i)(2+i)k=-10$$
+$$5k=-10\ \Rightarrow\ k=-2$$
+나머지 두 근의 합은
+$$(2+i)+(-2)=i$$`,
+c:r`$(x^2-4x+5)(x+2)$ 의 상수항 $10$ ✓`,k:r`실수 계수 → 켤레복소수도 근`,a:r`③ $i$`},
+461:{h:r`$1-2i$ 도 근이에요.`,
+p:r`$x^3+ax^2+bx-10=0$ 의 한 근이 $1+2i$
+($a,\ b$는 실수)
+구하는 것: $a+b$`,
+d:r`① 켤레근 ② 세 근의 곱 ③ 근과 계수의 관계`,
+s:r`두 근 $1\pm2i$ 의 합 $2$, 곱 $5$
+나머지 근 $k$ 에 대해 $5k=10$
+$$k=2$$
+$$-a=2+2\ \Rightarrow\ a=-4$$
+$$b=5+2\cdot2=9$$
+$$\therefore\ a+b=5$$`,
+c:r`$(x^2-2x+5)(x-2)=x^3-4x^2+9x-10$ ✓`,k:r`켤레인 두 근은 합과 곱이 실수라 계산이 쉽다.`,a:r`④ $5$`},
+462:{h:r`$\dfrac{2}{1-i}$ 를 먼저 유리화해요.`,
+p:r`$x^3+ax^2+bx-2=0$ 의 한 근이 $\dfrac{2}{1-i}$
+($a,\ b$는 실수)
+구하는 것: $b$`,
+d:r`① 분모의 실수화 ② 켤레근 ③ 세 근의 곱`,
+s:r`$$\dfrac{2}{1-i}=1+i$$
+다른 근은 $1-i$, 나머지 근 $k$ 에 대해
+$$(1+i)(1-i)k=2\ \Rightarrow\ k=1$$
+$$b=(1+i)(1-i)+1\cdot(1+i)+1\cdot(1-i)$$
+$$=2+2=4$$`,
+c:r`$(x^2-2x+2)(x-1)=x^3-3x^2+4x-2$ ✓`,k:r`복소수 근은 $p+qi$ 꼴로 바꾼 뒤 켤레를 찾는다.`,a:r`④ $4$`},
+463:{h:r`$P(x)$ 를 $(x^2-4x+5)(x-k)$ 꼴로 놓아요.`,
+p:r`$P(x)=x^3-ax^2+bx-c$
+(가) $2+i$ 는 $P(x)=0$ 의 근
+(나) $P(x)$ 를 $x-1$ 로 나눈 나머지는 $1$
+($a,\ b,\ c$는 실수)
+구하는 것: $a+b+c$`,
+d:r`① 켤레근 ② 인수 꼴 놓기 ③ $P(1)=1$`,
+s:r`$2-i$ 도 근이므로
+$$P(x)=(x^2-4x+5)(x-k)$$
+$$P(1)=2(1-k)=1\ \Rightarrow\ k=\dfrac12$$
+전개해서 비교하면
+$$a=4+k=\dfrac92$$
+$$b=5+4k=7$$
+$$c=5k=\dfrac52$$
+$$\therefore\ a+b+c=14$$`,
+c:r`$P(1)=1-\dfrac92+7-\dfrac52=1$ ✓`,k:r`나머지정리: $x-1$ 로 나눈 나머지는 $P(1)$`,a:r`$14$`},
+464:{h:r`$-3i$ 와 $1+i$ 도 근이에요.`,
+p:r`$x^4+ax^3+bx^2+cx+d=0$ 의 두 근이 $3i,\ 1-i$
+($a,\ b,\ c,\ d$는 실수)
+구하는 것: $a+b+c+d$`,
+d:r`① 켤레근 ② 이차식 두 개 곱하기 ③ $x=1$ 대입`,
+s:r`네 근은 $\pm3i,\ 1\pm i$ 이므로
+$$f(x)=(x^2+9)(x^2-2x+2)$$
+$$f(1)=1+a+b+c+d$$
+$$f(1)=10\times1=10$$
+$$\therefore\ a+b+c+d=9$$`,
+c:r`전개: $x^4-2x^3+11x^2-18x+18$, 합 $9$ ✓`,k:r`계수의 합은 $x=1$ 을 대입하면 쉽다.`,a:r`① $9$`},
+465:{h:r`$x=1$ 이 근이에요.`,
+p:r`$x^3+3x^2+(k-4)x-k=0$ 의 근이 모두 실수
+구하는 것: $k$ 의 범위`,
+d:r`① 조립제법 ② 남은 이차방정식 $D\ge0$`,
+s:r`$$(x-1)(x^2+4x+k)=0$$
+$x^2+4x+k=0$ 이 실근을 가져야 하므로
+$$\dfrac D4=4-k\ge0$$
+$$\therefore\ k\le4$$`,
+c:r`$k=4$: $(x-1)(x+2)^2=0$ ✓`,k:r`“모두 실수” → 중근도 포함하므로 $D\ge0$`,a:r`③ $k\le4$`},
+466:{h:r`$x=a$ 를 대입해 보세요.`,
+p:r`$x^3+(8-a)x^2+(a^2-8a)x-a^3=0$ 이 서로 다른 세 실근
+구하는 것: 모든 정수 $a$ 의 곱`,
+d:r`① $(x-a)$ 로 인수분해 ② $D>0$ ③ $x=a$ 와 겹치지 않기`,
+s:r`$$(x-a)(x^2+8x+a^2)=0$$
+이차식이 서로 다른 두 실근을 가지려면
+$$\dfrac D4=16-a^2>0\ \Rightarrow\ -4<a<4$$
+$x=a$ 가 이차식의 근이 아니어야 하므로
+$$2a^2+8a\ne0\ \Rightarrow\ a\ne0,\ -4$$
+$$a=\pm1,\ \pm2,\ \pm3$$
+$$\therefore\ \text{곱}=(-1)(-4)(-9)=-36$$`,
+c:r`$a=0$ 이면 $x^2(x+8)=0$ 으로 중근 ✓`,k:r`“서로 다른” → 일차식의 근과 겹치는지 꼭 확인`,a:r`① $-36$`},
+467:{h:r`$x=-1$ 이 근이에요. 중근이 생기는 경우는 두 가지예요.`,
+p:r`$x^3-(3k+1)x-3k=0$ 이 중근
+($k$는 실수)
+구하는 것: 모든 $k$ 의 합`,
+d:r`① 인수분해 ② $x=-1$ 이 겹치는 경우 ③ $D=0$ 인 경우`,
+s:r`$$(x+1)(x^2-x-3k)=0$$
+(ⅰ) $x=-1$ 이 $x^2-x-3k=0$ 의 근
+$$2-3k=0\ \Rightarrow\ k=\dfrac23$$
+(ⅱ) $x^2-x-3k=0$ 이 중근
+$$1+12k=0\ \Rightarrow\ k=-\dfrac1{12}$$
+$$\therefore\ \dfrac23-\dfrac1{12}=\dfrac7{12}$$`,
+c:r`$k=\dfrac23$: $(x+1)^2(x-2)=0$ ✓`,k:r`삼차방정식의 중근은 두 경우를 모두 본다.`,a:r`② $\dfrac7{12}$`},
+468:{h:r`$x+1$ 로 묶여요.`,
+p:r`$2x^3+2x^2+kx+k=0$ 이 한 실근과 두 허근
+구하는 것: 정수 $k$ 의 최솟값`,
+d:r`① 두 항씩 묶기 ② 이차식이 허근 ③ 최소 정수`,
+s:r`$$2x^2(x+1)+k(x+1)=0$$
+$$(x+1)(2x^2+k)=0$$
+$2x^2+k=0$ 이 허근을 가지려면
+$$k>0$$
+따라서 정수 $k$ 의 최솟값은 $1$`,
+c:r`$k=0$ 이면 $x=0$ 이 중근이라 안 된다 ✓`,k:r`$x^2=-\dfrac k2<0$ 이면 허근`,a:r`$1$`},
+469:{h:r`$x=1$ 이 근이에요.`,
+p:r`$kx^3+(k+4)x^2+(1-k)x-k-5=0$ 이 서로 다른 세 실근
+구하는 것: 모든 자연수 $k$ 의 합`,
+d:r`① 조립제법 ② $D>0$ ③ $x=1$ 과 겹치지 않기`,
+s:r`$$(x-1)\{kx^2+2(k+2)x+k+5\}=0$$
+$$\dfrac D4=(k+2)^2-k(k+5)=4-k>0$$
+$$k<4$$
+$x=1$ 을 넣으면 $4k+9\ne0$
+자연수 $k=1,2,3$
+$$\therefore\ 1+2+3=6$$`,
+c:r`$k=1$: $(x-1)(x^2+6x+6)$, 세 근이 모두 다름 ✓`,k:r`최고차항 계수가 문자여도 자연수 조건이면 $k\ne0$`,a:r`$6$`},
+470:{h:r`근과 계수의 관계로 세 값을 먼저 적어요.`,
+p:r`$x^3-x^2-3x+6=0$ 의 세 근 $\alpha,\ \beta,\ \gamma$
+구하는 것: (1) $\alpha^2+\beta^2+\gamma^2$
+(2) $\alpha^2\beta^2+\beta^2\gamma^2+\gamma^2\alpha^2$
+(3) $(\alpha+\beta)(\beta+\gamma)(\gamma+\alpha)$
+(4) $\alpha^3+\beta^3+\gamma^3$`,
+d:r`① 합·두 근의 곱의 합·곱 ② 곱셈공식 변형 ③ 대입`,
+s:r`$$\alpha+\beta+\gamma=1$$
+$$\alpha\beta+\beta\gamma+\gamma\alpha=-3$$
+$$\alpha\beta\gamma=-6$$
+(1) $1^2-2(-3)=7$
+(2) $(-3)^2-2\alpha\beta\gamma(\alpha+\beta+\gamma)=9+12=21$
+(3) $(1-\gamma)(1-\alpha)(1-\beta)$ 는 좌변에 $x=1$ 을 넣은 값
+$$1-1-3+6=3$$
+(4) 각 근이 $x^3=x^2+3x-6$ 을 만족하므로
+$$7+3\cdot1-18=-8$$`,
+c:r`(4) $(1)(7+3)+3(-6)=-8$ ✓`,k:r`$\alpha+\beta=(\text{합})-\gamma$ 로 바꾼다.`,a:r`(1) $7$ (2) $21$ (3) $3$ (4) $-8$`},
+471:{h:r`좌변을 인수분해 꼴로 보고 숫자를 대입해요.`,
+p:r`(1) $x^3-2x^2+kx+3=0$ 의 세 근 $\alpha,\ \beta,\ \gamma$
+$(3-\alpha)(3-\beta)(3-\gamma)=6$
+(2) $x^3-2x^2+kx+6=0$ 의 세 근 $\alpha,\ \beta,\ \gamma$
+$(\alpha+\beta)(\beta+\gamma)(\gamma+\alpha)=-4$
+구하는 것: (1) $k$ (2) $k$`,
+d:r`① $f(x)=(x-\alpha)(x-\beta)(x-\gamma)$ ② 알맞은 수 대입`,
+s:r`(1) 좌변에 $x=3$ 을 넣으면
+$$27-18+3k+3=6\ \Rightarrow\ k=-2$$
+(2) $\alpha+\beta+\gamma=2$ 이므로
+$$(2-\gamma)(2-\alpha)(2-\beta)=-4$$
+좌변에 $x=2$ 를 넣으면
+$$8-8+2k+6=-4\ \Rightarrow\ k=-5$$`,
+c:r`(1) $27-18-6+3=6$ ✓ (2) $2(-5)+6=-4$ ✓`,k:r`$(m-\alpha)(m-\beta)(m-\gamma)=f(m)$`,a:r`(1) ⑤ $-2$ (2) ③ $-5$`},
+472:{h:r`전개해서 $=0$ 꼴로 정리해요.`,
+p:r`$(x-1)(x+2)(x+4)-2=x$ 의 세 근 $\alpha,\ \beta,\ \gamma$
+구하는 것: $\alpha^2+\beta^2+\gamma^2$`,
+d:r`① 전개·이항 ② 근과 계수의 관계 ③ 곱셈공식`,
+s:r`$$x^3+5x^2+x-10=0$$
+$$\alpha+\beta+\gamma=-5$$
+$$\alpha\beta+\beta\gamma+\gamma\alpha=1$$
+$$\alpha^2+\beta^2+\gamma^2=25-2=23$$`,
+c:r`$(x-1)(x^2+6x+8)=x^3+5x^2+2x-8$ ✓`,k:r`우변의 $x$ 를 이항하는 것을 잊지 않는다.`,a:r`⑤ $23$`},
+473:{h:r`$x=-3$ 을 이용해요.`,
+p:r`$x^3+2x^2-3x+4=0$ 의 세 근 $\alpha,\ \beta,\ \gamma$
+구하는 것: $(3+\alpha)(3+\beta)(3+\gamma)$`,
+d:r`① 인수분해 꼴 ② $x=-3$ 대입 ③ 부호 정리`,
+s:r`$f(x)=x^3+2x^2-3x+4$ 라 하면
+$$f(-3)=4$$
+$$f(-3)=-(3+\alpha)(3+\beta)(3+\gamma)$$
+$$\therefore\ (3+\alpha)(3+\beta)(3+\gamma)=-4$$`,
+c:r`445번과 같은 문제 ✓`,k:r`세 괄호의 부호가 모두 바뀌면 전체에 $-$`,a:r`② $-4$`},
+474:{h:r`$\alpha,\beta,\gamma$ 는 $f(x)+9=0$ 의 세 근이에요.`,
+p:r`$f(x)=x^3-6x^2+3x+1$
+$f(\alpha)=f(\beta)=f(\gamma)=-9$
+($\alpha,\ \beta,\ \gamma$는 서로 다른 수)
+구하는 것: $\alpha^2+\beta^2+\gamma^2$`,
+d:r`① $f(x)+9=0$ ② 근과 계수의 관계`,
+s:r`$$x^3-6x^2+3x+10=0$$
+의 세 근이 $\alpha,\beta,\gamma$ 이므로
+$$\alpha+\beta+\gamma=6$$
+$$\alpha\beta+\beta\gamma+\gamma\alpha=3$$
+$$\therefore\ 36-6=30$$`,
+c:r`세 근 $-1,2,5$: $1+4+25=30$ ✓`,k:r`함숫값이 같은 세 수 → 새 방정식의 세 근`,a:r`$30$`},
+475:{h:r`세 근의 합으로 $p$ 를 먼저 구해요. $x=-1$ 이 근이에요.`,
+p:r`$x^3-2px^2+(3q-1)x+(2p+3q)=0$ 의 서로 다른 세 실근의 합이 $6$
+($p,\ q$는 자연수)
+구하는 것: $p+q$ 의 최댓값`,
+d:r`① $p$ 구하기 ② 조립제법 ③ $D>0$`,
+s:r`$$2p=6\ \Rightarrow\ p=3$$
+$$(x+1)(x^2-7x+3q+6)=0$$
+$$D=49-4(3q+6)=25-12q>0$$
+$q$ 는 자연수이므로 $q=1,2$
+$x=-1$ 과 겹치지 않으므로
+$$\therefore\ p+q\ \text{의 최댓값}=5$$`,
+c:r`$q=2$: $x^2-7x+12=(x-3)(x-4)$, 합 $-1+3+4=6$ ✓`,k:r`서로 다른 세 실근 → $D>0$ 이고 겹치지 않기`,a:r`③ $5$`},
+476:{h:r`새 근의 합·곱의 합·곱을 구해요.`,
+p:r`$x^3-6x^2-4x+3=0$ 의 세 근 $\alpha,\ \beta,\ \gamma$
+$\alpha+1,\ \beta+1,\ \gamma+1$ 을 근으로 하는 방정식
+$x^3+ax^2+bx+c=0$
+구하는 것: $a+b+c$`,
+d:r`① 원래 근의 관계 ② 새 근의 관계 ③ 계수`,
+s:r`원래: 합 $6$, 곱의 합 $-4$, 곱 $-3$
+새 근의 합 $=6+3=9$
+새 곱의 합 $=-4+2\cdot6+3=11$
+새 곱 $=-3-4+6+1=0$
+$$x^3-9x^2+11x=0$$
+$$\therefore\ a+b+c=2$$`,
+c:r`$t=x-1$ 을 대입해 전개해도 $t^3-9t^2+11t$ ✓`,k:r`$x$ 대신 $x-1$ 을 넣어도 된다.`,a:r`$2$`},
+477:{h:r`역수를 근으로 하면 계수의 순서가 뒤집혀요.`,
+p:r`$x^3+3x^2-x+1=0$ 의 세 근 $\alpha,\ \beta,\ \gamma$
+$\dfrac1\alpha,\ \dfrac1\beta,\ \dfrac1\gamma$ 을 근으로 하는 방정식
+$x^3+ax^2+bx+c=0$
+($a,\ b,\ c$는 실수)
+구하는 것: $a+b+c$`,
+d:r`① 계수 뒤집기 ② 최고차항 $1$ ③ 합`,
+s:r`계수의 순서를 뒤집으면
+$$x^3-x^2+3x+1=0$$
+$$a=-1,\ b=3,\ c=1$$
+$$\therefore\ a+b+c=3$$`,
+c:r`$\dfrac1\alpha+\dfrac1\beta+\dfrac1\gamma=\dfrac{-1}{-1}=1=-a$ ✓`,k:r`$ax^3+bx^2+cx+d=0$ 의 역수근 → $dx^3+cx^2+bx+a=0$`,a:r`$3$`},
+478:{h:r`(1)은 계수 뒤집기, (2)는 $\dfrac1{\alpha\beta}=\dfrac{\gamma}{\alpha\beta\gamma}$ 를 이용해요.`,
+p:r`(1) $6x^3-5x^2-2x+1=0$ 의 근의 역수를 근으로 하는 $x^3+ax^2+bx+c=0$
+(2) $x^3+ax^2+bx+c=0$ 의 근 $\alpha,\beta,\gamma$
+$\dfrac1{\alpha\beta},\ \dfrac1{\beta\gamma},\ \dfrac1{\gamma\alpha}$ 을 근으로 하는 $x^3-2x^2+3x-1=0$
+구하는 것: (1) $a+b+c$ (2) $a^2+b^2+c^2$`,
+d:r`(1) ① 계수 뒤집기
+(2) ① 새 근의 합·곱 ② $a,b$ 를 $c$ 로 ③ $c^2$ 구하기`,
+s:r`(1) 계수를 뒤집으면
+$$x^3-2x^2-5x+6=0$$
+$$a+b+c=-1$$
+(2) 새 근의 합
+$$\dfrac{\alpha+\beta+\gamma}{\alpha\beta\gamma}=\dfrac ac=2$$
+곱의 합
+$$\dfrac{\alpha\beta+\beta\gamma+\gamma\alpha}{(\alpha\beta\gamma)^2}=\dfrac b{c^2}=3$$
+곱
+$$\dfrac1{(\alpha\beta\gamma)^2}=\dfrac1{c^2}=1$$
+$$a^2=4,\ b^2=9,\ c^2=1$$
+$$\therefore\ 14$$`,
+c:r`$c=1,a=2,b=3$ 이면 세 조건 모두 성립 ✓`,k:r`$\alpha\beta\gamma=-c$`,a:r`(1) ③ $-1$ (2) ① $14$`},
+479:{h:r`$f(x)+1=0$ 의 세 근이 $1,3,5$ 예요.`,
+p:r`최고차항 계수가 $1$ 인 삼차식 $f(x)$
+$f(1)=f(3)=f(5)=-1$
+구하는 것: $f(x)=0$ 의 모든 근의 곱`,
+d:r`① $f(x)+1$ 인수분해 꼴 ② 상수항 ③ 근의 곱`,
+s:r`$$f(x)+1=(x-1)(x-3)(x-5)$$
+$$f(x)=x^3-9x^2+23x-16$$
+따라서 모든 근의 곱은
+$$16$$`,
+c:r`$f(0)=-15-1=-16$ ✓`,k:r`함숫값이 같으면 빼서 인수정리`,a:r`$16$`},
+480:{h:r`$\omega^3=1,\ \omega^2+\omega+1=0,\ \overline{\omega}=\omega^2$`,
+p:r`$x^3=1$ 의 한 허근 $\omega$
+① $\omega^{100}+\omega^{50}$
+② $\omega+\overline{\omega}$
+③ $\dfrac{\omega}{1-\omega}+\dfrac{\overline{\omega}}{1-\overline{\omega}}$
+④ $\omega^2+\dfrac1{\omega^2}$
+⑤ $\dfrac{\overline{\omega}}{\omega^2+\omega}+\dfrac{\omega^8}{1+\omega^2}$
+구하는 것: 값이 다른 하나`,
+d:r`① 지수를 $3$ 으로 나눈 나머지 ② 관계식 대입 ③ 값 비교`,
+s:r`① $\omega+\omega^2=-1$
+② $-1$
+③ 통분하면
+$$\dfrac{\omega+\overline{\omega}-2}{(1-\omega)(1-\overline{\omega})}=\dfrac{-3}{3}=-1$$
+④ $\omega^2+\omega=-1$
+⑤ $\dfrac{\omega^2}{-1}+\dfrac{\omega^2}{-\omega}=-\omega^2-\omega=1$`,
+c:r`①~④는 $-1$, ⑤만 $1$ ✓`,k:r`$\overline{\omega}=\omega^2,\ \omega\overline{\omega}=1$`,a:r`⑤`},
+481:{h:r`$\omega^3=-1,\ \omega^2-\omega+1=0$`,
+p:r`$x^3+1=0$ 의 한 허근 $\omega$
+① $\overline{\omega}=-\omega^2$
+② $\omega+\dfrac1\omega=1$
+③ $\omega^5-\omega^4-1=0$
+④ $\dfrac{\omega^{100}+1}{\omega^{101}}=1$
+⑤ $\dfrac{\omega^5}{\omega-1}+\dfrac{1-\omega}{\omega^5}=2$
+구하는 것: 옳지 않은 것`,
+d:r`① 관계식 정리 ② 지수 줄이기 ($\omega^6=1$) ③ 하나씩 확인`,
+s:r`$\omega-1=\omega^2,\ \omega^5=-\omega^2$
+③ $-\omega^2+\omega-1=0$ 으로 참
+④ $\dfrac{1-\omega}{-\omega^2}=\dfrac{-\omega^2}{-\omega^2}=1$ 로 참
+⑤
+$$\dfrac{-\omega^2}{\omega^2}+\dfrac{-\omega^2}{-\omega^2}=-1+1=0$$
+따라서 ⑤가 옳지 않다.`,
+c:r`① $\overline{\omega}=1-\omega=-\omega^2$ ✓`,k:r`$\omega^3=-1$ 이면 $\omega^6=1$`,a:r`⑤`},
+482:{h:r`$\overline{\omega}$ 도 $x^2+x+1=0$ 의 근이에요.`,
+p:r`$x^3=1$ 의 한 허근 $\omega$
+ㄱ. $\overline{\omega}^{\,2}+\overline{\omega}+1=0$
+ㄴ. $\omega\overline{\omega}=1$ 이고 $\omega+\overline{\omega}=1$
+ㄷ. $\dfrac{\omega}{\overline{\omega}}+\dfrac{\overline{\omega}}{\omega}=1$
+구하는 것: 옳은 것`,
+d:r`① 합 $-1$ 곱 $1$ ② 보기 확인`,
+s:r`ㄱ. $\overline{\omega}$ 도 근이므로 참
+ㄴ. $\omega+\overline{\omega}=-1$ 이므로 거짓
+ㄷ.
+$$\dfrac{(\omega+\overline{\omega})^2-2\omega\overline{\omega}}{\omega\overline{\omega}}=-1$$
+이므로 거짓`,
+c:r`ㄷ: $\dfrac{\omega}{\omega^2}+\dfrac{\omega^2}{\omega}=\omega^2+\omega=-1$ ✓`,k:r`$x^2+x+1=0$ 의 두 근: 합 $-1$, 곱 $1$`,a:r`① ㄱ`},
+483:{h:r`$\omega^2-\omega+1=0$ 에서 $1-\omega=-\omega^2$`,
+p:r`$x^3=-1$ 의 한 허근 $\omega$
+구하는 것: (1) $\dfrac{1-\omega}{\omega^2}+\dfrac{\omega^2}{\omega-1}$
+(2) $\omega+\dfrac1\omega+\overline{\omega}+\dfrac1{\overline{\omega}}$`,
+d:r`① 관계식으로 바꾸기 ② 합·곱 대입`,
+s:r`(1) $1-\omega=-\omega^2,\ \omega-1=\omega^2$
+$$-1+1=0$$
+(2) $\omega+\overline{\omega}=1,\ \omega\overline{\omega}=1$
+$$(\omega+\overline{\omega})+\dfrac{\omega+\overline{\omega}}{\omega\overline{\omega}}=2$$`,
+c:r`(2) $\omega+\dfrac1\omega=1$ 이 두 번 ✓`,k:r`분자를 $\omega$ 의 거듭제곱 하나로 바꾸면 약분된다.`,a:r`(1) $0$ (2) $2$`},
+484:{h:r`$\omega^3=-1,\ \overline{\omega}=1-\omega=-\omega^2$`,
+p:r`$x^3+1=0$ 의 한 허근 $\omega$
+ㄱ. $\dfrac{\omega+\overline{\omega}}{\omega\overline{\omega}}=1$
+ㄴ. $\dfrac{\omega}{\overline{\omega}-1}-\dfrac{\overline{\omega}}{1-\omega}=0$
+ㄷ. $(\omega-1)(\omega^2-1)(\omega^3-1)(\omega^4-1)(\omega^5-1)=-6$
+ㄹ. $(\omega-1)^n=\left(\dfrac{\overline{\omega}}{\omega+\overline{\omega}}\right)^n$ 인 $100$ 이하 자연수 $n$ 은 $50$ 개
+구하는 것: 옳은 것`,
+d:r`① 합·곱 ② 식 간단히 ③ 보기 확인`,
+s:r`ㄱ. $\dfrac11=1$ 참
+ㄴ. $-1-1=-2$ 이므로 거짓
+ㄷ. $\omega-1=\omega^2,\ \omega^3-1=-2$
+$\omega^2-1=\omega-2$
+$\omega^4-1=-\omega-1,\ \omega^5-1=-\omega$
+곱하면 $-6$ 으로 참
+ㄹ. 좌변은 $\omega^{2n}$
+우변은 $\overline{\omega}^{\,n}=(-1)^n\omega^{2n}$
+두 식이 같으려면 $n$ 이 짝수이므로 $50$ 개, 참`,
+c:r`ㄷ: $(\omega-2)(\omega+1)=-3\cdot1$ 꼴로 정리돼 $-6$ ✓`,k:r`$\omega-1=\omega^2$ 을 쓰면 빠르다.`,a:r`⑤ ㄱ, ㄷ, ㄹ`},
+485:{h:r`$\omega$ 는 $x^3=1$ 의 허근이에요.`,
+p:r`$\omega=\dfrac{-1-\sqrt3\,i}{2}$
+구하는 것: $\omega^{20}+\omega^{10}$`,
+d:r`① $\omega^3=1$ ② 지수 줄이기 ③ $\omega^2+\omega=-1$`,
+s:r`$$\omega^3=1,\quad\omega^2+\omega+1=0$$
+$$\omega^{20}=\omega^2,\quad\omega^{10}=\omega$$
+$$\therefore\ \omega^2+\omega=-1$$`,
+c:r`$20=3\cdot6+2,\ 10=3\cdot3+1$ ✓`,k:r`지수는 $3$ 으로 나눈 나머지만 본다.`,a:r`② $-1$`},
+486:{h:r`$\sqrt{-3}=\sqrt3\,i$ 예요.`,
+p:r`구하는 것: $\left(\dfrac{-1+\sqrt{-3}}{2}\right)^{100}+\left(\dfrac{-1-\sqrt{-3}}{2}\right)^{100}$`,
+d:r`① $\omega$ 로 놓기 ② $\omega^3=1$ ③ 합`,
+s:r`두 수는 $x^2+x+1=0$ 의 근 $\omega,\ \overline{\omega}$
+$$\omega^3=\overline{\omega}^{\,3}=1$$
+$$\omega^{100}+\overline{\omega}^{\,100}=\omega+\overline{\omega}=-1$$`,
+c:r`$100=3\cdot33+1$ ✓`,k:r`$\dfrac{-1\pm\sqrt3 i}{2}$ 는 외워 두는 $\omega$`,a:r`② $-1$`},
+487:{h:r`$\omega^n+\dfrac1{\omega^n}$ 은 $6$ 개마다 반복돼요.`,
+p:r`$x^2-x+1=0$ 의 한 근 $\omega$
+구하는 것: $\left(\omega+\dfrac1\omega\right)^2+\left(\omega^2+\dfrac1{\omega^2}\right)^2+\cdots+\left(\omega^{20}+\dfrac1{\omega^{20}}\right)^2$`,
+d:r`① $n=1\sim6$ 계산 ② 주기 ③ 더하기`,
+s:r`$\omega^3=-1,\ \omega^6=1$
+$n=1\sim6$ 의 값은
+$$1,\ -1,\ -2,\ -1,\ 1,\ 2$$
+제곱의 합은 $12$
+$$12\times3+(1+1)=38$$`,
+c:r`$20=6\cdot3+2$ ✓`,k:r`처음 몇 개를 써 보면 규칙이 보인다.`,a:r`③ $38$`},
+488:{h:r`$\omega^3=8$ 이므로 $\omega^4=8\omega$`,
+p:r`$x^3=8$ 의 한 허근 $\omega$
+구하는 것: $\dfrac{\overline{\omega}^{\,4}}{1+\omega}+\dfrac{\omega^4}{1+\overline{\omega}}$`,
+d:r`① 합·곱 ② 차수 낮추기 ③ 통분`,
+s:r`$\omega^2+2\omega+4=0$ 이므로
+$$\omega+\overline{\omega}=-2,\ \omega\overline{\omega}=4$$
+$$\text{식}=8\left(\dfrac{\overline{\omega}}{1+\omega}+\dfrac{\omega}{1+\overline{\omega}}\right)$$
+분자 $(\omega+\overline{\omega})+(\omega^2+\overline{\omega}^{\,2})=-2-4=-6$
+분모 $1-2+4=3$
+$$\therefore\ 8\times(-2)=-16$$`,
+c:r`$\omega^2+\overline{\omega}^{\,2}=4-8=-4$ ✓`,k:r`$x^3=a^3$ 의 허근: $\omega^2+a\omega+a^2=0$`,a:r`① $-16$`},
+489:{h:r`상자의 밑면은 가로 $12-2x$, 세로 $9-2x$ 예요.`,
+p:r`가로 $12$, 세로 $9$ 인 종이
+네 귀퉁이에서 한 변이 $x$ 인 정사각형을 잘라 접기
+상자의 부피 $54$
+구하는 것: 자연수 $x$`,
+d:r`① 가로·세로·높이 ② 부피식 ③ 자연수 근`,
+s:r`@F$$x(12-2x)(9-2x)=54$$
+$$2x^3-21x^2+54x-27=0$$
+$$(x-3)(2x^2-15x+9)=0$$
+$x$ 는 자연수이므로
+$$x=3$$`,
+f:{pts:{a:[0,0],b:[12,0],c:[12,9],d:[0,9],e:[3,0],f:[9,0],g:[12,3],h:[12,6],i:[9,9],j:[3,9],k:[0,6],l:[0,3],m:[3,3],n:[9,3],o:[9,6],p:[3,6]},lines:[["e","f"],["f","n"],["n","g"],["g","h"],["h","o"],["o","i"],["i","j"],["j","p"],["p","k"],["k","l"],["l","m"],["m","e"],["m","n"],["n","o"],["o","p"],["p","m"]],fill:["e","f","n","g","h","o","i","j","p","k","l","m"],len:[["j","i","12-2x"],["g","h","9-2x"]],hid:["a","b","c","d","e","f","g","h","i","j","k","l","m","n","o","p"]},
+c:r`$3\times6\times3=54$ ✓`,k:r`$0<x<\dfrac92$ 범위도 확인한다.`,a:r`③ $3$`},
+490:{h:r`접힌 부분은 합동이에요. 튀어나온 삼각형은 직각삼각형이에요.`,
+p:r`가로가 $16$ 인 직사각형을 대각선으로 접기
+색칠한 부분의 넓이 $24$
+세로는 자연수
+구하는 것: 세로의 길이`,
+d:r`① 세로를 $x$ 로 놓기 ② 직각삼각형의 세 변 ③ 피타고라스`,
+s:r`@F세로를 $x$ 라 하면 색칠한 직각삼각형의 한 변 $\mathrm{PD}=x$
+넓이가 $24$ 이므로
+$$\mathrm{PQ}=\dfrac{48}{x}$$
+접은 도형이라 $\mathrm{QB}=\mathrm{QD}$ 이고
+$$\mathrm{QD}=16-\dfrac{48}{x}$$
+직각삼각형 $\mathrm{PQD}$ 에서
+$$\left(16-\dfrac{48}{x}\right)^2=\left(\dfrac{48}{x}\right)^2+x^2$$
+$$x^3-256x+1536=0$$
+$$(x-8)(x^2+8x-192)=0$$
+$x$ 는 자연수이므로 $x=8$`,
+f:{pts:{A:[0,8],B:[0,0],C:[16,0],D:[16,8],Q:[6,8],P:[9.6,12.8]},lines:[["A","B"],["B","C"],["C","D"],["D","A"],["B","D"],["B","P"],["P","D"]],fill:["P","Q","D"],right:[["Q","P","D"]],len:[["B","C","16"]]},
+c:r`$\mathrm{PQ}=6,\ \mathrm{PD}=8,\ \mathrm{QD}=10$ ✓`,k:r`접기 문제는 합동인 변을 먼저 표시한다.`,a:r`$8$`},
+491:{h:r`A의 물의 부피와 B에 담긴 물의 부피가 같아요.`,
+p:r`A: 밑면 반지름 $4$ 높이 $16$ (물이 가득)
+B: 밑면 반지름과 높이가 모두 $x$
+부은 뒤 위에서 $4$ 만큼 비어 있음
+구하는 것: $x$`,
+d:r`① 두 물의 부피 ② 삼차방정식 ③ $x>4$ 확인`,
+s:r`$$\pi\cdot4^2\cdot16=\pi x^2(x-4)$$
+$$x^3-4x^2-256=0$$
+$$(x-8)(x^2+4x+32)=0$$
+$x$ 는 실수이고 $x>4$ 이므로
+$$x=8$$`,
+c:r`$64\times4=256$ ✓`,k:r`물의 높이는 $x-4$`,a:r`$8$`},
+492:{h:r`합과 $x^2+y^2$ 으로 곱 $xy$ 를 구해요.`,
+p:r`$\begin{cases}x+y=-3\\x^2+y^2=5\end{cases}$ 의 해 $x=\alpha,\ y=\beta$
+구하는 것: $\alpha^2\beta^2$`,
+d:r`① 곱셈공식 ② $xy$ ③ 제곱`,
+s:r`$$x^2+y^2=(x+y)^2-2xy$$
+$$5=9-2xy\ \Rightarrow\ xy=2$$
+$$\therefore\ \alpha^2\beta^2=4$$`,
+c:r`해 $(-1,-2)$: $1\times4=4$ ✓`,k:r`대칭식은 합과 곱으로 푼다.`,a:r`$4$`},
+493:{h:r`$x^2-y^2=(x-y)(x+y)$`,
+p:r`$\begin{cases}x+y=8\\x^2-y^2=32\end{cases}$
+구하는 것: $x+2y$`,
+d:r`① 합차공식 ② $x-y$ ③ 연립`,
+s:r`$$(x-y)\cdot8=32\ \Rightarrow\ x-y=4$$
+$x+y=8$ 과 연립하면
+$$x=6,\ y=2$$
+$$\therefore\ x+2y=10$$`,
+c:r`$36-4=32$ ✓`,k:r`$x+y$ 를 알면 합차공식으로 일차식이 된다.`,a:r`⑤ $10$`},
+494:{h:r`$y=x-3$ 을 대입해요.`,
+p:r`$\begin{cases}x-y=3\\xy+x+1=0\end{cases}$ 의 해 $x=a,\ y=b$
+구하는 것: $a+b$`,
+d:r`① $y$ 정리 ② 대입 ③ 합`,
+s:r`$y=x-3$ 을 대입하면
+$$x^2-2x+1=0$$
+$$x=1,\ y=-2$$
+$$\therefore\ a+b=-1$$`,
+c:r`$-2+1+1=0$ ✓`,k:r`일차식을 한 문자로 정리해 대입한다.`,a:r`① $-1$`},
+495:{h:r`합이 $7$, 곱이 $12$ 인 두 수를 찾아요.`,
+p:r`$\begin{cases}x+y=7\\xy=12\end{cases}$ 의 근 $x=\alpha,\ y=\beta$
+($\alpha<\beta$)
+구하는 것: $\alpha^2-\beta^2$`,
+d:r`① $t^2-7t+12=0$ ② 크기 조건 ③ 계산`,
+s:r`$x,y$ 는 $t^2-7t+12=0$ 의 두 근
+$$t=3,\ 4$$
+$\alpha=3,\ \beta=4$
+$$\therefore\ \alpha^2-\beta^2=-7$$`,
+c:r`$9-16=-7$ ✓`,k:r`합과 곱을 알면 이차방정식을 세운다.`,a:r`④ $-7$`},
+496:{h:r`$x^2+xy+y^2=(x+y)^2-xy$`,
+p:r`$\begin{cases}x+y=2\\x^2+xy+y^2=3\end{cases}$ 의 해 $x=\alpha,\ y=\beta$
+구하는 것: $\alpha+2\beta$`,
+d:r`① $xy$ 구하기 ② $t$ 의 방정식 ③ 대입`,
+s:r`$$4-xy=3\ \Rightarrow\ xy=1$$
+$$t^2-2t+1=0\ \Rightarrow\ t=1$$
+$$\alpha=\beta=1$$
+$$\therefore\ \alpha+2\beta=3$$`,
+c:r`$1+1+1=3$ ✓`,k:r`$t$ 가 중근이면 $x=y$`,a:r`③ $3$`},
+497:{h:r`$x+y=8$ 과 $x^2+y^2=40$ 을 먼저 연립해요.`,
+p:r`$\begin{cases}x+y=8\\xy=m\end{cases}$ 와 $\begin{cases}x^2+y^2=40\\x-y=n\end{cases}$ 의 해가 일치
+($x>y$)
+구하는 것: $m+n$`,
+d:r`① 문자 없는 식끼리 ② 해 구하기 ③ $m,n$`,
+s:r`$$64-2xy=40\ \Rightarrow\ xy=12$$
+$x>y$ 이므로
+$$x=6,\ y=2$$
+$$m=12,\ n=4$$
+$$\therefore\ m+n=16$$`,
+c:r`$36+4=40$ ✓`,k:r`해가 같으면 아는 식끼리 먼저 묶는다.`,a:r`④ $16$`},
+498:{h:r`$x^2-3xy+2y^2$ 을 인수분해해요. $b>0$ 조건을 써요.`,
+p:r`$\begin{cases}x-2y=b\\x^2-3xy+2y^2=0\end{cases}$ 의 실근이
+$\begin{cases}ax-y=4\\-x^2-xy+3y^2=4\end{cases}$ 를 만족
+($b>0$)
+구하는 것: $b-a$`,
+d:r`① 인수분해 ② $b\ne0$ 이용 ③ 대입`,
+s:r`$$(x-y)(x-2y)=0$$
+$x-2y=b>0$ 이므로 $x=y$
+$$x=y=-b$$
+$-x^2-xy+3y^2=y^2=4$
+$b>0$ 이므로
+$$x=y=-2,\ b=2$$
+$$-2a+2=4\ \Rightarrow\ a=-1$$
+$$\therefore\ b-a=3$$`,
+c:r`$-2-2(-2)=2=b$ ✓`,k:r`$x=2y$ 이면 $b=0$ 이라 버린다.`,a:r`⑤ $3$`},
+499:{h:r`해가 한 쌍 → 대입한 이차방정식이 중근`,
+p:r`$\begin{cases}y+2x=k\\2x^2-y=3\end{cases}$ 이 오직 한 쌍의 해
+구하는 것: $k$`,
+d:r`① $y$ 소거 ② $D=0$`,
+s:r`$y=k-2x$ 를 대입하면
+$$2x^2+2x-k-3=0$$
+$$\dfrac D4=1+2(k+3)=0$$
+$$\therefore\ k=-\dfrac72$$`,
+c:r`$2x^2+2x+\dfrac12=2\left(x+\dfrac12\right)^2$ ✓`,k:r`해의 개수 → 판별식`,a:r`① $-\dfrac72$`},
+500:{h:r`$y=2-x$ 를 대입하고 판별식을 써요.`,
+p:r`$\begin{cases}x+y=2\\x^2+y^2=a\end{cases}$ 가 실근
+($a>0$)
+구하는 것: $a$ 의 최솟값`,
+d:r`① 대입 ② $D\ge0$`,
+s:r`$$2x^2-4x+4-a=0$$
+$$\dfrac D4=4-2(4-a)\ge0$$
+$$\therefore\ a\ge2$$`,
+c:r`$a=2$: $x=y=1$ ✓`,k:r`실근 조건은 $D\ge0$`,a:r`② $2$`},
+501:{h:r`$y=x+2$ 를 대입해요.`,
+p:r`$\begin{cases}x-y=-2\\xy+x-y+k=0\end{cases}$ 의 실수 해가 없음
+구하는 것: $k$ 의 범위`,
+d:r`① 대입 ② $D<0$`,
+s:r`$$x^2+2x+k-2=0$$
+$$\dfrac D4=1-(k-2)<0$$
+$$\therefore\ k>3$$`,
+c:r`$k=3$: $(x+1)^2=0$ 으로 해가 있음 ✓`,k:r`실수 해가 없다 → $D<0$`,a:r`⑤ $k>3$`},
+502:{h:r`첫째 식이 인수분해돼요.`,
+p:r`$\begin{cases}x^2-3xy-4y^2=0\\2x^2+y^2=33\end{cases}$
+구하는 것: $xy$ 의 최댓값`,
+d:r`① 인수분해 ② 각각 대입 ③ $xy$ 비교`,
+s:r`$$(x-4y)(x+y)=0$$
+$x=4y$: $33y^2=33$
+$$y=\pm1,\quad xy=4y^2=4$$
+$x=-y$: $3y^2=33$
+$$y^2=11,\quad xy=-11$$
+$$\therefore\ \text{최댓값 } 4$$`,
+c:r`$(4,1)$: $32+1=33$ ✓`,k:r`인수분해되는 식부터 본다.`,a:r`$4$`},
+503:{h:r`$x+y=a,\ xy=b$ 로 놓아요.`,
+p:r`$\begin{cases}x^2+xy+y^2=7\\x^2+y^2-x-y=2\end{cases}$ 의 근 $x=\alpha,\ y=\beta$
+($0<\alpha<\beta$)
+구하는 것: $10\alpha+\beta$`,
+d:r`① 합 $a$ 곱 $b$ 로 바꾸기 ② 연립 ③ 조건 확인`,
+s:r`$$a^2-b=7,\quad a^2-2b-a=2$$
+$b=a^2-7$ 을 대입하면
+$$a^2+a-12=0$$
+$$a=3\ \text{또는}\ -4$$
+$0<\alpha<\beta$ 이므로 $a=3,\ b=2$
+$$\alpha=1,\ \beta=2$$
+$$\therefore\ 10\alpha+\beta=12$$`,
+c:r`$1+2+4=7,\ 1+4-3=2$ ✓`,k:r`대칭식 → 합과 곱 치환`,a:r`$12$`},
+504:{h:r`문자가 없는 두 식을 먼저 연립해요.`,
+p:r`$\begin{cases}x^2+y^2=a\\x^2-y^2=0\end{cases}$ 와 $\begin{cases}ax+by=0\\x^2-2xy+y^2=16\end{cases}$ 의 공통인 해가 존재
+구하는 것: $a+b$`,
+d:r`① $x^2=y^2$ 과 $(x-y)^2=16$ ② 해 ③ $a,b$`,
+s:r`$x=y$ 이면 $(x-y)^2=0$ 이라 안 되므로
+$$x=-y,\quad 4y^2=16$$
+$$(x,y)=(2,-2),\ (-2,2)$$
+$$a=4+4=8$$
+$$8\cdot2-2b=0\ \Rightarrow\ b=8$$
+$$\therefore\ a+b=16$$`,
+c:r`$(-2,2)$: $-16+16=0$ ✓`,k:r`공통인 해 → 아는 식끼리 먼저`,a:r`$16$`},
+505:{h:r`(일차식)×(일차식)=(정수) 꼴로 만들어요.`,
+p:r`$2xy-4x-y-7=0$
+($x,\ y$는 자연수)
+구하는 것: $x+y$ 의 최댓값`,
+d:r`① 인수분해 꼴 ② 약수 ③ 최댓값`,
+s:r`$$(2x-1)(y-2)=9$$
+$2x-1=1,\,3,\,9$ 이므로
+$$(1,11),\ (2,5),\ (5,3)$$
+$$\therefore\ \text{최댓값 } 12$$`,
+c:r`$22-4-11-7=0$ ✓`,k:r`자연수 조건 → 약수로 나누기`,a:r`$12$`},
+506:{h:r`두 근의 합과 곱에서 $a$ 를 없애요.`,
+p:r`$x^2-(a-1)x+2a+1=0$ 의 두 근이 모두 정수
+구하는 것: 모든 $a$ 의 합`,
+d:r`① 합·곱 ② $a$ 소거 ③ 약수`,
+s:r`$$\alpha+\beta=a-1,\quad\alpha\beta=2a+1$$
+$$\alpha\beta-2(\alpha+\beta)=3$$
+$$(\alpha-2)(\beta-2)=7$$
+두 근은 $(3,9)$ 또는 $(1,-5)$
+$$a=13\ \text{또는}\ -3$$
+$$\therefore\ 10$$`,
+c:r`$a=13$: $x^2-12x+27=(x-3)(x-9)$ ✓`,k:r`정수근 문제는 곱 꼴로 만든다.`,a:r`$10$`},
+507:{h:r`완전제곱식의 합으로 바꿔요.`,
+p:r`$5x^2+4xy+2y^2-2x+4y+5=0$
+($x,\ y$는 실수)
+구하는 것: $x+y$`,
+d:r`① 제곱의 합 ② 각각 $0$`,
+s:r`$$(2x+y)^2+(x-1)^2+(y+2)^2=0$$
+실수이므로 각 항이 $0$
+$$x=1,\ y=-2$$
+$$\therefore\ x+y=-1$$`,
+c:r`$5-8+8-2-8+5=0$ ✓`,k:r`$A^2+B^2+C^2=0$ → $A=B=C=0$`,a:r`③ $-1$`},
+508:{h:r`$(3x-y)^2$ 을 만들어요.`,
+p:r`$9x^2-6xy+2y^2-2y+1=0$
+($x,\ y$는 실수)
+구하는 것: $9x-y$`,
+d:r`① 제곱의 합 ② 각각 $0$`,
+s:r`$$(3x-y)^2+(y-1)^2=0$$
+$$y=1,\ x=\dfrac13$$
+$$\therefore\ 9x-y=2$$`,
+c:r`$1-2+2-2+1=0$ ✓`,k:r`실수 조건 → 완전제곱`,a:r`$2$`},
+509:{h:r`$x$ 에 대한 이차방정식으로 보고 판별식을 써요.`,
+p:r`$x^2+2xy+y^2-6x-3=0$
+($x,\ y$는 양의 정수)
+구하는 것: $xy$`,
+d:r`① $x$ 로 정리 ② $D\ge0$ ③ $y$ 대입`,
+s:r`$$x^2+2(y-3)x+y^2-3=0$$
+$$\dfrac D4=(y-3)^2-(y^2-3)=12-6y\ge0$$
+$$y=1,\ 2$$
+$y=2$: $(x-1)^2=0$, $x=1$
+$y=1$: $x$ 가 정수가 아님
+$$\therefore\ xy=2$$`,
+c:r`$1+4+4-6-3=0$ ✓`,k:r`실근 조건으로 범위를 좁힌다.`,a:r`$2$`},
+510:{h:r`$1+i$ 도 근이에요.`,
+p:r`$x^3+ax^2+bx+6=0$ 의 한 근이 $1-i$
+($a,\ b$는 실수)
+구하는 것: $a+b$`,
+d:r`① 켤레근 ② 세 근의 곱 ③ $x=1$ 대입`,
+s:r`나머지 근을 $k$ 라 하면
+$$2k=-6\ \Rightarrow\ k=-3$$
+$$f(x)=(x^2-2x+2)(x+3)$$
+$$f(1)=4=1+a+b+6$$
+$$\therefore\ a+b=-3$$`,
+c:r`전개: $x^3+x^2-4x+6$ ✓`,k:r`계수의 합은 $x=1$ 대입`,a:r`② $-3$`},
+511:{h:r`$\omega^3=-1$ 을 써서 분모를 간단히 해요.`,
+p:r`$x^2-x+1=0$ 의 한 근 $\omega$
+$x=\dfrac{2}{\omega^3+\omega}$ 가 $x^2+ax+b=0$ 의 한 근
+($a,\ b$는 실수)
+(교재의 분모 $\omega^2+\omega$ 는 오타라 $\omega^3+\omega$ 로 풀어요)
+구하는 것: $a+b$`,
+d:r`① 분모 간단히 ② $x$ 를 $\omega$ 로 ③ 이차방정식`,
+s:r`$$\omega^3+\omega=\omega-1=\omega^2$$
+$$x=\dfrac{2}{\omega^2}=-2\omega$$
+$\omega=-\dfrac x2$ 를 $\omega^2-\omega+1=0$ 에 대입하면
+$$x^2+2x+4=0$$
+$$\therefore\ a+b=6$$`,
+c:r`켤레근 $-2\overline{\omega}$: 합 $-2$, 곱 $4$ ✓`,k:r`실수 계수이면 켤레도 근`,a:r`④ $6$`},
+512:{h:r`인수정리로 $f(a)=0$`,
+p:r`$f(x)=x^3-(a+2)x^2+4x-2$ 가 $x-a$ 로 나누어떨어짐
+구하는 것: $a+f(1)$`,
+d:r`① $f(a)=0$ ② $a$ ③ $f(1)$`,
+s:r`$$f(a)=-2a^2+4a-2=0$$
+$$-2(a-1)^2=0\ \Rightarrow\ a=1$$
+$$f(1)=1-3+4-2=0$$
+$$\therefore\ a+f(1)=1$$`,
+c:r`$f(x)=(x-1)(x^2-2x+2)$ ✓`,k:r`나누어떨어짐 → 함숫값 $0$`,a:r`④ $1$`},
+513:{h:r`(일차식)×(일차식)=(정수) 꼴을 만들어요.`,
+p:r`$x^2-(m-5)x+m+2=0$ 의 두 근 $\alpha,\ \beta$ 가 자연수
+($\alpha<\beta$)
+구하는 것: 모든 정수 $m$ 의 합`,
+d:r`① 합·곱 ② $m$ 소거 ③ 약수`,
+s:r`$$\alpha\beta-(\alpha+\beta)=7$$
+$$(\alpha-1)(\beta-1)=8$$
+$$(\alpha,\beta)=(2,9),\ (3,5)$$
+$m=\alpha+\beta+5$ 이므로
+$$m=16,\ 13$$
+$$\therefore\ 29$$`,
+c:r`$m=13$: $x^2-8x+15=(x-3)(x-5)$ ✓`,k:r`자연수근 → 곱 꼴 만들기`,a:r`① $29$`},
+514:{h:r`첫 식을 $k$ 에 대해 정리해요.`,
+p:r`$\begin{cases}kx+(1-k)y=2k+1\\akx+(k+1)y=b+4k\end{cases}$ 가 $k$ 에 관계없이 일정한 근
+구하는 것: $a+b$`,
+d:r`① 첫 식의 항등식 ② $x,y$ ③ 둘째 식의 항등식`,
+s:r`첫 식: $k(x-y-2)+y-1=0$
+$$y=1,\ x=3$$
+둘째 식에 대입하면
+$$3ak+k+1=b+4k$$
+$$b=1,\ 3a+1=4\ \Rightarrow\ a=1$$
+$$\therefore\ a+b=2$$`,
+c:r`$3k+1-k=2k+1$ ✓`,k:r`$k$ 에 관계없이 → 항등식`,a:r`① $2$`},
+515:{h:r`먼저 $P(x)$ 의 차수를 정하고 $x=0,1,2$ 를 넣어요.`,
+p:r`$P(x^2)=x^3P(x-1)+x^2(4x+1)(x-1)(x-2)$
+구하는 것: $P(10)$`,
+d:r`① 차수 비교 ② 근 찾기 ③ $x=-1$ 대입`,
+s:r`차수를 비교하면 $P(x)$ 는 삼차식
+$x=0$: $P(0)=0$
+$x=1$: $P(1)=P(0)=0$
+$x=2$: $P(4)=8P(1)=0$
+$$P(x)=ax(x-1)(x-4)$$
+$x=-1$: $P(1)=-P(-2)-18$
+$$P(-2)=-18$$
+$$-36a=-18\ \Rightarrow\ a=\dfrac12$$
+$$\therefore\ P(10)=\dfrac12\cdot10\cdot9\cdot6=270$$`,
+c:r`$x^5$ 의 계수: $-8a+4=0$ 에서 $a=\dfrac12$ ✓`,k:r`식이 $0$ 이 되는 수를 대입해 인수를 찾는다.`,a:r`$270$`},
+516:{h:r`$\sqrt\alpha\sqrt\beta=-\sqrt{\alpha\beta}$ 는 둘 다 음수일 때예요.`,
+p:r`$\begin{cases}x^2+2xy-3y^2=0\\x^2-xy+y^2=9\end{cases}$ 의 해 $x=\alpha,\ y=\beta$
+$\sqrt\alpha\sqrt\beta=-\sqrt{\alpha\beta}$
+구하는 것: $\alpha+\beta$`,
+d:r`① 인수분해 ② 각각 대입 ③ 부호 조건`,
+s:r`$$(x-y)(x+3y)=0$$
+조건에서 $\alpha<0,\ \beta<0$
+$x=-3y$ 는 부호가 서로 달라 안 된다.
+$x=y$: $y^2=9$
+$$x=y=-3$$
+$$\therefore\ \alpha+\beta=-6$$`,
+c:r`$\sqrt{-3}\sqrt{-3}=-3=-\sqrt9$ ✓`,k:r`음수의 제곱근의 곱 → 부호 확인`,a:r`$-6$`},
+517:{h:r`두 식을 빼서 부호를 확인해요.`,
+p:r`ㄱ. $a>b$ 이면 $a-c>b-c$
+ㄴ. $a>b,\ c<0$ 이면 $\dfrac ac<\dfrac bc$
+ㄷ. $a>b>0,\ c>d>0$ 이면 $\dfrac ad>\dfrac bc$
+구하는 것: 옳은 것`,
+d:r`① 양변의 차 ② 부호 판단`,
+s:r`ㄱ. 같은 수를 빼도 방향이 그대로라 참
+ㄴ. 음수로 나누면 방향이 바뀌어 참
+ㄷ.
+$$\dfrac ad-\dfrac bc=\dfrac{ac-bd}{cd}>0$$
+$ac>bd$ 이므로 참`,
+c:r`$a=4,b=2,c=3,d=1$: $4>\dfrac23$ ✓`,k:r`대소 비교는 빼서 부호를 본다.`,a:r`⑤ ㄱ, ㄴ, ㄷ`},
+518:{h:r`음수를 넣어 반례를 찾아보세요.`,
+p:r`ㄱ. $a>b$ 이면 $a^2>b^2$
+ㄴ. $ab\ne0$ 이고 $a>b$ 이면 $\dfrac1a>\dfrac1b$
+ㄷ. $a>b,\ c>d$ 이면 $a+c>b+d$
+구하는 것: 옳은 것`,
+d:r`① 반례 찾기 ② 남은 것 확인`,
+s:r`ㄱ. $a=-2,\ b=-3$ 이면 $4<9$ 로 거짓
+ㄴ. $a=2,\ b=1$ 이면 $\dfrac12<1$ 로 거짓
+ㄷ. $a+c>b+c>b+d$ 로 참`,
+c:r`반례 하나면 거짓 ✓`,k:r`제곱·역수는 부호에 따라 방향이 달라진다.`,a:r`③ ㄷ`},
+519:{h:r`$x$ 의 계수 $a-1$ 의 부호를 따져요.`,
+p:r`$(a-1)x+1>b+2$
+ㄱ. $a>1$ 이면 $x>\dfrac{b+1}{a-1}$
+ㄴ. $a=1,\ b<-1$ 이면 해는 무수히 많다
+ㄷ. $a=1,\ b=-1$ 이면 $x=0$
+구하는 것: 옳은 것`,
+d:r`① $(a-1)x>b+1$ ② 경우별 확인`,
+s:r`$$(a-1)x>b+1$$
+ㄱ. 양수로 나누므로 참
+ㄴ. $0>b+1$ 이 항상 성립해 참
+ㄷ. $0>0$ 이 되어 해가 없으므로 거짓`,
+c:r`ㄷ: $x=0$ 을 넣으면 $1>1$ 이라 거짓 ✓`,k:r`계수가 $0$ 이면 남은 수의 참·거짓을 본다.`,a:r`③ ㄱ, ㄴ`},
+520:{h:r`해가 없으려면 $x$ 의 계수가 $0$ 이어야 해요.`,
+p:r`$2x-a<bx+5$ 의 해가 없음
+구하는 것: $ab$ 의 최댓값`,
+d:r`① 정리 ② 계수 $0$ ③ 우변 조건`,
+s:r`$$(2-b)x<a+5$$
+$$b=2,\quad a+5\le0$$
+$$a\le-5$$
+$$ab=2a\le-10$$
+따라서 최댓값은 $-10$`,
+c:r`$a=-5,b=2$: $0<0$ 으로 해 없음 ✓`,k:r`$0\cdot x<k$ 가 해가 없으려면 $k\le0$`,a:r`① $-10$`},
+521:{h:r`모든 실수가 해 → $x$ 의 계수가 $0$`,
+p:r`$3ax+a>bx+b$ 의 해가 모든 실수
+($a,\ b$는 실수)
+구하는 것: $bx-2a<4b+5ax$ 의 해`,
+d:r`① 첫 식 조건 ② $b$ 와 $a$ 의 부호 ③ 대입`,
+s:r`$$(3a-b)x>b-a$$
+$$b=3a,\quad b-a=2a<0\ \Rightarrow\ a<0$$
+$$3ax-2a<12a+5ax$$
+$$-2ax<14a$$
+$-2a>0$ 이므로
+$$x<-7$$`,
+c:r`$a=-1$: $2x<-14$ ✓`,k:r`문자로 나눌 때는 부호를 확인한다.`,a:r`② $x<-7$`},
+522:{h:r`각 부등식을 풀고 겹치는 부분을 봐요.`,
+p:r`$\begin{cases}2x+3<7\\3x\le5x+2\end{cases}$
+구하는 것: 정수 해의 개수`,
+d:r`① 각각 풀기 ② 공통부분 ③ 정수 세기`,
+s:r`$$x<2,\qquad x\ge-1$$
+$$-1\le x<2$$
+정수는 $-1,0,1$ 의 $3$개`,
+c:r`$x=2$: $7<7$ 거짓 ✓`,k:r`끝값의 포함 여부를 확인한다.`,a:r`③ $3$`},
+523:{h:r`$A<B\le C$ 는 $A<B$ 와 $B\le C$ 로 나눠요.`,
+p:r`$2x-1<3x-3\le x+3$
+구하는 것: 해`,
+d:r`① 두 부등식 ② 공통부분`,
+s:r`$2x-1<3x-3$ 에서 $x>2$
+$3x-3\le x+3$ 에서 $x\le3$
+$$\therefore\ 2<x\le3$$`,
+c:r`$x=3$: $5<6\le6$ ✓`,k:r`가운데 식을 두 번 쓴다.`,a:r`③ $2<x\le3$`},
+524:{h:r`각 해를 구해 주어진 범위와 비교해요.`,
+p:r`$\begin{cases}2x+a\ge10\\6x+3\le2x+23\end{cases}$ 의 해가 $1\le x\le b$
+구하는 것: $a+b$`,
+d:r`① 각각 풀기 ② 끝값 비교`,
+s:r`$$x\ge\dfrac{10-a}{2},\qquad x\le5$$
+$$\dfrac{10-a}2=1\ \Rightarrow\ a=8$$
+$$b=5$$
+$$\therefore\ a+b=13$$`,
+c:r`$2+8=10$ ✓`,k:r`부등호 방향이 같은 끝값끼리 맞춘다.`,a:r`⑤ $13$`},
+525:{h:r`해가 존재하려면 두 범위가 겹쳐야 해요.`,
+p:r`$2x+k\le3x-1<x+9$ 의 해가 존재
+구하는 것: 가장 큰 정수 $k$`,
+d:r`① 두 부등식 ② 겹칠 조건 ③ 최대 정수`,
+s:r`$$x\ge k+1,\qquad x<5$$
+겹치려면
+$$k+1<5\ \Rightarrow\ k<4$$
+따라서 가장 큰 정수는 $3$`,
+c:r`$k=4$ 이면 $x\ge5,\ x<5$ 로 해 없음 ✓`,k:r`경계에서 겹치는지 직접 확인`,a:r`① $3$`},
+526:{h:r`수직선에 $x<3$ 을 먼저 그려요.`,
+p:r`$\begin{cases}3x-4<5\\2x>a\end{cases}$ 의 정수 해가 하나
+구하는 것: $a$ 의 범위`,
+d:r`① 각각 풀기 ② 남는 정수 ③ 끝값 확인`,
+s:r`$$\dfrac a2<x<3$$
+정수 해가 $2$ 하나이려면
+$$1\le\dfrac a2<2$$
+$$\therefore\ 2\le a<4$$`,
+c:r`$a=2$: $1<x<3$ 이라 정수 $2$ ✓`,k:r`경계가 정수일 때 포함 여부를 넣어 본다.`,a:r`① $2\le a<4$`},
+527:{h:r`소금의 양으로 부등식을 세워요.`,
+p:r`$25\%$ 소금물 $200$g 에 $10\%$ 소금물 섞기
+$15\%$ 이상 $20\%$ 미만
+구하는 것: $10\%$ 소금물의 양`,
+d:r`① 섞는 양 $x$ ② 소금의 양 ③ 연립`,
+s:r`소금의 양은 $50+\dfrac{x}{10}$
+$$15(200+x)\le5000+10x<20(200+x)$$
+$$x\le400,\quad x>100$$
+$$\therefore\ 100<x\le400$$`,
+c:r`$x=400$: $\dfrac{90}{600}=15\%$ ✓`,k:r`농도 문제는 소금의 양으로`,a:r`③ $100$g 초과 $400$g 이하`},
+528:{h:r`의자가 $x$개이면 학생은 $5x+8$명이에요.`,
+p:r`한 의자에 $5$명씩 앉으면 $8$명이 남음
+$6$명씩 앉으면 의자 $1$개가 남음
+구하는 것: 의자의 최대 개수`,
+d:r`① 학생 수 ② 마지막 의자의 인원 ③ 연립`,
+s:r`$6$명씩이면 $x-2$개는 가득, 한 개에 $1$~$6$명
+$$6(x-2)+1\le5x+8\le6(x-1)$$
+$$14\le x\le19$$
+따라서 최대 $19$개`,
+c:r`$x=19$: 학생 $103$명 $=6\cdot17+1$ ✓`,k:r`남는 의자 뒤의 “마지막 의자” 인원 범위`,a:r`⑤ $19$`},
+529:{h:r`방이 $a$개이면 학생은 $4a+16$명이에요.`,
+p:r`한 방에 $4$명씩 자면 $16$명이 남음
+$5$명씩 자면 방 $4$개가 남음
+구하는 것: 방 개수의 최솟값과 최댓값의 합`,
+d:r`① 학생 수 ② 마지막 방의 인원 ③ 연립`,
+s:r`$$5(a-5)+1\le4a+16\le5(a-4)$$
+$$36\le a\le40$$
+$$\therefore\ 36+40=76$$`,
+c:r`$a=40$: $176=5\cdot35+1$ ✓`,k:r`마지막 방은 $1$명 이상 $5$명 이하`,a:r`② $76$`},
+530:{h:r`$|A|<k$ 는 사이, $|A|>k$ 는 바깥이에요.`,
+p:r`(1) $|x|<5$
+(2) $|x|\ge3$
+(3) $|2x-1|<3$
+(4) $|x+3|\ge5$
+(5) $2<|x|<5$
+(6) $3\le|x+1|\le5$
+구하는 것: 각 해`,
+d:r`① 절댓값 풀기 ② 정리`,
+s:r`(1) $-5<x<5$
+(2) $x\le-3$ 또는 $x\ge3$
+(3) $-3<2x-1<3$ 에서 $-1<x<2$
+(4) $x\le-8$ 또는 $x\ge2$
+(5) $-5<x<-2$ 또는 $2<x<5$
+(6) $-6\le x\le-4$ 또는 $2\le x\le4$`,
+c:r`(4) $x=2$: $|5|\ge5$ ✓`,k:r`$a<|x|<b$ → $-b<x<-a$ 또는 $a<x<b$`,a:r`(1) $-5<x<5$
+(2) $x\le-3,\ x\ge3$
+(3) $-1<x<2$
+(4) $x\le-8,\ x\ge2$
+(5) $-5<x<-2,\ 2<x<5$
+(6) $-6\le x\le-4,\ 2\le x\le4$`},
+531:{h:r`$-9<2x-1<9$`,
+p:r`$|2x-1|<9$ 의 해가 $a<x<b$
+구하는 것: $a+b$`,
+d:r`① 절댓값 풀기 ② $a,b$`,
+s:r`$$-9<2x-1<9$$
+$$-4<x<5$$
+$$\therefore\ a+b=1$$`,
+c:r`중심 $\dfrac12$ 의 두 배 $1$ ✓`,k:r`$|ax+b|<c$ → $-c<ax+b<c$`,a:r`$1$`},
+532:{h:r`$4x-5$ 가 $0$ 이 되는 $\dfrac54$ 로 나눠요.`,
+p:r`$|4x-5|<2x+4$
+구하는 것: 정수 해의 개수`,
+d:r`① 범위 나누기 ② 합치기 ③ 정수 세기`,
+s:r`$x<\dfrac54$: $-4x+5<2x+4$
+$$\dfrac16<x<\dfrac54$$
+$x\ge\dfrac54$: $4x-5<2x+4$
+$$\dfrac54\le x<\dfrac92$$
+합치면 $\dfrac16<x<\dfrac92$
+정수는 $1,2,3,4$ 의 $4$개`,
+c:r`$x=4$: $11<12$ ✓`,k:r`구간별 해는 합친다.`,a:r`$4$`},
+533:{h:r`$|x+3|$ 의 최솟값은 $0$ 이에요.`,
+p:r`$|x+3|-4\ge\dfrac23k$ 의 해가 모든 실수
+구하는 것: 정수 $k$ 의 최댓값`,
+d:r`① 좌변의 최솟값 ② 부등식`,
+s:r`좌변의 최솟값은 $-4$ 이므로
+$$-4\ge\dfrac23k$$
+$$k\le-6$$
+따라서 최댓값은 $-6$`,
+c:r`$k=-6$: $|x+3|\ge0$ ✓`,k:r`항상 성립 → 최솟값으로 판단`,a:r`② $-6$`},
+534:{h:r`절댓값은 $0$ 이상이에요.`,
+p:r`$|x-5|\le\dfrac23a-6$ 의 해가 없음
+($a$는 양의 정수)
+구하는 것: $a$ 의 개수`,
+d:r`① 우변이 음수 ② 양의 정수 세기`,
+s:r`$$\dfrac23a-6<0\ \Rightarrow\ a<9$$
+$a=1,2,\cdots,8$ 의 $8$개`,
+c:r`$a=9$ 이면 $x=5$ 가 해 ✓`,k:r`$|x|\le k$ 가 해가 없으려면 $k<0$`,a:r`$8$`},
+535:{h:r`$x=2$ 를 기준으로 나눠요.`,
+p:r`$|-x+2|\le x+1$
+구하는 것: 해`,
+d:r`① 범위 나누기 ② 합치기`,
+s:r`$x\ge2$: $x-2\le x+1$ 은 항상 성립
+$x<2$: $-x+2\le x+1$
+$$\dfrac12\le x<2$$
+$$\therefore\ x\ge\dfrac12$$`,
+c:r`$x=\dfrac12$: $\dfrac32\le\dfrac32$ ✓`,k:r`구간의 해를 합친다.`,a:r`① $x\ge\dfrac12$`},
+536:{h:r`$x=-1,\ 2$ 가 경계예요.`,
+p:r`$|x+1|+|x-2|<7$
+(1) $x<-1$
+(2) $-1\le x<2$
+(3) $x\ge2$
+구하는 것: 구간별 풀이와 해`,
+d:r`① 구간별로 절댓값 풀기 ② 범위 확인 ③ 합치기`,
+s:r`(1) $-2x+1<7$ 에서 $-3<x<-1$
+(2) $3<7$ 이 항상 성립해 $-1\le x<2$
+(3) $2x-1<7$ 에서 $2\le x<4$
+합치면
+$$-3<x<4$$`,
+c:r`$x=4$: $5+2=7$ 이라 제외 ✓`,k:r`절댓값 두 개 → 세 구간`,a:r`$-3<x<4$`},
+537:{h:r`$\sqrt{x^2-6x+9}=|x-3|$`,
+p:r`$|x+1|\le4-\sqrt{x^2-6x+9}$
+구하는 것: 해`,
+d:r`① 절댓값으로 바꾸기 ② 구간별 풀이`,
+s:r`$$|x+1|+|x-3|\le4$$
+$-1$ 과 $3$ 사이의 거리가 $4$ 이므로
+$$-1\le x\le3$$`,
+c:r`$x=0$: $1+3=4$ ✓`,k:r`$\sqrt{A^2}=|A|$`,a:r`⑤ $-1\le x\le3$`},
+538:{h:r`왼쪽 부등식을 구간별로 풀어요.`,
+p:r`$|x+1|+|x-3|\le8$ 의 해와 $|x-a|\le4$ 의 해가 일치
+구하는 것: $a$`,
+d:r`① 첫 식의 해 ② 둘째 식의 해 ③ 비교`,
+s:r`첫 식의 해는 $-3\le x\le5$
+$|x-a|\le4$ 의 해는 $a-4\le x\le a+4$
+$$\therefore\ a=1$$`,
+c:r`$1-4=-3,\ 1+4=5$ ✓`,k:r`해의 중심이 $a$`,a:r`$1$`},
+539:{h:r`$x=-1,\ 1$ 로 나눠요.`,
+p:r`$3|x+1|+2|x-1|\le10$
+구하는 것: $x$ 의 최댓값과 최솟값의 합`,
+d:r`① 구간별 풀이 ② 합치기`,
+s:r`$x<-1$: $-5x-1\le10$ 에서 $x\ge-\dfrac{11}5$
+$-1\le x<1$: $x+5\le10$ 은 항상 성립
+$x\ge1$: $5x+1\le10$ 에서 $x\le\dfrac95$
+$$-\dfrac{11}5+\dfrac95=-\dfrac25$$`,
+c:r`$x=\dfrac95$: $3\cdot\dfrac{14}5+2\cdot\dfrac45=10$ ✓`,k:r`양 끝 구간에서 최대·최소`,a:r`② $-\dfrac25$`},
+540:{h:r`양변이 $0$ 이상이니 제곱해도 돼요.`,
+p:r`$|2x+3|<|x-4|$ 의 해가 $a<x<b$
+구하는 것: $\dfrac ab$`,
+d:r`① 제곱 ② 이차부등식 ③ $a,b$`,
+s:r`$$(2x+3)^2<(x-4)^2$$
+$$3x^2+20x-7<0$$
+$$(3x-1)(x+7)<0$$
+$$-7<x<\dfrac13$$
+$$\therefore\ \dfrac ab=-21$$`,
+c:r`$x=0$: $3<4$ ✓`,k:r`$|A|<|B|$ ⇔ $A^2<B^2$`,a:r`③ $-21$`},
+541:{h:r`$x=-2,\ 3$ 으로 나눠요.`,
+p:r`$|x+2|-3|x-3|\ge1$
+구하는 것: 정수 해의 개수`,
+d:r`① 구간별 풀이 ② 합치기 ③ 정수 세기`,
+s:r`$x<-2$: $2x-11\ge1$ 은 해 없음
+$-2\le x<3$: $4x-7\ge1$ 에서 $2\le x<3$
+$x\ge3$: $-2x+11\ge1$ 에서 $3\le x\le5$
+$$2\le x\le5$$
+정수는 $4$개`,
+c:r`$x=2$: $4-3=1$ ✓`,k:r`구간 조건과 겹치는 부분만 해`,a:r`① $4$`},
+542:{h:r`두 부등식으로 나눠서 풀어요.`,
+p:r`$|x-2|\le|x-3|<-x+4$
+구하는 것: $x$ 의 범위`,
+d:r`① 왼쪽 부등식 ② 오른쪽 부등식 ③ 공통부분`,
+s:r`$|x-2|\le|x-3|$ 은 $2$ 에 더 가깝거나 같은 점
+$$x\le\dfrac52$$
+$x\le\dfrac52$ 에서 $|x-3|=3-x$ 이고 $3-x<4-x$ 는 항상 성립
+$$\therefore\ x\le\dfrac52$$`,
+c:r`$x=0$: $2\le3<4$ ✓`,k:r`거리로 보면 빠르다.`,a:r`$x\le\dfrac52$`},
+543:{h:r`$\sqrt{x^2+6x+9}=|x+3|$`,
+p:r`$|x-1|+\sqrt{x^2+6x+9}\le x+7$ 의 해와 $|2x-b|\le a$ 의 해가 일치
+($a>0$)
+구하는 것: $ab$`,
+d:r`① 첫 식 풀기 ② 둘째 식의 해 ③ 비교`,
+s:r`$$|x-1|+|x+3|\le x+7$$
+구간별로 풀면 $-3\le x\le5$
+$|2x-b|\le a$ 의 해는
+$$\dfrac{b-a}{2}\le x\le\dfrac{b+a}{2}$$
+$$b=2,\ a=8$$
+$$\therefore\ ab=16$$`,
+c:r`$|2\cdot5-2|=8$ ✓`,k:r`양 끝의 합이 $b$, 차가 $a$`,a:r`⑤ $16$`},
+544:{h:r`$\sqrt{x^2-2x+1}=|x-1|$`,
+p:r`$|2x-5|+2\sqrt{x^2-2x+1}\le9$ 의 해와 $2x^2+ax+b\le0$ 의 해가 일치
+구하는 것: $a+b$`,
+d:r`① 절댓값 부등식 ② 이차식 만들기 ③ 계수`,
+s:r`$$|2x-5|+2|x-1|\le9$$
+구간별로 풀면
+$$-\dfrac12\le x\le4$$
+$$2\left(x+\dfrac12\right)(x-4)=2x^2-7x-4$$
+$$\therefore\ a+b=-11$$`,
+c:r`$x=4$: $3+6=9$ ✓`,k:r`$x^2$ 의 계수 $2$ 를 곱하는 것을 잊지 않는다.`,a:r`⑤ $-11$`},
+545:{h:r`해의 가운데는 $x=-1$ 이에요.`,
+p:r`$|x+3|+|x-1|\le k$ 의 정수 해가 $7$개
+($k>4$)
+구하는 것: 정수 $k$ 의 합`,
+d:r`① 해 구하기 ② 정수 $7$개 ③ $k$`,
+s:r`$k>4$ 이므로
+$$-1-\dfrac k2\le x\le-1+\dfrac k2$$
+정수가 $-4,\cdots,2$ 의 $7$개이려면
+$$3\le\dfrac k2<4$$
+$$k=6,\ 7\ \Rightarrow\ 13$$`,
+c:r`$k=6$: $-4\le x\le2$ ✓`,k:r`대칭인 해는 중심부터 센다.`,a:r`④ $13$`},
+546:{h:r`$x$축 위쪽이면 $>0$, 아래쪽이면 $<0$`,
+p:r`$y=ax^2+bx+c\ (a>0)$ 의 그래프가 $x$축과 $x=-1,\ 2$ 에서 만남
+구하는 것: (1) $ax^2+bx+c>0$
+(2) $ax^2+bx+c<0$
+(3) $ax^2+bx+c\ge0$
+(4) $ax^2+bx+c\le0$`,
+d:r`① 그래프 확인 ② 위·아래 범위`,
+s:r`@G(1) $x<-1$ 또는 $x>2$
+(2) $-1<x<2$
+(3) $x\le-1$ 또는 $x\ge2$
+(4) $-1\le x\le2$`,
+g:{h:"x",v:"y",x:[-2.6,3.6],c:[[x=>(x+1)*(x-2),-2.3,3.3]],pt:[[-1,0,"-1"],[2,0,"2"]]},
+c:r`$x=0$ 에서 그래프가 아래 → (2)에 포함 ✓`,k:r`등호가 있으면 근도 포함`,a:r`(1) $x<-1,\ x>2$
+(2) $-1<x<2$
+(3) $x\le-1,\ x\ge2$
+(4) $-1\le x\le2$`},
+547:{h:r`(2)는 포물선이 직선보다 위에 있는 범위예요.`,
+p:r`$y=ax^2+bx+c$ 는 $x=-1,\ 3$ 에서 $x$축과 만남
+직선 $y=mx+n$ 과는 $x=-2,\ 5$ 에서 만남
+구하는 것: (1) $ax^2+bx+c\le0$
+(2) $ax^2+bx+c>mx+n$`,
+d:r`① $x$축과 비교 ② 직선과 비교`,
+s:r`@G(1) 포물선이 $x$축에 닿거나 아래인 범위
+$$-1\le x\le3$$
+(2) 포물선이 직선보다 위인 범위
+$$x<-2\ \text{또는}\ x>5$$`,
+g:{h:"x",v:"y",x:[-3.4,6.4],c:[[x=>(x+1)*(x-3),-2.8,5.6],[x=>x+7,-3.2,6]],pt:[[-2,5,"-2"],[5,12,"5"],[-1,0,"-1"],[3,0,"3"]]},
+c:r`$x=0$ 에서 포물선이 직선 아래 ✓`,k:r`$f(x)>g(x)$ → 그래프의 위아래 비교`,a:r`(1) $-1\le x\le3$
+(2) $x<-2,\ x>5$`},
+548:{h:r`포물선이 직선보다 위에 있거나 만나는 범위예요.`,
+p:r`$y=f(x)$ 와 직선 $y=g(x)$ 가 $x=-6,\ 2$ 에서 만남
+($f(x)$의 그래프는 위로 볼록)
+$f(x)\ge g(x)$ 의 해 $\alpha\le x\le\beta$
+구하는 것: $\beta-\alpha$`,
+d:r`① 교점 ② 위쪽인 범위`,
+s:r`@G두 교점 사이에서 $f(x)\ge g(x)$
+$$\alpha=-6,\ \beta=2$$
+$$\therefore\ \beta-\alpha=8$$`,
+g:{h:"x",v:"y",x:[-8,6],c:[[x=>16-x*x,-7,5.2],[x=>4*x+4,-7.5,3.5]],pt:[[-6,-20,"-6"],[2,12,"2"]]},
+c:r`$x$ 축과의 교점 $\pm4$ 는 필요 없는 값 ✓`,k:r`$f(x)$ 와 $g(x)$ 의 비교는 교점의 $x$좌표`,a:r`$8$`},
+549:{h:r`$ax^2+bx+c\le mx+n$ 과 같은 식이에요.`,
+p:r`$y=ax^2+bx+c$ 와 $y=mx+n$ 이 $x=1,\ 6$ 에서 만남
+$ax^2+(b-m)x+c-n\le0$
+구하는 것: 정수 해의 개수`,
+d:r`① 식 바꾸기 ② 아래쪽 범위 ③ 정수 세기`,
+s:r`@G포물선이 직선에 닿거나 아래인 범위
+$$1\le x\le6$$
+정수는 $6$개`,
+g:{h:"x",v:"y",x:[-0.8,7.4],c:[[x=>(x-2)*(x-4),0,7],[x=>x+2,-0.3,7]],pt:[[1,3,"1"],[6,8,"6"],[2,0,"2"],[4,0,"4"]]},
+c:r`$x$절편 $2,4$ 가 아니라 교점 $1,6$ 을 쓴다 ✓`,k:r`이항하면 두 그래프의 비교`,a:r`③ $6$`},
+550:{h:r`$f(x)\le g(x)$ 를 뜻해요.`,
+p:r`$f(x)=ax^2+bx+c$ (아래로 볼록)
+$g(x)=px^2+qx+r$ (위로 볼록)
+두 그래프는 $x=-1,\ 3$ 에서 만남
+$(a-p)x^2+(b-q)x+c-r\le0$ 의 해 $\alpha\le x\le\beta$
+구하는 것: $\alpha+\beta$`,
+d:r`① $f\le g$ ② 교점 사이`,
+s:r`@G$f(x)\le g(x)$ 인 범위는 두 교점 사이
+$$-1\le x\le3$$
+$$\therefore\ \alpha+\beta=2$$`,
+g:{h:"x",v:"y",x:[-3,4.6],c:[[x=>x*x-4*x-2,-1.8,4.4],[x=>4-x*x,-2.8,3.4]],pt:[[-1,3,"-1"],[3,-5,"3"]]},
+c:r`$x=1$: $f<g$ ✓`,k:r`$x$절편 $\pm2$ 가 아니라 교점을 본다.`,a:r`④ $2$`},
+551:{h:r`인수분해, 근의 공식, 완전제곱식 순서로 확인해요.`,
+p:r`(1) $x^2-2x-3>0$
+(2) $x^2-3x-10<0$
+(3) $-3x^2+2x+1\ge0$
+(4) $x^2-2x-1\ge0$
+(5) $x^2-2x+4>0$
+(6) $-2x^2+x-4>0$
+구하는 것: 각 해`,
+d:r`① 최고차항 양수로 ② 근 구하기 ③ 범위`,
+s:r`(1) $(x-3)(x+1)>0$ 에서 $x<-1$ 또는 $x>3$
+(2) $(x-5)(x+2)<0$ 에서 $-2<x<5$
+(3) $(3x+1)(x-1)\le0$ 에서 $-\dfrac13\le x\le1$
+(4) 근이 $1\pm\sqrt2$ 이므로 $x\le1-\sqrt2$ 또는 $x\ge1+\sqrt2$
+(5) $(x-1)^2+3>0$ 이므로 모든 실수
+(6) $2x^2-x+4<0$ 은 $D<0$ 이라 해가 없다`,
+c:r`(3) $x=0$: $1\ge0$ ✓`,k:r`음수를 곱하면 부등호가 바뀐다.`,a:r`(1) $x<-1,\ x>3$
+(2) $-2<x<5$
+(3) $-\dfrac13\le x\le1$
+(4) $x\le1-\sqrt2,\ x\ge1+\sqrt2$
+(5) 모든 실수
+(6) 해가 없다`},
+552:{h:r`$x^2=|x|^2$`,
+p:r`$x^2-5|x|+4\le0$
+구하는 것: 정수 해의 개수`,
+d:r`① $|x|$ 로 인수분해 ② 범위 ③ 정수 세기`,
+s:r`$$(|x|-1)(|x|-4)\le0$$
+$$1\le|x|\le4$$
+정수는 $\pm1,\pm2,\pm3,\pm4$ 의 $8$개`,
+c:r`$x=0$: $4\le0$ 거짓 ✓`,k:r`$|x|$ 를 한 문자로`,a:r`$8$`},
+553:{h:r`$[x]$ 를 한 문자로 놓아요.`,
+p:r`$[x]^2+[x]-6<0$ 의 해가 $a\le x<b$
+구하는 것: $ab$`,
+d:r`① 인수분해 ② 정수 ③ $x$ 범위`,
+s:r`$$([x]+3)([x]-2)<0$$
+$$-3<[x]<2$$
+$$[x]=-2,-1,0,1$$
+$$-2\le x<2$$
+$$\therefore\ ab=-4$$`,
+c:r`$x=2$: $4+2-6=0$ 이라 제외 ✓`,k:r`$[x]=n$ → $n\le x<n+1$`,a:r`③ $-4$`},
+554:{h:r`(1)은 $|x|$, (2)는 $|x-1|$ 을 한 문자로`,
+p:r`(1) $x^2-3|x|+2\le0$
+(2) $x^2-2x-2<2|x-1|$
+구하는 것: 각 해`,
+d:r`① 치환 ② 이차부등식 ③ 되돌리기`,
+s:r`(1) $(|x|-1)(|x|-2)\le0$
+$$1\le|x|\le2$$
+$$-2\le x\le-1\ \text{또는}\ 1\le x\le2$$
+(2) $|x-1|=t$ 로 놓으면 $t^2-3<2t$
+$$(t-3)(t+1)<0\ \Rightarrow\ t<3$$
+$$-2<x<4$$`,
+c:r`(2) $x=1$: $-3<0$ ✓`,k:r`$x^2-2x=(x-1)^2-1$`,a:r`(1) $-2\le x\le-1,\ 1\le x\le2$
+(2) $-2<x<4$`},
+555:{h:r`$[x-1]=[x]-1$`,
+p:r`(1) $2[x]^2-[x]-6<0$
+(2) $[x-1]^2-5[x]+9\le0$
+구하는 것: 각 해`,
+d:r`① $[x]=t$ ② 정수 범위 ③ $x$ 범위`,
+s:r`(1) $(2t+3)(t-2)<0$
+$$t=-1,0,1\ \Rightarrow\ -1\le x<2$$
+(2) $(t-1)^2-5t+9\le0$
+$$(t-2)(t-5)\le0$$
+$$t=2,3,4,5\ \Rightarrow\ 2\le x<6$$`,
+c:r`(2) $x=6$: $25-30+9>0$ ✓`,k:r`정수를 더하면 가우스 밖으로 나온다.`,a:r`(1) $-1\le x<2$
+(2) $2\le x<6$`},
+556:{h:r`해가 $-1<x<4$ 인 식을 직접 만들어요.`,
+p:r`$x^2+(a+b)x+b<0$ 의 해가 $-1<x<4$
+($a,\ b$는 실수)
+구하는 것: $a-b$`,
+d:r`① 식 만들기 ② 계수 비교`,
+s:r`$$(x+1)(x-4)=x^2-3x-4<0$$
+$$a+b=-3,\quad b=-4$$
+$$a=1$$
+$$\therefore\ a-b=5$$`,
+c:r`$x^2-3x-4=0$ 의 근 $-1,4$ ✓`,k:r`해 → 인수 → 계수 비교`,a:r`$5$`},
+557:{h:r`부등호가 $>$ 인데 해가 사이이니 $a<0$`,
+p:r`$ax^2+bx+2>0$ 의 해가 $-\dfrac14<x<2$
+($a,\ b$는 실수)
+구하는 것: $a+b$`,
+d:r`① 식 만들기 ② 상수항 맞추기 ③ $a,b$`,
+s:r`$$a\left(x+\dfrac14\right)(x-2)>0\quad(a<0)$$
+$$ax^2-\dfrac74ax-\dfrac a2>0$$
+$$-\dfrac a2=2\ \Rightarrow\ a=-4$$
+$$b=7$$
+$$\therefore\ a+b=3$$`,
+c:r`$-4x^2+7x+2=-(4x+1)(x-2)$ ✓`,k:r`상수항이 주어진 쪽에 맞춘다.`,a:r`⑤ $3$`},
+558:{h:r`557번과 같은 방법이에요.`,
+p:r`$ax^2+bx+2>0$ 의 해가 $-\dfrac14<x<2$
+($a,\ b$는 실수)
+구하는 것: $a+b$`,
+d:r`① 식 만들기 ② 계수 비교`,
+s:r`$$-(4x+1)(x-2)>0$$
+$$-4x^2+7x+2>0$$
+$$a=-4,\ b=7$$
+$$\therefore\ a+b=3$$`,
+c:r`$x=0$: $2>0$ ✓`,k:r`해가 사이 + $>0$ → $a<0$`,a:r`⑤ $3$`},
+559:{h:r`근이 역수인 방정식은 계수를 뒤집어요.`,
+p:r`$2x^2-4x+1<0$ 의 해 $\alpha<x<\beta$
+$ax^2+bx+c<0$ 의 해 $\dfrac1\beta<x<\dfrac1\alpha$
+구하는 것: $(a+b)x^2+(b+c)x+4c>0$ 의 정수 해의 최댓값`,
+d:r`① 역수근 방정식 ② $a,b,c$ 비 ③ 부등식`,
+s:r`계수를 뒤집으면 $x^2-4x+2=0$
+$$b=-4a,\ c=2a\quad(a>0)$$
+$$-3ax^2-2ax+8a>0$$
+$$3x^2+2x-8<0$$
+$$-2<x<\dfrac43$$
+따라서 최댓값 $1$`,
+c:r`$x=1$: $-3-2+8>0$ ✓`,k:r`$a>0$ 인지 부등호로 확인`,a:r`③ $1$`},
+560:{h:r`$x$ 자리에 $2x+1$ 을 넣어요.`,
+p:r`$f(x)<0$ 의 해가 $3<x<7$
+구하는 것: $f(2x+1)<0$ 의 정수 해의 개수`,
+d:r`① 치환 ② 범위 ③ 정수`,
+s:r`$$3<2x+1<7$$
+$$1<x<3$$
+정수는 $2$ 의 $1$개`,
+c:r`$x=2$: $f(5)<0$ ✓`,k:r`$f(ax+b)$ → $x$ 대신 $ax+b$`,a:r`$1$`},
+561:{h:r`$f(x)\le0$ 의 해를 먼저 써요.`,
+p:r`$f(x)>0$ 의 해가 $-2<x<4$
+구하는 것: $f(2x-3)\le0$ 의 해`,
+d:r`① $f(x)\le0$ ② 치환`,
+s:r`$f(x)\le0$ 의 해는 $x\le-2$ 또는 $x\ge4$
+$$2x-3\le-2\ \text{또는}\ 2x-3\ge4$$
+$$x\le\dfrac12\ \text{또는}\ x\ge\dfrac72$$`,
+c:r`$x=2$: $f(1)>0$ 이라 제외 ✓`,k:r`반대 부등식의 해는 여집합`,a:r`$x\le\dfrac12$ 또는 $x\ge\dfrac72$`},
+562:{h:r`축이 $x=3$ 이니 $f(0)=f(6)$`,
+p:r`위로 볼록한 $y=f(x)$ 가 $x=1,\ 5$ 에서 $x$축과 만남
+$f(-2x+3)>f(0)$
+구하는 것: 정수 해의 개수`,
+d:r`① 축 ② $f(t)>f(0)$ 인 $t$ ③ $x$`,
+s:r`@G$f(t)>f(0)=f(6)$ 인 범위는 $0<t<6$
+$$0<-2x+3<6$$
+$$-\dfrac32<x<\dfrac32$$
+정수는 $-1,0,1$ 의 $3$개`,
+g:{h:"x",v:"y",x:[-0.8,7],c:[[x=>-(x-1)*(x-5),-0.1,6.1]],pt:[[1,0,"1"],[5,0,"5"],[6,-5,"6"]]},
+c:r`$x=0$: $f(3)>f(0)$ ✓`,k:r`같은 높이의 점은 축에 대칭`,a:r`① $3$`},
+563:{h:r`$f(x)\le0$ 의 해는 $-2\le x\le3$`,
+p:r`$y=f(x)$ 는 아래로 볼록하고 $(-2,\,0),\ (3,\,0)$ 을 지남
+$f\left(\dfrac{x-k}{3}\right)\le0$ 의 해 $-8\le x\le7$
+$f\left(\dfrac{x-k}{2}\right)\le0$ 의 해 $\alpha\le x\le\beta$
+구하는 것: $\alpha\beta$`,
+d:r`① 첫 식으로 $k$ ② 둘째 식 풀기`,
+s:r`@G$$-2\le\dfrac{x-k}3\le3$$
+$$k-6\le x\le k+9\ \Rightarrow\ k=-2$$
+$$-2\le\dfrac{x+2}{2}\le3$$
+$$-6\le x\le4$$
+$$\therefore\ \alpha\beta=-24$$`,
+g:{h:"x",v:"y",x:[-3.6,4.6],c:[[x=>(x+2)*(x-3),-3.2,4.2]],pt:[[-2,0,"-2"],[3,0,"3"]]},
+c:r`$k=-2$: $k+9=7$ ✓`,k:r`괄호 안을 통째로 $-2$ 와 $3$ 사이에`,a:r`② $-24$`},
+564:{h:r`$(x+3)^2\le a^2$`,
+p:r`$x^2+6x+9-a^2\le0$ 의 정수 해가 $7$개
+($a$는 자연수)
+구하는 것: $a$`,
+d:r`① 해 ② 정수 개수`,
+s:r`$$(x+3)^2\le a^2$$
+$$-3-a\le x\le-3+a$$
+$$2a+1=7\ \Rightarrow\ a=3$$`,
+c:r`$-6\le x\le0$ 은 $7$개 ✓`,k:r`양 끝이 정수면 개수는 길이 $+1$`,a:r`$3$`},
+565:{h:r`$(x-n)(x-5)\le0$`,
+p:r`$x^2-(n+5)x+5n\le0$ 의 정수 해가 $3$개
+($n$은 자연수)
+구하는 것: 모든 $n$ 의 합`,
+d:r`① 인수분해 ② $n$ 과 $5$ 의 크기 ③ 개수`,
+s:r`$$(x-n)(x-5)\le0$$
+$n<5$: $6-n=3$ 에서 $n=3$
+$n>5$: $n-4=3$ 에서 $n=7$
+$$\therefore\ 10$$`,
+c:r`$n=7$: $5,6,7$ ✓`,k:r`어느 근이 큰지 나눠 본다.`,a:r`③ $10$`},
+566:{h:r`(2)는 $-1$ 을 곱해 $\ge0$ 으로 바꿔요.`,
+p:r`(1) $x^2+2kx-k>0$ 이 모든 실수에서 성립
+(2) $-x^2+2kx-3k\le0$ 이 모든 실수에서 성립
+구하는 것: 각 $k$ 의 범위`,
+d:r`① 최고차항 양수 ② 판별식`,
+s:r`(1) $\dfrac D4=k^2+k<0$
+$$-1<k<0$$
+(2) $x^2-2kx+3k\ge0$
+$$\dfrac D4=k^2-3k\le0$$
+$$0\le k\le3$$`,
+c:r`$k=0$ 이면 (1)은 $x^2>0$ 이라 $x=0$ 에서 거짓 ✓`,k:r`$>0$ 은 $D<0$, $\ge0$ 은 $D\le0$`,a:r`(1) $-1<k<0$
+(2) $0\le k\le3$`},
+567:{h:r`한쪽으로 모아요.`,
+p:r`$x^2-2x+1>2ax-3$ 이 모든 실수에서 성립
+구하는 것: $a$ 의 범위`,
+d:r`① 이항 ② $D<0$`,
+s:r`$$x^2-2(a+1)x+4>0$$
+$$\dfrac D4=(a+1)^2-4<0$$
+$$-3<a<1$$`,
+c:r`$a=1$: $(x-2)^2>0$ 은 $x=2$ 에서 거짓 ✓`,k:r`항상 양수 → $D<0$`,a:r`① $-3<a<1$`},
+568:{h:r`$x^2$ 의 계수가 $0$ 인 경우를 먼저 봐요.`,
+p:r`$(m-1)x^2-2(m-1)x+2>0$ 이 모든 실수에서 성립
+구하는 것: $m$ 의 범위`,
+d:r`① $m=1$ ② $m>1$ 에서 $D<0$ ③ 합치기`,
+s:r`$m=1$: $2>0$ 으로 성립
+$m\ne1$: $m>1$ 이고
+$$\dfrac D4=(m-1)(m-3)<0$$
+$$1<m<3$$
+$$\therefore\ 1\le m<3$$`,
+c:r`$m=3$: $2(x-1)^2>0$ 은 $x=1$ 에서 거짓 ✓`,k:r`“부등식”이면 이차가 아닐 수도 있다.`,a:r`$1\le m<3$`},
+569:{h:r`근호 안이 항상 $0$ 이상이어야 해요.`,
+p:r`모든 실수 $x$ 에 대하여 $\sqrt{kx^2-kx+1}$ 이 실수
+구하는 것: 정수 $k$ 의 개수`,
+d:r`① $k=0$ ② $k>0,\ D\le0$ ③ 정수 세기`,
+s:r`$k=0$: $\sqrt1$ 로 성립
+$k>0$: $D=k^2-4k\le0$
+$$0\le k\le4$$
+정수는 $5$개`,
+c:r`$k=4$: $(2x-1)^2\ge0$ ✓`,k:r`$k=0$ 을 빠뜨리지 않는다.`,a:r`③ $5$`},
+570:{h:r`$ax^2-3<-4x-a$ 가 항상 성립`,
+p:r`$y=ax^2-3$ 의 그래프가 직선 $y=-4x-a$ 보다 항상 아래
+구하는 것: 정수 $a$ 의 최댓값`,
+d:r`① 부등식 ② $a<0,\ D<0$ ③ 정수`,
+s:r`$$ax^2+4x+a-3<0$$
+$$a<0,\quad\dfrac D4=4-a(a-3)<0$$
+$$(a-4)(a+1)>0$$
+$a<0$ 이므로 $a<-1$
+따라서 최댓값 $-2$`,
+c:r`$a=-1$: $-(x-2)^2\le0$ 으로 접함 ✓`,k:r`항상 음수 → $a<0,\ D<0$`,a:r`② $-2$`},
+571:{h:r`해가 없다 = 항상 $\ge0$`,
+p:r`$x^2+(a-1)x+a-1<0$ 의 해가 없음
+구하는 것: 정수 $a$ 의 최솟값`,
+d:r`① $D\le0$ ② 정수`,
+s:r`$$D=(a-1)^2-4(a-1)\le0$$
+$$(a-1)(a-5)\le0$$
+$$1\le a\le5$$
+따라서 최솟값 $1$`,
+c:r`$a=1$: $x^2<0$ 은 해 없음 ✓`,k:r`$<0$ 의 해 없음 → $D\le0$`,a:r`④ $1$`},
+572:{h:r`해가 없다 = 항상 $<0$`,
+p:r`$ax^2-4x+2a-1\ge0$ 의 해가 없음
+구하는 것: 정수 $a$ 의 최댓값`,
+d:r`① $a<0$ ② $D<0$ ③ 정수 확인`,
+s:r`$$a<0,\quad\dfrac D4=4-a(2a-1)<0$$
+$$2a^2-a-4>0$$
+$a=-1$ 이면 $-1<0$ 이라 안 되고
+$a=-2$ 이면 $6>0$ 으로 된다.
+따라서 최댓값 $-2$`,
+c:r`$a=-2$: $-2x^2-4x-5<0$ 항상 ✓`,k:r`근이 무리수면 정수를 직접 넣어 본다.`,a:r`① $-2$`},
+573:{h:r`$a$ 의 부호로 나눠요.`,
+p:r`$ax^2-2x+2a+1>0$ 의 해가 존재
+구하는 것: $a$ 의 범위`,
+d:r`① $a\ge0$ ② $a<0$ 에서 $D>0$ ③ 합치기`,
+s:r`$a>0$: 위로 열려 있어 해가 있다.
+$a=0$: $-2x+1>0$ 으로 해가 있다.
+$a<0$:
+$$\dfrac D4=1-a(2a+1)>0$$
+$$(2a-1)(a+1)<0$$
+$$-1<a<0$$
+$$\therefore\ a>-1$$`,
+c:r`$a=-1$: $-(x+1)^2>0$ 은 해 없음 ✓`,k:r`$a=0$ 인 경우도 따져 본다.`,a:r`$a>-1$`},
+574:{h:r`$\le0$ 의 해가 하나 → 중근`,
+p:r`$x^2-(k-8)x+k\le0$ 의 해가 오직 한 개
+구하는 것: 모든 $k$ 의 합`,
+d:r`① $D=0$ ② 합`,
+s:r`$$D=(k-8)^2-4k=0$$
+$$k^2-20k+64=0$$
+$$k=4,\ 16$$
+$$\therefore\ 20$$`,
+c:r`$k=4$: $(x+2)^2\le0$ ✓`,k:r`근과 계수의 관계로 합 $20$`,a:r`⑤ $20$`},
+575:{h:r`$k>0$ 이고 중근이어야 해요.`,
+p:r`$kx^2+(k+2)x+k\le0$ 의 해가 $x=a$ 뿐
+($k$는 실수)
+구하는 것: $ak$`,
+d:r`① $k>0$ ② $D=0$ ③ 중근`,
+s:r`$$D=(k+2)^2-4k^2=0$$
+$$k=2,\ -\dfrac23$$
+$k>0$ 이므로 $k=2$
+$$2(x+1)^2\le0\ \Rightarrow\ a=-1$$
+$$\therefore\ ak=-2$$`,
+c:r`$k=2$: $2x^2+4x+2$ ✓`,k:r`해가 하나 → 모양과 판별식 둘 다`,a:r`② $-2$`},
+576:{h:r`$\ge0$ 인데 해가 하나면 위로 볼록해요.`,
+p:r`$ax^2+bx+c\ge0$ 의 해가 $x=4$ 뿐
+($a,\ b,\ c$는 실수)
+구하는 것: $a,\ b,\ c$ 의 부호`,
+d:r`① $a(x-4)^2$ ② 계수 비교`,
+s:r`$$a(x-4)^2\ge0\quad(a<0)$$
+$$b=-8a>0,\quad c=16a<0$$
+$$\therefore\ a<0,\ b>0,\ c<0$$`,
+c:r`$-(x-4)^2=-x^2+8x-16$ ✓`,k:r`접점이 $4$ 인 식을 직접 만든다.`,a:r`② $a<0,\ b>0,\ c<0$`},
+577:{h:r`한쪽으로 모은 뒤 범위에서의 최댓값을 봐요.`,
+p:r`$-1\le x\le1$ 에서 $x^2-2x+1\le-x^2+k$ 가 항상 성립
+구하는 것: $k$ 의 최솟값`,
+d:r`① 이항 ② 최댓값 ③ $\le0$`,
+s:r`$$f(x)=2x^2-2x+1-k\le0$$
+축 $x=\dfrac12$ 에서 더 먼 $x=-1$ 에서 최대
+$$f(-1)=5-k\le0$$
+$$k\ge5$$`,
+c:r`$x=-1$: $4\le-1+5$ ✓`,k:r`아래로 볼록 → 최댓값은 축에서 먼 끝`,a:r`⑤ $5$`},
+578:{h:r`아래로 볼록이니 양 끝값만 보면 돼요.`,
+p:r`$-1<x<1$ 에서 $x^2-(a^2-1)x-a-2<0$ 이 항상 성립
+구하는 것: 정수 $a$ 의 값의 합`,
+d:r`① $f(-1)\le0$ ② $f(1)\le0$ ③ 공통 정수`,
+s:r`$$f(-1)=a^2-a-2\le0$$
+$$-1\le a\le2$$
+$$f(1)=-a^2-a\le0$$
+$$a\le-1\ \text{또는}\ a\ge0$$
+공통인 정수는 $-1,0,1,2$
+$$\therefore\ \text{합}=2$$`,
+c:r`$a=-1$: $x^2-1<0$ 은 $-1<x<1$ 에서 성립 ✓`,k:r`$a=-1$ 처럼 “딱 한 점”인 해를 빠뜨리지 않는다.`,a:r`④ $2$`},
+579:{h:r`먼저 $x$ 의 범위를 구해요.`,
+p:r`$x^2-3x\le0$ 인 모든 $x$ 에 대하여 $x^2-2x+a-2\ge0$
+구하는 것: $a$ 의 최솟값`,
+d:r`① $x$ 범위 ② 최솟값 ③ $\ge0$`,
+s:r`$$0\le x\le3$$
+$$(x-1)^2+a-3\ge0$$
+$x=1$ 에서 최소
+$$a-3\ge0\ \Rightarrow\ a\ge3$$`,
+c:r`$a=3$: $(x-1)^2\ge0$ ✓`,k:r`꼭짓점이 범위 안이면 최소`,a:r`$3$`},
+580:{h:r`$f(x)-g(x)\le0$ 을 인수분해해요.`,
+p:r`$f(x)=-x^2+3ax+4a^2$
+$g(x)=x^2-ax-2a^2$
+$|x-4|\le1$ 에서 $f(x)\le g(x)$ 가 항상 성립
+구하는 것: $a$ 의 범위 $\alpha\le a\le\beta$ 의 $\alpha+\beta$`,
+d:r`① 식 정리 ② $a$ 의 부호로 나누기 ③ 범위`,
+s:r`$$g(x)-f(x)=2(x-3a)(x+a)\ge0$$
+이 $3\le x\le5$ 에서 성립해야 한다.
+$a>0$: $3a\le3$ 에서 $0<a\le1$
+$a=0$: 성립
+$a<0$: $-a\le3$ 에서 $-3\le a<0$
+$$-3\le a\le1$$
+$$\therefore\ \alpha+\beta=-2$$`,
+c:r`$a=1$: $(x-3)(x+1)\ge0$ ✓`,k:r`두 근의 크기는 $a$ 의 부호에 따라 바뀐다.`,a:r`① $-2$`},
+581:{h:r`각각 풀고 겹치는 부분`,
+p:r`$\begin{cases}2x+1<x-2\\x^2+7x-8<0\end{cases}$ 의 해 $\alpha<x<\beta$
+구하는 것: $\beta-\alpha$`,
+d:r`① 각각 풀기 ② 공통부분`,
+s:r`$$x<-3,\qquad-8<x<1$$
+$$-8<x<-3$$
+$$\therefore\ \beta-\alpha=5$$`,
+c:r`$x=-4$: 두 식 모두 참 ✓`,k:r`수직선에서 겹치는 부분`,a:r`$5$`},
+582:{h:r`두 이차부등식을 각각 인수분해해요.`,
+p:r`$\begin{cases}x^2-4x-5>0\\x^2-2x-8\le0\end{cases}$
+구하는 것: 해`,
+d:r`① 각각 풀기 ② 공통부분`,
+s:r`$$x<-1\ \text{또는}\ x>5$$
+$$-2\le x\le4$$
+$$\therefore\ -2\le x<-1$$`,
+c:r`$x=-2$: $7>0,\ 0\le0$ ✓`,k:r`등호는 각 식에 따라`,a:r`① $-2\le x<-1$`},
+583:{h:r`두 부등식으로 나눠요.`,
+p:r`$3x-4\le x^2-2x<3$
+구하는 것: 정수 해의 개수`,
+d:r`① 두 식 ② 공통부분 ③ 정수`,
+s:r`$$x^2-5x+4\ge0\ \Rightarrow\ x\le1,\ x\ge4$$
+$$x^2-2x-3<0\ \Rightarrow\ -1<x<3$$
+$$-1<x\le1$$
+정수는 $0,1$ 의 $2$개`,
+c:r`$x=1$: $-1\le-1<3$ ✓`,k:r`$A\le B<C$ 는 둘로`,a:r`② $2$`},
+584:{h:r`$x^2=|x|^2$`,
+p:r`$\begin{cases}x^2-4|x|+3\le0\\|x-1|<1\end{cases}$
+구하는 것: 해`,
+d:r`① 첫 식 ② 둘째 식 ③ 공통부분`,
+s:r`$$1\le|x|\le3$$
+$$0<x<2$$
+$$\therefore\ 1\le x<2$$`,
+c:r`$x=1$: $0\le0,\ 0<1$ ✓`,k:r`절댓값을 각각 푼다.`,a:r`① $1\le x<2$`},
+585:{h:r`두 부등식이 각각 항상 성립해야 해요.`,
+p:r`$-x^2+3x+2\le mx+n\le x^2-x+4$ 가 모든 실수에서 성립
+구하는 것: $m^2+n^2$`,
+d:r`① 두 판별식 ② $n$ 의 범위 ③ $m$`,
+s:r`$x^2+(m-3)x+n-2\ge0$ 에서
+$$4n\ge m^2-6m+17$$
+$x^2-(m+1)x+4-n\ge0$ 에서
+$$4n\le-m^2-2m+15$$
+$$2(m-1)^2\le0\ \Rightarrow\ m=1$$
+$$n=3$$
+$$\therefore\ 10$$`,
+c:r`$x=1$: $4\le4\le4$ ✓`,k:r`양쪽 조건이 딱 맞을 때 값이 정해진다.`,a:r`② $10$`},
+586:{h:r`각각 풀어서 겹쳐요.`,
+p:r`$\begin{cases}x^2-3x-4<0\\2x^2+x-6\ge0\end{cases}$ 의 해 $a\le x<b$
+구하는 것: $ab$`,
+d:r`① 각각 풀기 ② 공통부분`,
+s:r`$$-1<x<4$$
+$$x\le-2\ \text{또는}\ x\ge\dfrac32$$
+$$\dfrac32\le x<4$$
+$$\therefore\ ab=6$$`,
+c:r`$x=\dfrac32$: $2x^2+x-6=0$ ✓`,k:r`끝값의 등호를 확인`,a:r`③ $6$`},
+587:{h:r`첫 식은 완전제곱식이 돼요.`,
+p:r`$\begin{cases}x^2-2x+12>-10x-4\\x^2+x-6>0\end{cases}$
+구하는 것: 음의 정수 해의 최댓값`,
+d:r`① 각각 풀기 ② 공통부분 ③ 최댓값`,
+s:r`$$(x+4)^2>0\ \Rightarrow\ x\ne-4$$
+$$x<-3\ \text{또는}\ x>2$$
+음의 정수 해는 $-5,-6,\cdots$
+따라서 최댓값 $-5$`,
+c:r`$x=-4$: $0>0$ 거짓 ✓`,k:r`$(x-a)^2>0$ 은 $x\ne a$`,a:r`① $-5$`},
+588:{h:r`왼쪽과 오른쪽을 따로 풀어요.`,
+p:r`$x^2-4<2x-1\le x+a$ 의 해가 $-1<x<3$
+구하는 것: $a$ 의 최솟값`,
+d:r`① 두 식 ② 포함 조건`,
+s:r`$x^2-2x-3<0$ 에서 $-1<x<3$
+$2x-1\le x+a$ 에서 $x\le a+1$
+해가 그대로 $-1<x<3$ 이려면
+$$a+1\ge3\ \Rightarrow\ a\ge2$$`,
+c:r`$a=2$: $x\le3$ ✓`,k:r`한쪽 해를 다른 쪽이 품는 조건`,a:r`$2$`},
+589:{h:r`$x^2-(a+4)x+4a=(x-4)(x-a)$`,
+p:r`$\begin{cases}x^2-2x-3>0\\x^2-(a+4)x+4a\le0\end{cases}$ 의 해가 $3<x\le4$
+구하는 것: $a$ 의 범위`,
+d:r`① 첫 식 ② 둘째 식 ③ 수직선 비교`,
+s:r`$$x<-1\ \text{또는}\ x>3$$
+$$(x-4)(x-a)\le0$$
+겹치는 부분이 $(3,\,4]$ 뿐이려면
+$$-1\le a\le3$$`,
+c:r`$a=-1$: $x=-1$ 은 첫 식에서 제외 ✓`,k:r`경계값은 직접 넣어 본다.`,a:r`③ $-1\le a\le3$`},
+590:{h:r`$x^2-2kx+k^2-16=(x-k)^2-16$`,
+p:r`$\begin{cases}x^2+x-12<0\\x^2-2kx+k^2-16>0\end{cases}$ 의 해가 없음
+구하는 것: $k$ 의 범위`,
+d:r`① 각각 풀기 ② 겹치지 않을 조건`,
+s:r`$$-4<x<3$$
+$$x<k-4\ \text{또는}\ x>k+4$$
+겹치지 않으려면
+$$k-4\le-4,\quad k+4\ge3$$
+$$-1\le k\le0$$`,
+c:r`$k=0$: $-4<x<3$ 과 $|x|>4$ 는 안 겹침 ✓`,k:r`해가 없음 → 한 구간이 사이에 갇힘`,a:r`③ $-1\le k\le0$`},
+591:{h:r`둘째 식의 두 근은 $2$ 와 $-a^2-2a$`,
+p:r`$\begin{cases}x^2+x-6>0\\(x-2)(x+a^2+2a)<0\end{cases}$ 의 해가 없음
+구하는 것: 정수 $a$ 의 합`,
+d:r`① 첫 식 ② 두 근의 크기 ③ 겹치지 않을 조건`,
+s:r`$$x<-3\ \text{또는}\ x>2$$
+$-a^2-2a=1-(a+1)^2\le1$
+둘째 식의 해는 $-a^2-2a<x<2$
+$$-a^2-2a\ge-3$$
+$$-3\le a\le1$$
+합은 $-5$`,
+c:r`$a=1$: $-3<x<2$ 는 안 겹침 ✓`,k:r`근의 크기를 먼저 정한다.`,a:r`① $-5$`},
+592:{h:r`$x^2-5kx-6k^2=(x-6k)(x+k)$`,
+p:r`$\begin{cases}x^2+4x-21\le0\\x^2-5kx-6k^2>0\end{cases}$ 의 해가 존재
+($k$는 양의 정수)
+구하는 것: $k$ 의 개수`,
+d:r`① 각각 풀기 ② 겹칠 조건`,
+s:r`$$-7\le x\le3$$
+$$x<-k\ \text{또는}\ x>6k$$
+해가 있으려면 $-k>-7$ 또는 $6k<3$
+$$k<7$$
+$k=1,\cdots,6$ 의 $6$개`,
+c:r`$k=7$: $x<-7$ 은 안 겹침 ✓`,k:r`둘 중 한쪽만 겹쳐도 해가 있다.`,a:r`③ $6$`},
+593:{h:r`$|x-t|<2$ 는 길이 $4$ 인 구간이에요.`,
+p:r`$\begin{cases}x^2+3x-10\ge0\\|x-t|<2\end{cases}$ 이 해를 가짐
+구하는 것: $t$ 의 범위`,
+d:r`① 각각 풀기 ② 겹칠 조건`,
+s:r`$$x\le-5\ \text{또는}\ x\ge2$$
+$$t-2<x<t+2$$
+겹치려면
+$$t-2<-5\ \text{또는}\ t+2>2$$
+$$t<-3\ \text{또는}\ t>0$$`,
+c:r`$t=0$: $-2<x<2$ 는 안 겹침 ✓`,k:r`경계에서 등호가 되는지 확인`,a:r`③ $t<-3$ 또는 $t>0$`},
+594:{h:r`$x^2+(2-a)x-2a=(x+2)(x-a)$`,
+p:r`$\begin{cases}x^2-3x-4\le0\\x^2+(2-a)x-2a\le0\end{cases}$ 의 정수 해가 $3$개
+구하는 것: $a$ 의 범위`,
+d:r`① 각각 풀기 ② 정수 $3$개 ③ 끝값`,
+s:r`$$-1\le x\le4$$
+$$(x+2)(x-a)\le0$$
+정수가 $-1,0,1$ 이려면
+$$1\le a<2$$`,
+c:r`$a=1$: $-1\le x\le1$ ✓`,k:r`정수를 점으로 찍고 $a$ 를 움직인다.`,a:r`① $1\le a<2$`},
+595:{h:r`둘째 식의 근은 $-\dfrac52$ 와 $-k$`,
+p:r`$\begin{cases}x^2-x-2>0\\2x^2+(5+2k)x+5k<0\end{cases}$ 의 정수 해가 $-2$ 뿐
+구하는 것: $k$ 의 범위`,
+d:r`① 첫 식 ② 인수분해 ③ 정수 조건`,
+s:r`$$x<-1\ \text{또는}\ x>2$$
+$$(2x+5)(x+k)<0$$
+$-2$ 를 포함하려면 $-k>-2$
+$3$ 은 빠져야 하므로 $-k\le3$
+$$-2<-k\le3$$
+$$-3\le k<2$$`,
+c:r`$k=-3$: $-\dfrac52<x<3$ 의 정수 해는 $-2$ 뿐 ✓`,k:r`$-k$ 를 수직선에서 움직여 본다.`,a:r`④ $-3\le k<2$`},
+596:{h:r`서로 다른 두 양수 → $D>0$, 합 $>0$, 곱 $>0$`,
+p:r`$x^2-2(m-1)x-m^2+3m-2=0$ 이 서로 다른 두 양의 실근
+$m$ 의 범위 $a<m<b$
+구하는 것: $ab$`,
+d:r`① $D>0$ ② 합 ③ 곱`,
+s:r`$$\dfrac D4=(2m-3)(m-1)>0$$
+$$m>1$$
+$$-m^2+3m-2>0\ \Rightarrow\ 1<m<2$$
+공통부분은
+$$\dfrac32<m<2$$
+$$\therefore\ ab=3$$`,
+c:r`$m=\dfrac74$: 합 $\dfrac32$, 곱 $\dfrac3{16}$ ✓`,k:r`세 조건의 공통범위`,a:r`$3$`},
+597:{h:r`$D>0,\ f(2)>0$, 축 $>2$`,
+p:r`$x^2-ax+a+3=0$ 이 $2$보다 큰 서로 다른 두 실근
+$a$ 의 범위 $\alpha<a<\beta$
+구하는 것: $\alpha+\beta$`,
+d:r`① 판별식 ② $f(2)$ ③ 축`,
+s:r`$$D=(a-6)(a+2)>0$$
+$$f(2)=7-a>0$$
+$$\dfrac a2>2$$
+$$6<a<7$$
+$$\therefore\ \alpha+\beta=13$$`,
+c:r`$a=\dfrac{13}2$: $f(2)>0$, $D>0$ ✓`,k:r`근의 위치 = 판별식·함숫값·축`,a:r`① $13$`},
+598:{h:r`$D\ge0,\ f(1)>0$, 축 $<1$`,
+p:r`$x^2-2kx+2-k=0$ 의 두 근이 모두 $1$보다 작음
+구하는 것: $k$ 의 범위`,
+d:r`① 판별식 ② $f(1)$ ③ 축`,
+s:r`$$\dfrac D4=(k+2)(k-1)\ge0$$
+$$f(1)=3-3k>0$$
+$$k<1$$
+$$\therefore\ k\le-2$$`,
+c:r`$k=-2$: $(x+2)^2=0$ ✓`,k:r`“서로 다른”이 없으면 $D\ge0$`,a:r`$k\le-2$`},
+599:{h:r`$1$ 이 두 근 사이 → $f(1)<0$`,
+p:r`$x^2-2(a+1)x+a^2-7=0$ 의 두 근 사이에 $1$
+구하는 것: 정수 $a$ 의 최솟값`,
+d:r`① $f(1)<0$ ② 정수`,
+s:r`$$f(1)=a^2-2a-8<0$$
+$$-2<a<4$$
+따라서 최솟값 $-1$`,
+c:r`$a=-1$: $x^2-6$, 근 $\pm\sqrt6$ ✓`,k:r`사이 조건은 $f(p)<0$ 하나면 된다.`,a:r`④ $-1$`},
+600:{h:r`$f(1),\ f(2),\ f(3)$ 의 부호를 봐요.`,
+p:r`$x^2-4x+k=0$ 의 한 근은 $1$과 $2$ 사이
+다른 근은 $2$와 $3$ 사이
+$k$ 의 범위 $\alpha<k<\beta$
+구하는 것: $\alpha\beta$`,
+d:r`① 함숫값 부호 ② 공통범위`,
+s:r`$$f(1)=k-3>0$$
+$$f(2)=k-4<0$$
+$$f(3)=k-3>0$$
+$$3<k<4$$
+$$\therefore\ \alpha\beta=12$$`,
+c:r`$k=\dfrac{15}4$: 근 $\dfrac32,\ \dfrac52$ ✓`,k:r`부호가 바뀌는 구간에 근이 있다.`,a:r`② $12$`},
+601:{h:r`“작지 않다”는 $\ge$ 예요.`,
+p:r`(가) $x$의 $3$배에서 $2$를 빼면 $10$보다 작지 않다
+(나) $6$에서 $x$의 $2$배를 빼면 $4$보다 작거나 같다
+구하는 것: $x$ 의 범위`,
+d:r`① 식 세우기 ② 공통부분`,
+s:r`$$3x-2\ge10\ \Rightarrow\ x\ge4$$
+$$6-2x\le4\ \Rightarrow\ x\ge1$$
+$$\therefore\ x\ge4$$`,
+c:r`$x=4$: $10\ge10,\ -2\le4$ ✓`,k:r`작지 않다 = 크거나 같다`,a:r`② $x\ge4$`},
+602:{h:r`둘째 식은 $(x-k-1)(x+k-3)$ 으로 인수분해돼요.`,
+p:r`$\begin{cases}x^2-3x-4\ge0\\x^2-4x-k^2+2k+3<0\end{cases}$ 의 정수 해가 $3$개
+$k$ 의 범위 $a\le k<b,\ c<k\le d$
+구하는 것: $a+b+c+d$`,
+d:r`① 인수분해 ② 중심 $x=2$ ③ 정수 $3$개`,
+s:r`$$x\le-1\ \text{또는}\ x\ge4$$
+$$\{x-(k+1)\}\{x-(3-k)\}<0$$
+둘째 식의 해는 중심이 $2$, 반지름이 $|k-1|$
+정수가 $-1,4,5$ 의 $3$개이려면
+$$3<|k-1|\le4$$
+$$-3\le k<-2,\quad4<k\le5$$
+$$\therefore\ a+b+c+d=4$$`,
+c:r`$k=5$: $-2<x<6$ 에서 $-1,4,5$ ✓`,k:r`대칭인 구간은 중심에서의 거리로 센다.`,a:r`① $4$`},
+603:{h:r`각 식의 판별식이나 인수분해를 확인해요.`,
+p:r`㉠ $x^2-4x-12\le0$
+㉡ $x^2+12x+36<0$
+㉢ $-x^2+4x+5\le0$
+㉣ $2x^2-4x+5\le0$
+(교재 ㉡의 $35$는 $36$의 오타로 보고 풀어요)
+구하는 것: 해가 없는 것`,
+d:r`① 인수분해·완전제곱 ② 해가 있는지 확인`,
+s:r`㉠ $-2\le x\le6$
+㉡ $(x+6)^2<0$ 이라 해가 없다.
+㉢ $x\le-1$ 또는 $x\ge5$
+㉣ $2(x-1)^2+3\le0$ 이라 해가 없다.`,
+c:r`㉣: $D/4=4-10<0$ ✓`,k:r`(제곱)$<0$ 은 해가 없다.`,a:r`④ ㉡, ㉣`},
+604:{h:r`대각선으로 $x^2+y^2=100$`,
+p:r`가로 $x$, 세로 $y$, 대각선 $10$
+가로를 $4$ 늘이고 세로를 $1$ 줄이면 넓이가 $12$ 커짐
+($x,\ y$는 자연수)
+구하는 것: $x+y$`,
+d:r`① 두 식 ② 대입 ③ 자연수 해`,
+s:r`$$x^2+y^2=100$$
+$$(x+4)(y-1)=xy+12$$
+$$x=4y-16$$
+대입하면
+$$17y^2-128y+156=0$$
+$$(y-6)(17y-26)=0$$
+$$y=6,\ x=8$$
+$$\therefore\ x+y=14$$`,
+c:r`$12\cdot5=48+12$ ✓`,k:r`대각선 → 피타고라스`,a:r`⑤ $14$`},
+605:{h:r`두 부등식으로 나눠요.`,
+p:r`$3x-4\le x^2-2x<3$
+구하는 것: 정수 해의 개수`,
+d:r`① 두 식 ② 공통부분`,
+s:r`$$x\le1\ \text{또는}\ x\ge4$$
+$$-1<x<3$$
+$$-1<x\le1$$
+정수는 $2$개`,
+c:r`583번과 같은 문제 ✓`,k:r`두 식의 공통부분`,a:r`② $2$`},
+606:{h:r`$2|x-k|-x$ 의 최솟값을 생각해요.`,
+p:r`$2|x-k|\ge x+k^2$ 이 모든 실수에서 성립
+구하는 것: $k$ 의 최댓값과 최솟값의 합`,
+d:r`① 좌변으로 $x$ 옮기기 ② 최솟값 ③ $k$`,
+s:r`$2|x-k|-x$ 는 $x=k$ 에서 최소이고 그 값은 $-k$
+$$-k\ge k^2$$
+$$k(k+1)\le0$$
+$$-1\le k\le0$$
+$$\therefore\ \text{합}=-1$$`,
+c:r`$k=-1$: $2|x+1|\ge x+1$ ✓`,k:r`꺾이는 점에서 최솟값`,a:r`① $-1$`},
+607:{h:r`근호 안 $\ge0$, $k=0$ 도 확인`,
+p:r`모든 실수 $x$ 에 대하여 $\sqrt{kx^2-kx+1}$ 이 실수
+구하는 것: 정수 $k$ 의 개수`,
+d:r`① $k=0$ ② $k>0,\ D\le0$`,
+s:r`$k=0$ 은 성립하고, $k>0$ 이면
+$$k^2-4k\le0$$
+$$0\le k\le4$$
+정수는 $5$개`,
+c:r`$k=-1$ 이면 큰 $x$ 에서 음수 ✓`,k:r`569번과 같은 문제`,a:r`③ $5$`},
+608:{h:r`$t=\dfrac{1-x}4$ 의 범위부터 구해요.`,
+p:r`이차함수 $f(x)$
+ㄱ. $f\left(\dfrac{1-x}4\right)\le0$ 의 해가 $-7\le x\le9$
+ㄴ. 모든 실수에서 $f(x)\ge2x-\dfrac{13}3$
+구하는 것: $f(1)$ 의 최댓값 $M$, 최솟값 $m$ 일 때 $\dfrac Mm$`,
+d:r`① $f$ 의 꼴 ② 판별식 ③ $f(1)$`,
+s:r`$-7\le x\le9$ 이면 $-2\le t\le2$
+$$f(x)=k(x^2-4)\quad(k>0)$$
+$$kx^2-2x+\dfrac{13}3-4k\ge0$$
+$$1-k\left(\dfrac{13}3-4k\right)\le0$$
+$$12k^2-13k+3\le0$$
+$$\dfrac13\le k\le\dfrac34$$
+$f(1)=-3k$ 이므로
+$$M=-1,\ m=-\dfrac94$$
+$$\therefore\ \dfrac Mm=\dfrac49$$`,
+c:r`$k=\dfrac34$: $12\cdot\dfrac9{16}-13\cdot\dfrac34+3=0$ ✓`,k:r`$f(1)=-3k$ 는 $k$ 가 작을수록 크다.`,a:r`① $\dfrac49$`},
+};
+const FORM="https://docs.google.com/forms/d/e/1FAIpQLSe_-ZDQCsJPoygNVbzCdIXwV59EbY57s-dg1EzUOxn-xlVN3g/formResponse";
+const ROSTER={"윈터A":["김도은","류강선","박가온","박현준","심유찬","윤예음","이한율","장예린","한도빈","홍민준","황하영"],"수금A":["김민준","김소중","김하윤","박선혜","신예나","윤서연","장설","최민준(광운중)","최민준(중원중)"],"선생님":["김이슬"]};
+let T0=0,me=null,quiet=false;
+function log(a,q){if(!me||quiet)return;const p=new URLSearchParams({"entry.994953491":me.c,"entry.783102880":me.n,"entry.316395085":a,"entry.314694437":String(q),"entry.369751908":me.p});
+try{fetch(FORM,{method:"POST",mode:"no-cors",body:p}).catch(()=>post2(p))}catch(e){post2(p)}}
+function post2(p){const f=document.createElement("form");f.method="POST";f.action=FORM;f.target="hf";p.forEach((v,k)=>{const i=document.createElement("input");i.type="hidden";i.name=k;i.value=v;f.append(i)});document.body.append(f);f.submit();f.remove()}
+function fb(n){const d=document.createElement("div");d.className="s";d.style.setProperty("--k","#7a6bd0");d.innerHTML="<b>🙋‍♀️ 어땠어요?</b><div class='fb'><button data-v='이해'>😊 이해했어요</button><button data-v='어려움'>🤔 아직 어려워요</button></div>";d.querySelectorAll("button").forEach(b=>b.onclick=()=>{log(b.dataset.v,n);d.innerHTML="<b>🙋‍♀️ 어땠어요?</b><br>"+(b.dataset.v=="이해"?"좋아요! 😊":"괜찮아요, 수업 때 같이 봐요! 🤔")+" 기록했어요."});$("out").append(d)}
+function gate(){const g=$("gate");$("app").hidden=true;g.hidden=false;let c="",n="";
+g.innerHTML='<h2>누구예요? 👋</h2><p>반과 이름을 고르고, 폰 뒷자리 4자리를 입력해 주세요.<br>사용 기록 확인용이고 선생님만 봐요.</p><div class="row" id="gc"></div><div class="names" id="gn"></div><input id="gp" inputmode="numeric" maxlength="4" placeholder="폰 뒷자리 4자리" autocomplete="off"><button id="go" disabled>시작하기</button>';
+const chk=()=>{$("go").disabled=!(c&&n&&/^\d{4}$/.test($("gp").value))};
+for(const k in ROSTER){const b=document.createElement("button");b.textContent=k;b.onclick=()=>{c=k;n="";for(const x of $("gc").children)x.setAttribute("aria-pressed",x==b);$("gn").textContent="";ROSTER[k].forEach(nm=>{const nb=document.createElement("button");nb.textContent=nm;nb.onclick=()=>{n=nm;for(const x of $("gn").children)x.setAttribute("aria-pressed",x==nb);chk()};$("gn").append(nb)});chk()};$("gc").append(b)}
+$("gp").oninput=e=>{e.target.value=e.target.value.replace(/\D/g,"");chk()};
+$("go").onclick=()=>{me={c,n,p:"#"+$("gp").value};try{localStorage.setItem("iseul_me",JSON.stringify(me))}catch(e){}start()}}
+function start(){$("gate").hidden=true;$("app").hidden=false;const w=$("who");w.textContent="";const s=document.createElement("span");s.textContent="👤 "+me.c+" "+me.n+" · ";const a=document.createElement("a");a.textContent="바꾸기";a.onclick=()=>{me=null;try{localStorage.removeItem("iseul_me")}catch(e){}gate()};w.append(s,a);log("접속","-")}
+function graph(g){
+let ys=[0],xs=g.x;const f=g.c.map(c=>{const p=[];for(let i=0;i<=60;i++){const x=c[1]+(c[2]-c[1])*i/60;p.push([x,c[0](x)]);ys.push(c[0](x))}return p});
+if(g.dash)for(let i=0;i<=80;i++)ys.push(g.dash(xs[0]+(xs[1]-xs[0])*i/80));let lo=Math.min(...ys),hi=Math.max(...ys),m=(hi-lo)*.26;lo-=m;hi+=m;
+const X=x=>20+(x-xs[0])/(xs[1]-xs[0])*320,Y=y=>230-(y-lo)/(hi-lo)*220;
+const path=(p,st)=>`<path d="M${p.map(q=>X(q[0])+" "+Y(q[1])).join("L")}" fill="none" ${st}/>`;
+let L="",o=`<svg viewBox="0 0 360 250" role="img" aria-label="그래프"><path d="M358 ${Y(0)}l-11 -5v10zM${X(0)} 1l-5 11h10z" fill="var(--sub)"/><path d="M10 ${Y(0)}H350M${X(0)} 6V240" stroke="var(--sub)" fill="none"/>`;
+const ax=(x,y,t)=>L+=`<span class="ax" style="left:${x/3.6}%;top:${y/2.5}%">${katex.renderToString(t)}</span>`;ax(352,Y(0)-11,g.h);ax(X(0)+13,9,g.v);ax(X(0)+(g.or?10:-9),Y(0)+10,"\\mathrm{O}");if(g.dash){const p=[];for(let i=0;i<=80;i++){const x=xs[0]+(xs[1]-xs[0])*i/80,y=g.dash(x);p.push([x,y])}o+=path(p,'stroke="var(--sub)" stroke-dasharray="3 4"')}
+f.forEach(p=>o+=path(p,'stroke="var(--main)" stroke-width="3"'));if(g.k){o+=`<path d="M20 ${Y(g.k[0])}H340" stroke="#d9772b" stroke-width="2"/>`;ax(326,Y(g.k[0])-11,g.k[1])}
+g.pt.forEach(([x,y,t,open],i)=>{const a=X(x),b=Y(y),end=a>270?"end":a<90?"start":"middle";o+=`<path d="M${a} ${Y(0)}V${b}" stroke="var(--sub)" stroke-dasharray="4 3"/><circle cx="${a}" cy="${b}" r="4" stroke="var(--main)" stroke-width="2" fill="${open?"var(--card)":"var(--main)"}"/>`;if(t)L+=`<span class="lb" style="left:${a/3.6}%;top:${b/2.5}%;transform:translate(${x===0?"calc(-100% - 8px),-50%":(a>270?"-90%":a<90?"-10%":"-50%")+","+(y<=0?"8px":"calc(-100% - 6px)")})">${katex.renderToString(t,{throwOnError:false})}</span>`});
+return `<div class="gw">${o}</svg>${L}</div>`}
+function fig(g){const P=Object.values(g.pts),xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),x0=Math.min(...xs),y1=Math.max(...ys),u=Math.min(290/(Math.max(...xs)-x0),200/(y1-Math.min(...ys))),H=(y1-Math.min(...ys))*u+90;
+const M={};for(const k in g.pts)M[k]=[35+(g.pts[k][0]-x0)*u,40+(y1-g.pts[k][1])*u];
+const cx=P.length&&Object.values(M).reduce((a,p)=>a+p[0],0)/P.length,cy=Object.values(M).reduce((a,p)=>a+p[1],0)/P.length;
+const un=(a,b)=>{const d=Math.hypot(b[0]-a[0],b[1]-a[1])||1;return[(b[0]-a[0])/d,(b[1]-a[1])/d]};
+let L="",o=`<svg viewBox="0 0 360 ${H}" role="img" aria-label="도형">`;
+if(g.fill)o+=`<polygon points="${[...g.fill].map(k=>M[k])}" fill="#e8a33d" opacity=".22"/>`;
+for(const [k,r] of (g.circ||[]))o+=`<circle cx="${M[k][0]}" cy="${M[k][1]}" r="${r*u}" fill="none" stroke="var(--ink)" stroke-width="1.8"/>`;
+for(const [k,r] of (g.arc||[]))o+=`<path d="M${M[k][0]-r*u} ${M[k][1]}A${r*u} ${r*u} 0 0 1 ${M[k][0]+r*u} ${M[k][1]}" fill="none" stroke="var(--ink)" stroke-width="1.8"/>`;
+for(const [a,b] of g.lines)o+=`<path d="M${M[a]}L${M[b]}" stroke="var(--ink)" stroke-width="1.8" fill="none"/>`;
+for(const [a,v,b] of (g.right||[])){const V=M[v],p=un(V,M[a]),q=un(V,M[b]);o+=`<path d="M${V[0]+p[0]*10} ${V[1]+p[1]*10}l${q[0]*10} ${q[1]*10}l${-p[0]*10} ${-p[1]*10}" fill="none" stroke="var(--ink)"/>`}
+for(const [a,b,t] of (g.len||[])){const A=M[a],B=M[b],d=un(A,B),m=[(A[0]+B[0])/2,(A[1]+B[1])/2];let n=[-d[1],d[0]];if(n[0]*(m[0]-cx)+n[1]*(m[1]-cy)<0||(a+b)=="CH")n=[-n[0],-n[1]];if((a+b)=="CH")n=[1,0];
+o+=`<path d="M${A}Q${m[0]+n[0]*32} ${m[1]+n[1]*32} ${B}" fill="none" stroke="var(--main)" stroke-dasharray="4 3"/>`;
+L+=`<span class="lb" style="left:${(m[0]+n[0]*25)/3.6}%;top:${(m[1]+n[1]*25)/H*100}%;transform:translate(-50%,-50%)">${katex.renderToString(t,{throwOnError:false})}</span>`}
+for(const k in M){if((g.hid||[]).includes(k))continue;const d=un([cx,cy],M[k]);o+=`<circle cx="${M[k][0]}" cy="${M[k][1]}" r="2.5"/><text x="${M[k][0]+d[0]*13}" y="${M[k][1]+d[1]*13+5}" text-anchor="middle">${k}</text>`}
+return `<div class="gw">${o}</svg>${L}</div>`}
+const $=id=>document.getElementById(id);
+/* 화면보다 긴 수식은 =, ⇒ 앞에서 줄바꿈 (그래도 길면 +,- 앞, 마지막엔 글자 축소) */
+function cut(x,re){const o=[];let dp=0,last=0;const tk=/\\[a-zA-Z]+|\\[\s\S]|[\s\S]/g;let m;while((m=tk.exec(x))){const t=m[0];
+if(["{","(","[","\\{","\\left","\\begin"].includes(t))dp++;else if(["}",")","]","\\}","\\right","\\end"].includes(t))dp--;
+else if(!dp&&re.test(t)&&x.slice(last,m.index).replace(/\\[ ,;!]|\\q?quad|\s/g,"")){o.push(x.slice(last,m.index));last=m.index}}o.push(x.slice(last));return o}
+const REL=/^(=|<|>|\\(Rightarrow|Leftrightarrow|le|ge|ne|neq|leq|geq|approx))$/,ADD=/^[+-]$/;
+function fit(d){const W=d.clientWidth-22;if(W<=0||!window.katex)return;
+d.querySelectorAll(".katex").forEach(k=>{if(k.closest(".lb,.ax,.fit"))return;const h=k.querySelector(".katex-html"),a=k.querySelector("annotation");if(!h||!a)return;
+const wide=e=>[...e.querySelectorAll(".base")].reduce((t,b)=>t+b.getBoundingClientRect().width,0);if(wide(h)<=W)return;
+const disp=!!k.closest(".katex-display"),box=document.createElement("span");box.className="fit"+(disp?" mid":"");const old=disp?k.closest(".katex-display"):k;old.after(box);
+const draw=(e,x)=>katex.render((disp?"\\displaystyle ":"")+(/^\s*([=<>+-]|\\(Rightarrow|Leftrightarrow|le|ge|ne))/.test(x)?"{}":"")+x,e,{throwOnError:false});
+const line=()=>{const e=document.createElement("span");e.className="ln";box.append(e);return e};
+const w=x=>{const e=line();draw(e,x);const v=wide(e);e.remove();return v};
+let parts=cut(a.textContent,REL).flatMap((p,i)=>w(p)>W-(i?0:40)?cut(p,ADD):[p]),cur="",rows=[];
+parts.forEach(p=>{if(cur&&w(cur+p)>W-(rows.length?0:40)){rows.push(cur);cur=p}else cur+=p});rows.push(cur);
+rows.forEach((x,i)=>{if(i)box.append(document.createElement("br"));const e=line();draw(e,x);const v=wide(e);if(v>W)e.style.fontSize=(W/v*.98)+"em"});old.remove()})}
+function box(title,color,text,g,F){const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
+d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").split("$").map((t,i)=>i%2?t:t.replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/(?<![\n \t])[ \t]*→[ \t]*/g,"\n→ ")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace("@G",g?graph(g):"").replace("@F",F?fig(F):"");
+$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});fit(d);document.fonts&&document.fonts.ready.then(()=>fit(d))}
+let cur=null;
+function place(n){const nav=$("nav"),out=$("out"),bs=[...nav.children].filter(x=>x!==out),cols=getComputedStyle(nav).gridTemplateColumns.split(" ").length,i=bs.findIndex(b=>b.textContent==n),e=Math.min(bs.length-1,Math.floor(i/cols)*cols+cols-1);bs[e].after(out);return bs[i]}
+function show(n){const q=Q[n];cur=n;$("out").classList.toggle("hw",true);for(const b of $("nav").children)b.setAttribute("aria-pressed",b.textContent==n);const pb=place(n);setTimeout(()=>{try{pb.scrollIntoView({block:"start",behavior:"smooth"})}catch(e){}},50);
+$("out").textContent="";T0=Date.now();log("문제열기",n);
+const nx=(label,fn)=>{const b=document.createElement("button");b.id="full";b.textContent=label;b.onclick=()=>{b.remove();fn()};$("out").append(b)};
+nx("❓ 힌트 보기",()=>{log("힌트_"+Math.round((Date.now()-T0)/1000)+"초",n);box("❓ 힌트","#c99520",q.h);
+nx("👉 이렇게 풀자 보기",()=>{log("이렇게풀자_"+Math.round((Date.now()-T0)/1000)+"초",n);box("📖 문제 읽기","#6b7f99",q.p.split("$").map((t,i)=>i%2?t:t.replace(/,[ \t]*/g,"\n")).join("$"));box("👉 이렇게 풀자","#3b82c4",q.d.replace(/\s*([①②③])/g,"\n$1").trim());
+nx("📖 전체 해설 보기",()=>{log("전체풀이_"+Math.round((Date.now()-T0)/1000)+"초",n);box("✏️ 이슬샘 풀이","#3f9a63",q.s,q.g,q.f);box("🔍 맞는지 확인!","#8a8f8e",q.c);box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",q.k);box("✅ 정답","#cc5a52",q.a);fb(n)})})})}
+for(const n in Q){const b=document.createElement("button");b.textContent=n;b.onclick=()=>{if(cur==n){cur=null;$("out").textContent="";b.setAttribute("aria-pressed",false)}else show(n)};$("nav").insertBefore(b,$("out"))}
+document.fonts.load("19px Nalgae","가").finally(()=>{try{me=JSON.parse(localStorage.getItem("iseul_me")||"null")}catch(e){me=null}me&&me.n&&ROSTER[me.c]?start():gate()});
+</script></body></html>
