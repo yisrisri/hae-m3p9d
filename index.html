@@ -1013,6 +1013,7 @@ p:r`$\begin{cases}2x+3<7\\3x\le5x+2\end{cases}$
 구하는 것: 정수 해의 개수`,
 d:r`① 각각 풀기 ② 공통부분 ③ 정수 세기`,
 s:r`$$x<2,\qquad x\ge-1$$
+@N«x|(-inf~2);[-1~inf)»
 $$-1\le x<2$$
 정수는 $-1,0,1$ 의 $3$개`,
 k:r`끝값의 포함 여부를 확인한다.`,a:r`③ $3$`},
@@ -1022,6 +1023,7 @@ p:r`$2x-1<3x-3\le x+3$
 d:r`① 두 부등식 ② 공통부분`,
 s:r`$2x-1<3x-3$ 에서 $x>2$
 $3x-3\le x+3$ 에서 $x\le3$
+@N«x|(2~inf);(-inf~3]»
 $$\therefore\ 2<x\le3$$`,
 k:r`가운데 식을 두 번 쓴다.`,a:r`③ $2<x\le3$`},
 524:{h:r`각 해를 구해 주어진 범위와 비교해요.`,
@@ -1029,6 +1031,7 @@ p:r`$\begin{cases}2x+a\ge10\\6x+3\le2x+23\end{cases}$ 의 해가 $1\le x\le b$
 구하는 것: $a+b$`,
 d:r`① 각각 풀기 ② 끝값 비교`,
 s:r`$$x\ge\dfrac{10-a}{2},\qquad x\le5$$
+@N«x|[1:\dfrac{10-a}{2}~inf);(-inf~5]»
 $$\dfrac{10-a}2=1\ \Rightarrow\ a=8$$
 $$b=5$$
 $$\therefore\ a+b=13$$`,
@@ -1038,6 +1041,7 @@ p:r`$2x+k\le3x-1<x+9$ 의 해가 존재
 구하는 것: 가장 큰 정수 $k$`,
 d:r`① 두 부등식 ② 겹칠 조건 ③ 최대 정수`,
 s:r`$$x\ge k+1,\qquad x<5$$
+@N«x|[4:k+1~inf);(-inf~5)»
 겹치려면
 $$k+1<5\ \Rightarrow\ k<4$$
 따라서 가장 큰 정수는 $3$`,
@@ -1047,6 +1051,7 @@ p:r`$\begin{cases}3x-4<5\\2x>a\end{cases}$ 의 정수 해가 하나
 구하는 것: $a$ 의 범위`,
 d:r`① 각각 풀기 ② 남는 정수 ③ 끝값 확인`,
 s:r`$$\dfrac a2<x<3$$
+@N«x|(1.5:\dfrac{a}{2}~inf);(-inf~3)|1;2»
 정수 해가 $2$ 하나이려면
 $$1\le\dfrac a2<2$$
 $$\therefore\ 2\le a<4$$`,
@@ -1059,6 +1064,7 @@ d:r`① 섞는 양 $x$ ② 소금의 양 ③ 연립`,
 s:r`소금의 양은 $50+\dfrac{x}{10}$
 $$15(200+x)\le5000+10x<20(200+x)$$
 $$x\le400,\quad x>100$$
+@N«x|(-inf~400];(100~inf)»
 $$\therefore\ 100<x\le400$$`,
 k:r`농도 문제는 소금의 양으로`,a:r`③ $100$g 초과 $400$g 이하`},
 528:{h:r`의자가 $x$개이면 학생은 $5x+8$명이에요.`,
@@ -1068,6 +1074,7 @@ $6$명씩 앉으면 의자 $1$개가 남음
 d:r`① 학생 수 ② 마지막 의자의 인원 ③ 연립`,
 s:r`$6$명씩이면 $x-2$개는 가득, 한 개에 $1$~$6$명
 $$6(x-2)+1\le5x+8\le6(x-1)$$
+@N«x|[14~inf);(-inf~19]»
 $$14\le x\le19$$
 따라서 최대 $19$개`,
 k:r`남는 의자 뒤의 “마지막 의자” 인원 범위`,a:r`⑤ $19$`},
@@ -1077,6 +1084,7 @@ $5$명씩 자면 방 $4$개가 남음
 구하는 것: 방 개수의 최솟값과 최댓값의 합`,
 d:r`① 학생 수 ② 마지막 방의 인원 ③ 연립`,
 s:r`$$5(a-5)+1\le4a+16\le5(a-4)$$
+@N«a|[36~inf);(-inf~40]»
 $$36\le a\le40$$
 $$\therefore\ 36+40=76$$`,
 k:r`마지막 방은 $1$명 이상 $5$명 이하`,a:r`② $76$`},
@@ -1616,6 +1624,7 @@ s:r`$$f(-1)=a^2-a-2\le0$$
 $$-1\le a\le2$$
 $$f(1)=-a^2-a\le0$$
 $$a\le-1\ \text{또는}\ a\ge0$$
+@N«a|[-1~2];(-inf~-1]U[0~inf)»
 공통인 정수는 $-1,0,1,2$
 $$\therefore\ \text{합}=2$$`,
 k:r`$a=-1$ 처럼 “딱 한 점”인 해를 빠뜨리지 않는다.`,a:r`④ $2$`},
@@ -1656,6 +1665,7 @@ p:r`$\begin{cases}2x+1<x-2\\x^2+7x-8<0\end{cases}$ 의 해 $\alpha<x<\beta$
 구하는 것: $\beta-\alpha$`,
 d:r`① 각각 풀기 ② 공통부분`,
 s:r`$$x<-3,\qquad-8<x<1$$
+@N«x|(-inf~-3);(-8~1)»
 $$-8<x<-3$$
 $$\therefore\ \beta-\alpha=5$$`,
 k:r`수직선에서 겹치는 부분`,a:r`$5$`},
@@ -1665,6 +1675,7 @@ p:r`$\begin{cases}x^2-4x-5>0\\x^2-2x-8\le0\end{cases}$
 d:r`① 각각 풀기 ② 공통부분`,
 s:r`$$x<-1\ \text{또는}\ x>5$$
 $$-2\le x\le4$$
+@N«x|(-inf~-1)U(5~inf);[-2~4]»
 $$\therefore\ -2\le x<-1$$`,
 k:r`등호는 각 식에 따라`,a:r`① $-2\le x<-1$`},
 583:{h:r`두 부등식으로 나눠요.`,
@@ -1673,6 +1684,7 @@ p:r`$3x-4\le x^2-2x<3$
 d:r`① 두 식 ② 공통부분 ③ 정수`,
 s:r`$$x^2-5x+4\ge0\ \Rightarrow\ x\le1,\ x\ge4$$
 $$x^2-2x-3<0\ \Rightarrow\ -1<x<3$$
+@N«x|(-inf~1]U[4~inf);(-1~3)»
 $$-1<x\le1$$
 정수는 $0,1$ 의 $2$개`,
 k:r`$A\le B<C$ 는 둘로`,a:r`② $2$`},
@@ -1682,6 +1694,7 @@ p:r`$\begin{cases}x^2-4|x|+3\le0\\|x-1|<1\end{cases}$
 d:r`① 첫 식 ② 둘째 식 ③ 공통부분`,
 s:r`$$1\le|x|\le3$$
 $$0<x<2$$
+@N«x|[-3~-1]U[1~3];(0~2)»
 $$\therefore\ 1\le x<2$$`,
 k:r`절댓값을 각각 푼다.`,a:r`① $1\le x<2$`},
 585:{h:r`두 부등식이 각각 항상 성립해야 해요.`,
@@ -1702,6 +1715,7 @@ p:r`$\begin{cases}x^2-3x-4<0\\2x^2+x-6\ge0\end{cases}$ 의 해 $a\le x<b$
 d:r`① 각각 풀기 ② 공통부분`,
 s:r`$$-1<x<4$$
 $$x\le-2\ \text{또는}\ x\ge\dfrac32$$
+@N«x|(-1~4);(-inf~-2]U[1.5:\dfrac{3}{2}~inf)»
 $$\dfrac32\le x<4$$
 $$\therefore\ ab=6$$`,
 k:r`끝값의 등호를 확인`,a:r`③ $6$`},
@@ -1711,6 +1725,7 @@ p:r`$\begin{cases}x^2-2x+12>-10x-4\\x^2+x-6>0\end{cases}$
 d:r`① 각각 풀기 ② 공통부분 ③ 최댓값`,
 s:r`$$(x+4)^2>0\ \Rightarrow\ x\ne-4$$
 $$x<-3\ \text{또는}\ x>2$$
+@N«x|(-inf~-4)U(-4~inf);(-inf~-3)U(2~inf)»
 음의 정수 해는 $-5,-6,\cdots$
 따라서 최댓값 $-5$`,
 k:r`$(x-a)^2>0$ 은 $x\ne a$`,a:r`① $-5$`},
@@ -1720,6 +1735,7 @@ p:r`$x^2-4<2x-1\le x+a$ 의 해가 $-1<x<3$
 d:r`① 두 식 ② 포함 조건`,
 s:r`$x^2-2x-3<0$ 에서 $-1<x<3$
 $2x-1\le x+a$ 에서 $x\le a+1$
+@N«x|(-1~3);(-inf~3.6:a+1]»
 해가 그대로 $-1<x<3$ 이려면
 $$a+1\ge3\ \Rightarrow\ a\ge2$$`,
 k:r`한쪽 해를 다른 쪽이 품는 조건`,a:r`$2$`},
@@ -1730,6 +1746,7 @@ d:r`① 첫 식 ② 둘째 식 ③ 수직선 비교`,
 s:r`$$x<-1\ \text{또는}\ x>3$$
 $$(x-4)(x-a)\le0$$
 겹치는 부분이 $(3,\,4]$ 뿐이려면
+@N«x|(-inf~-1)U(3~inf);[1:a~4]»
 $$-1\le a\le3$$`,
 c:r`$a=-1$: $x=-1$ 은 첫 식에서 제외`,k:r`경계값은 직접 넣어 본다.`,a:r`③ $-1\le a\le3$`},
 590:{h:r`$x^2-2kx+k^2-16=(x-k)^2-16$`,
@@ -1739,6 +1756,7 @@ d:r`① 각각 풀기 ② 겹치지 않을 조건`,
 s:r`$$-4<x<3$$
 $$x<k-4\ \text{또는}\ x>k+4$$
 겹치지 않으려면
+@N«x|(-4~3);(-inf~-4.5:k-4)U(3.5:k+4~inf)»
 $$k-4\le-4,\quad k+4\ge3$$
 $$-1\le k\le0$$`,
 c:r`$k=0$: $-4<x<3$ 과 $|x|>4$ 는 안 겹침`,k:r`해가 없음 → 한 구간이 사이에 갇힘`,a:r`③ $-1\le k\le0$`},
@@ -1749,6 +1767,7 @@ d:r`① 첫 식 ② 두 근의 크기 ③ 겹치지 않을 조건`,
 s:r`$$x<-3\ \text{또는}\ x>2$$
 $-a^2-2a=1-(a+1)^2\le1$
 둘째 식의 해는 $-a^2-2a<x<2$
+@N«x|(-inf~-3)U(2~inf);(-2:-a^2-2a~2)»
 $$-a^2-2a\ge-3$$
 $$-3\le a\le1$$
 합은 $-5$`,
@@ -1760,6 +1779,7 @@ p:r`$\begin{cases}x^2+4x-21\le0\\x^2-5kx-6k^2>0\end{cases}$ 의 해가 존재
 d:r`① 각각 풀기 ② 겹칠 조건`,
 s:r`$$-7\le x\le3$$
 $$x<-k\ \text{또는}\ x>6k$$
+@N«x|[-7~3];(-inf~-1:-k)U(6:6k~inf)»
 해가 있으려면 $-k>-7$ 또는 $6k<3$
 $$k<7$$
 $k=1,\cdots,6$ 의 $6$개`,
@@ -1770,6 +1790,7 @@ p:r`$\begin{cases}x^2+3x-10\ge0\\|x-t|<2\end{cases}$ 이 해를 가짐
 d:r`① 각각 풀기 ② 겹칠 조건`,
 s:r`$$x\le-5\ \text{또는}\ x\ge2$$
 $$t-2<x<t+2$$
+@N«x|(-inf~-5]U[2~inf);(-6:t-2~-2:t+2)»
 겹치려면
 $$t-2<-5\ \text{또는}\ t+2>2$$
 $$t<-3\ \text{또는}\ t>0$$`,
@@ -1780,6 +1801,7 @@ p:r`$\begin{cases}x^2-3x-4\le0\\x^2+(2-a)x-2a\le0\end{cases}$ 의 정수 해가 
 d:r`① 각각 풀기 ② 정수 $3$개 ③ 끝값`,
 s:r`$$-1\le x\le4$$
 $$(x+2)(x-a)\le0$$
+@N«x|[-1~4];[-2~1.5:a]|0;1»
 정수가 $-1,0,1$ 이려면
 $$1\le a<2$$`,
 c:r`$a=1$: $-1\le x\le1$`,k:r`정수를 점으로 찍고 $a$ 를 움직인다.`,a:r`① $1\le a<2$`},
@@ -1789,6 +1811,7 @@ p:r`$\begin{cases}x^2-x-2>0\\2x^2+(5+2k)x+5k<0\end{cases}$ 의 정수 해가 $-2
 d:r`① 첫 식 ② 인수분해 ③ 정수 조건`,
 s:r`$$x<-1\ \text{또는}\ x>2$$
 $$(2x+5)(x+k)<0$$
+@N«x|(-inf~-1)U(2~inf);(-2.5:-\dfrac{5}{2}~1:-k)|-2;3»
 $-2$ 를 포함하려면 $-k>-2$
 $3$ 은 빠져야 하므로 $-k\le3$
 $$-2<-k\le3$$
@@ -1802,6 +1825,7 @@ d:r`① $D>0$ ② 합 ③ 곱`,
 s:r`$$\dfrac D4=(2m-3)(m-1)>0$$
 $$m>1$$
 $$-m^2+3m-2>0\ \Rightarrow\ 1<m<2$$
+@N«m|(-inf~1)U(1.5:\dfrac{3}{2}~inf);(1~inf);(1~2)»
 공통부분은
 $$\dfrac32<m<2$$
 $$\therefore\ ab=3$$`,
@@ -1814,6 +1838,7 @@ d:r`① 판별식 ② $f(2)$ ③ 축`,
 s:r`$$D=(a-6)(a+2)>0$$
 $$f(2)=7-a>0$$
 $$\dfrac a2>2$$
+@N«a|(-inf~-2)U(6~inf);(-inf~7);(4~inf)»
 $$6<a<7$$
 $$\therefore\ \alpha+\beta=13$$`,
 k:r`근의 위치 = 판별식·함숫값·축`,a:r`① $13$`},
@@ -1824,6 +1849,7 @@ d:r`① 판별식 ② $f(1)$ ③ 축`,
 s:r`$$\dfrac D4=(k+2)(k-1)\ge0$$
 $$f(1)=3-3k>0$$
 $$k<1$$
+@N«k|(-inf~-2]U[1~inf);(-inf~1)»
 $$\therefore\ k\le-2$$`,
 k:r`“서로 다른”이 없으면 $D\ge0$`,a:r`$k\le-2$`},
 599:{h:r`$1$ 이 두 근 사이 → $f(1)<0$`,
@@ -1843,6 +1869,7 @@ d:r`① 함숫값 부호 ② 공통범위`,
 s:r`$$f(1)=k-3>0$$
 $$f(2)=k-4<0$$
 $$f(3)=k-3>0$$
+@N«k|(3~inf);(-inf~4)»
 $$3<k<4$$
 $$\therefore\ \alpha\beta=12$$`,
 k:r`부호가 바뀌는 구간에 근이 있다.`,a:r`② $12$`},
@@ -1853,6 +1880,7 @@ p:r`(가) $x$의 $3$배에서 $2$를 빼면 $10$보다 작지 않다
 d:r`① 식 세우기 ② 공통부분`,
 s:r`$$3x-2\ge10\ \Rightarrow\ x\ge4$$
 $$6-2x\le4\ \Rightarrow\ x\ge1$$
+@N«x|[4~inf);[1~inf)»
 $$\therefore\ x\ge4$$`,
 k:r`작지 않다 $\Leftrightarrow$ 크거나 같다`,a:r`② $x\ge4$`},
 602:{h:r`둘째 식은 $(x-k-1)(x+k-3)$ 으로 인수분해돼요.`,
@@ -1865,6 +1893,7 @@ $$\{x-(k+1)\}\{x-(3-k)\}<0$$
 둘째 식의 해는 중심이 $2$, 반지름이 $|k-1|$
 정수가 $-1,4,5$ 의 $3$개이려면
 $$3<|k-1|\le4$$
+@N«x|(-inf~-1]U[4~inf);(-1.5:2-\lvert k-1\rvert~5.5:2+\lvert k-1\rvert)|5»
 $$-3\le k<-2,\quad4<k\le5$$
 $$\therefore\ a+b+c+d=4$$`,
 k:r`대칭인 구간은 중심에서의 거리로 센다.`,a:r`① $4$`},
@@ -1902,6 +1931,7 @@ p:r`$3x-4\le x^2-2x<3$
 d:r`① 두 식 ② 공통부분`,
 s:r`$$x\le1\ \text{또는}\ x\ge4$$
 $$-1<x<3$$
+@N«x|(-inf~1]U[4~inf);(-1~3)»
 $$-1<x\le1$$
 정수는 $2$개`,
 k:r`두 식의 공통부분`,a:r`② $2$`},
@@ -2020,7 +2050,24 @@ let last=0;c.forEach((v,j)=>{if(v)last=j});let rem=0;
 if(res){if(last<len){last++;c[last]="0"}rem=last;len=last-1}else if(!i)len=last;
 h+="<tr>"+c.map((v,j)=>{const k=[];if(!j&&i<rows.length-1)k.push("dv");if(next&&j&&j<=len)k.push("ul");if(rem&&j===rem)k.push("rm");return'<td class="'+k.join(" ")+'">'+(v?"$"+v.replace(/</g,"&lt;")+"$":"")+"</td>"}).join("")+"</tr>"});
 return'<div class="syn"><table>'+h+"</table></div>"}
-function box(title,color,text,g,F){const T=[];text=text.replace(/\$\$\\begin\{array\}\{r\|r+\}([\s\S]*?)\\end\{array\}\$\$/g,(m,b)=>"@T"+(T.push(syn(b))-1)+"@").replace(/\n*(@T\d+@)\n*/g,"$1");const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
+/* 수직선: 부등식마다 높이를 다르게, 공통부분은 음영. "변수|구간,..;..|눈금" (괄호=열림, 대괄호=닫힘, 값:표기) */
+function nline(spec){const[v,body,extra=""]=spec.split("|"),pos={},lab={};
+const end=t=>{t=t.trim();const i=t.indexOf(":"),n=i<0?t:t.slice(0,i);if(/inf$/.test(n))return n[0]==="-"?-Infinity:Infinity;lab[n]=i<0?n:t.slice(i+1);return pos[n]=+n};
+const sets=body.split(";").map(x=>x.split("U").map(iv=>{iv=iv.trim();const[a,b]=iv.slice(1,-1).split("~");return{a:end(a),b:end(b),ca:iv[0]==="[",cb:iv.slice(-1)==="]"}}));
+if(extra)extra.split(";").forEach(end);
+const vals=[...new Set(Object.values(pos))].sort((a,b)=>a-b),m=vals.length,X=x=>x===-Infinity?6:x===Infinity?322:m<2?170:44+vals.indexOf(x)*(244/(m-1));
+const H=i=>30+i*20,top=H(sets.length-1)+10,Y=top,C=["#2f6fd6","#e07b1a","#8a3fb5"];
+const inSet=(S,x)=>S.some(r=>(x>r.a||(x===r.a&&r.ca))&&(x<r.b||(x===r.b&&r.cb))),all=x=>sets.every(S=>inSet(S,x));
+const pts=[-Infinity,...vals,Infinity];let o="";
+for(let i=0;i<pts.length-1;i++){const a=pts[i],b=pts[i+1],mid=a===-Infinity?b-1:b===Infinity?a+1:(a+b)/2;if(all(mid))o+=`<rect x="${X(a)}" y="${Y-H(0)}" width="${X(b)-X(a)}" height="${H(0)}" fill="#d0342c" fill-opacity=".22"/>`}
+o+=`<path d="M2 ${Y}H334" stroke="#888" stroke-width="1.2" fill="none"/><path d="M340 ${Y}l-8 -3.5v7z" fill="#888"/>`;
+let dots="";sets.forEach((S,i)=>S.forEach(r=>{const h=Y-H(i),x1=X(r.a),x2=X(r.b);let d=r.a===-Infinity?`M${x1} ${h}`:`M${x1} ${Y}V${h}`;d+=`H${x2}`;if(r.b!==Infinity)d+=`V${Y}`;o+=`<path d="${d}" stroke="${C[i%3]}" stroke-width="2" fill="none"/>`;
+[[r.a,r.ca],[r.b,r.cb]].forEach(([x,c])=>{if(isFinite(x))dots+=`<circle cx="${X(x)}" cy="${Y}" r="3.6" fill="${c?C[i%3]:"var(--card)"}" stroke="${C[i%3]}" stroke-width="1.6"/>`})}));
+const H2=Y+40,L=(x,y,t)=>`<div class="lb" style="left:${x/3.4}%;top:${y/H2*100}%;transform:translate(-50%,-50%);background:none">$${t}$</div>`;
+vals.forEach((x,i)=>{const l=i?(vals[i-1]+x)/2:x-1,r=i<m-1?(vals[i+1]+x)/2:x+1;if(all(x)&&!all(l)&&!all(r))dots+=`<circle cx="${X(x)}" cy="${Y}" r="6.5" fill="none" stroke="#d0342c" stroke-width="2.5"/>`});
+let l="";for(const n in pos)l+=L(X(pos[n]),Y+(lab[n].includes("frac")?23:15),lab[n]);l+=L(334,Y+13,v);
+return`<div class="gw nl"><svg viewBox="0 0 340 ${H2}" width="100%">${o}${dots}</svg>${l}</div>`}
+function box(title,color,text,g,F){const T=[];text=text.replace(/@N«([^»]*)»/g,(m,b)=>"@T"+(T.push(nline(b))-1)+"@");text=text.replace(/\$\$\\begin\{array\}\{r\|r+\}([\s\S]*?)\\end\{array\}\$\$/g,(m,b)=>"@T"+(T.push(syn(b))-1)+"@").replace(/\n*(@T\d+@)\n*/g,"$1");const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
 let gi=0;d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").split("$").map((t,i)=>i%2?t:t.replace(/\*\*(.+?)\*\*/g,'<span class="em">$1</span>').replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/[ \t]*→[ \t]*/g," →\u00a0")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace(/@G/g,()=>g?graph([].concat(g)[gi++]):"").replace("@F",F?fig(F):"");
 d.innerHTML=d.innerHTML.replace(/@T(\d+)@/g,(m,i)=>T[i]);$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});glue(d);fit(d);so(d);document.fonts&&document.fonts.ready.then(()=>{fit(d);so(d)})}
 let cur=null;
