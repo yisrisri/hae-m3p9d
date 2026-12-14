@@ -39,7 +39,7 @@ svg[role=img]{display:block;width:100%;max-width:360px;margin:6px auto;fill:var(
 #full{width:100%;margin-bottom:10px}
 @font-face{font-family:Nalgae;src:url(nalgae.ttf)}
 .hw .s{font-family:Nalgae,system-ui,sans-serif;font-size:19px;line-height:2}
-.syn{color:#2747c9;margin:6px 0;line-height:1.5}.syn table{border-collapse:collapse;margin:0 auto}.syn td{text-align:right;padding:1px 8px;min-width:1.4em;white-space:nowrap}.syn td.dv{border-right:1.5px solid}.syn td.ul{border-bottom:1.5px solid}.syn td.rm{border-left:1.5px solid;border-bottom:1.5px solid}.syn .katex-html>.base{padding:0!important}@media (prefers-color-scheme:dark){.syn{color:#9db2ff}}
+.syn{color:#2747c9;margin:6px 0;line-height:1.5}.syn table{border-collapse:collapse;margin:0 auto}.syn td{text-align:right;padding:1px 8px;min-width:1.4em;white-space:nowrap}.syn td.dv{border-right:.5px solid}.syn td.ul{border-bottom:.5px solid}.syn td.rm{border-left:.5px solid;border-bottom:.5px solid}.syn td{border-color:rgba(39,71,201,.7)}.syn .katex-html>.base{padding:0!important}@media (prefers-color-scheme:dark){.syn{color:#9db2ff}.syn td{border-color:rgba(157,178,255,.7)}}
 .hw .s .katex-html>.base{padding:4px 0}.hw .lb .katex-html>.base,.hw .ax .katex-html>.base{padding:0}
 .hw .katex .hangul_fallback{font-family:Nalgae}
 .hw .s .katex{color:#2747c9}.hw .lb .katex,.hw .ax .katex{color:inherit}
@@ -2018,7 +2018,7 @@ const n=Math.max(...rows.map(r=>r.c.length));let h="";
 rows.forEach((r,i)=>{const res=r.under,next=rows[i+1]&&rows[i+1].under,c=r.c.slice();while(c.length<n)c.push("");
 let last=0;c.forEach((v,j)=>{if(v)last=j});let rem=0;
 if(res){if(last<len){last++;c[last]="0"}rem=last;len=last-1}else if(!i)len=last;
-h+="<tr>"+c.map((v,j)=>{const k=[];if(!j)k.push("dv");if(next&&j&&j<=len)k.push("ul");if(rem&&j===rem)k.push("rm");return'<td class="'+k.join(" ")+'">'+(v?"$"+v.replace(/</g,"&lt;")+"$":"")+"</td>"}).join("")+"</tr>"});
+h+="<tr>"+c.map((v,j)=>{const k=[];if(!j&&i<rows.length-1)k.push("dv");if(next&&j&&j<=len)k.push("ul");if(rem&&j===rem)k.push("rm");return'<td class="'+k.join(" ")+'">'+(v?"$"+v.replace(/</g,"&lt;")+"$":"")+"</td>"}).join("")+"</tr>"});
 return'<div class="syn"><table>'+h+"</table></div>"}
 function box(title,color,text,g,F){const T=[];text=text.replace(/\$\$\\begin\{array\}\{r\|r+\}([\s\S]*?)\\end\{array\}\$\$/g,(m,b)=>"@T"+(T.push(syn(b))-1)+"@").replace(/\n*(@T\d+@)\n*/g,"$1");const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
 let gi=0;d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").split("$").map((t,i)=>i%2?t:t.replace(/\*\*(.+?)\*\*/g,'<span class="em">$1</span>').replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/[ \t]*→[ \t]*/g," →\u00a0")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace(/@G/g,()=>g?graph([].concat(g)[gi++]):"").replace("@F",F?fig(F):"");
