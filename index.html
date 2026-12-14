@@ -2810,7 +2810,8 @@ k:r`$f(1)=-3k$ 는 $k$ 가 작을수록 크다.`,a:r`① $\dfrac49$`},
 };
 const FORM="https://docs.google.com/forms/d/e/1FAIpQLSe_-ZDQCsJPoygNVbzCdIXwV59EbY57s-dg1EzUOxn-xlVN3g/formResponse";
 const CODES={"360980cd80d1d043485f9aebfe9b3fa0b178b506be8cba249515bc286fd0ab43":"윈터A","62ddec5a9d691c19d15665faf2aa5f9ce9df0e96bdeaf19d86a83d73e93bf854":"윈터A","d2e4f9a6c4103f6609458cac402aeb26bab66123c3b25e336c7d13f95644d75e":"윈터A","3de0aadd85f0ef622cf79190b27a040e6d3010646047ec6e5192311b61273ae0":"윈터A","293d3fd4806e789739c95a72c87476b8e2fcb81f00c33f152f459cd4174c38bc":"윈터A","7ce04ba411c1396a9ee3313085759246a98010414d4ad5da454383169d2043ba":"윈터A","d4de1f0baed813a196394e95f42bdb4768a85092ed9ecd3e44c5fea74d3299a9":"윈터A","e6586a058520ded479b7def3d0e991be0106fb18466465f781c40ce2432c6a09":"윈터A","6db94536eb762792df06f84df717e94bbdc767e3ba24ab55db2e9277df10978f":"윈터A","31acea8ab66edf8af1ec49a644bbc35bad2793873877bbfccf9597fbe5343e70":"윈터A","aef640331d882fdc8b03c532c9a7584a1e9d9de289ac84faacf82e7433e56b25":"수금A","88227cae567bc066c25d3403ad5e356c1daf3e516256554ed59ce529f8ac520a":"수금A","f497542985b52802988186b5fa6ccc42a62ab764eb8cb8132cab03a4a1a5fab0":"수금A","b49615ffdb618ca731637d1d4523b837e2fdf4e901f29acf91fa0512f0ad5cc3":"수금A","a3a2af0b56e215dffb366ad107fa6f4d9146afeeee47fa2c350da6aa495acce0":"수금A","fcbb8672057df5c3818392b7ace76e95210b5acd851517b9e75f613a28829367":"수금A","48d9f3267c4c030115d82926fe464c484b74f7b310a7a7ecec8a1018d8fe44cf":"수금A","0586e33a18411b6d22608fb92bab3eae27b2e91f9718100c6c3a41edd36abfc8":"수금A","3b65d1550e224fdf0acc3edafc1ea7d8d9b18e1f06bbe4fb002b15cbdd59966e":"수금A","6e7bdfcea5861d367a52a0fb9384b313f07f7f6caeea1d5a9dd9cb7020f2954e":"선생님"};
-let T0=0,me=null,quiet=false;
+function sec(){const t=Date.now(),a=Math.round((t-T0)/1000),b=Math.round((t-T1)/1000);T1=t;return a+"초_직전"+b+"초"}
+let T0=0,T1=0,me=null,quiet=false;
 function log(a,q){if(!me||quiet)return;const p=new URLSearchParams({"entry.994953491":me.c,"entry.783102880":me.n,"entry.316395085":a,"entry.314694437":String(q),"entry.369751908":me.p});
 try{fetch(FORM,{method:"POST",mode:"no-cors",body:p}).catch(()=>post2(p))}catch(e){post2(p)}}
 function post2(p){const f=document.createElement("form");f.method="POST";f.action=FORM;f.target="hf";p.forEach((v,k)=>{const i=document.createElement("input");i.type="hidden";i.name=k;i.value=v;f.append(i)});document.body.append(f);f.submit();f.remove()}
@@ -2909,11 +2910,11 @@ d.innerHTML=d.innerHTML.replace(/@T(\d+)@/g,(m,i)=>T[i]);$("out").append(d);if(w
 let cur=null;
 function place(n){const nav=$("nav"),out=$("out"),bs=[...nav.children].filter(x=>x!==out),cols=getComputedStyle(nav).gridTemplateColumns.split(" ").length,i=bs.findIndex(b=>b.textContent==n),e=Math.min(bs.length-1,Math.floor(i/cols)*cols+cols-1);bs[e].after(out);return bs[i]}
 function show(n){const q=Q[n];cur=n;$("out").classList.toggle("hw",true);for(const b of $("nav").children)b.setAttribute("aria-pressed",b.textContent==n);const pb=place(n);setTimeout(()=>{try{pb.scrollIntoView({block:"start",behavior:"smooth"})}catch(e){}},50);
-$("out").textContent="";T0=Date.now();log("문제열기",n);
+$("out").textContent="";T0=T1=Date.now();log("문제열기",n);
 const nx=(label,fn)=>{const b=document.createElement("button");b.id="full";b.textContent=label;b.onclick=()=>{b.remove();fn()};$("out").append(b)};
-nx("❓ 힌트 보기",()=>{log("힌트_"+Math.round((Date.now()-T0)/1000)+"초",n);box("❓ 힌트","#c99520",q.h);
-nx("👉 이렇게 풀자 보기",()=>{log("이렇게풀자_"+Math.round((Date.now()-T0)/1000)+"초",n);box("📖 문제 읽기","#6b7f99",q.p.split("$").map((t,i)=>i%2?t:t.replace(/,[ \t]*/g,"\n")).join("$"));box("👉 이렇게 풀자","#3b82c4",q.d.replace(/\s*(\(\d\))\s*(?=①)/g,"\n$1\n").replace(/\s*([①②③])/g,"\n$1").trim());
-nx("📖 전체 해설 보기",()=>{log("전체풀이_"+Math.round((Date.now()-T0)/1000)+"초",n);box("✏️ 이슬샘 풀이","#3f9a63",br(q.s),q.g,q.f);q.c&&box("⚠️ 여기 조심!","#d9772b",br(q.c));box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",br(q.k));box("✅ 정답","#cc5a52",q.a);fb(n)})})})}
+nx("❓ 힌트 보기",()=>{log("힌트_"+sec(),n);box("❓ 힌트","#c99520",q.h);
+nx("👉 이렇게 풀자 보기",()=>{log("이렇게풀자_"+sec(),n);box("📖 문제 읽기","#6b7f99",q.p.split("$").map((t,i)=>i%2?t:t.replace(/,[ \t]*/g,"\n")).join("$"));box("👉 이렇게 풀자","#3b82c4",q.d.replace(/\s*(\(\d\))\s*(?=①)/g,"\n$1\n").replace(/\s*([①②③])/g,"\n$1").trim());
+nx("📖 전체 해설 보기",()=>{log("전체풀이_"+sec(),n);box("✏️ 이슬샘 풀이","#3f9a63",br(q.s),q.g,q.f);q.c&&box("⚠️ 여기 조심!","#d9772b",br(q.c));box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",br(q.k));box("✅ 정답","#cc5a52",q.a);fb(n)})})})}
 for(const n in Q){const b=document.createElement("button");b.textContent=n;b.onclick=()=>{if(cur==n){cur=null;$("out").textContent="";b.setAttribute("aria-pressed",false)}else show(n)};$("nav").insertBefore(b,$("out"))}
 document.fonts.load("19px Nalgae","가").finally(()=>{try{me=JSON.parse(localStorage.getItem("iseul_code_a")||"null")}catch(e){me=null}me&&me.n&&Object.values(CODES).includes(me.c)?start():gate()});
 </script></body></html>
