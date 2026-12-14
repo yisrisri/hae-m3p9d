@@ -38,7 +38,8 @@ svg[role=img]{display:block;width:100%;max-width:360px;margin:6px auto;fill:var(
 .gw{position:relative;max-width:360px;margin:6px auto}.gw svg{margin:0}.ax{position:absolute;white-space:nowrap;font-size:13px;line-height:1.2;transform:translate(-50%,-50%)}.gw text{font-family:KaTeX_Main,serif;font-size:15px}.lb{position:absolute;white-space:nowrap;font-size:12px;line-height:1.2;background:var(--card);border-radius:4px;padding:0 2px}.lb .katex-display{margin:0}
 #full{width:100%;margin-bottom:10px}
 @font-face{font-family:Nalgae;src:url(nalgae.ttf)}
-.hw .s{font-family:Nalgae,system-ui,sans-serif;font-size:19px;line-height:2.5}
+.hw .s{font-family:Nalgae,system-ui,sans-serif;font-size:19px;line-height:2}
+.hw .s .katex-html>.base{padding:4px 0}.hw .lb .katex-html>.base,.hw .ax .katex-html>.base{padding:0}
 .hw .katex .hangul_fallback{font-family:Nalgae}
 .hw .s .katex{color:#2747c9}.hw .lb .katex,.hw .ax .katex{color:inherit}
 @media (prefers-color-scheme:dark){.hw .s .katex{color:#9db2ff}.hw .lb .katex,.hw .ax .katex{color:inherit}}
@@ -1501,7 +1502,8 @@ $$(a-4)(a+1)>0$$
 $a<0$ 이므로 $a<-1$
 따라서 최댓값 $-2$`,
 c:r`$a=-1$: $-(x-2)^2\le0$ 으로 접함`,k:r`항상 음수 $\Leftrightarrow$ $a<0,\ D<0$`,a:r`② $-2$`},
-571:{h:r`해가 없다 = 항상 $\ge0$`,
+571:{h:r`해가 없다
+$\Leftrightarrow$ 항상 $\ge0$`,
 p:r`$x^2+(a-1)x+a-1<0$ 의 해가 없음
 구하는 것: 정수 $a$ 의 최솟값`,
 d:r`① $D\le0$ ② 정수`,
@@ -1510,7 +1512,8 @@ $$(a-1)(a-5)\le0$$
 $$1\le a\le5$$
 따라서 최솟값 $1$`,
 c:r`$a=1$: $x^2<0$ 은 해 없음`,k:r`(최고차항 $+$) $<0$ 의 해 없음 $\Leftrightarrow$ $D\le0$`,a:r`④ $1$`},
-572:{h:r`해가 없다 = 항상 $<0$`,
+572:{h:r`해가 없다
+$\Leftrightarrow$ 항상 $<0$`,
 p:r`$ax^2-4x+2a-1\ge0$ 의 해가 없음
 구하는 것: 정수 $a$ 의 최댓값`,
 d:r`① $a<0$ ② $D<0$ ③ 정수 확인`,
@@ -1924,7 +1927,7 @@ const X=x=>20+(x-xs[0])/(xs[1]-xs[0])*320,Y=y=>230-(y-lo)/(hi-lo)*220;
 const path=(p,st)=>`<path d="M${p.map(q=>X(q[0])+" "+Y(q[1])).join("L")}" fill="none" ${st}/>`;
 let L="",o=`<svg viewBox="0 0 360 250" role="img" aria-label="그래프"><path d="M358 ${Y(0)}l-11 -5v10zM${X(0)} 1l-5 11h10z" fill="var(--sub)"/><path d="M10 ${Y(0)}H350M${X(0)} 6V240" stroke="var(--sub)" fill="none"/>`;
 const ax=(x,y,t)=>L+=`<span class="ax" style="left:${x/3.6}%;top:${y/2.5}%">${katex.renderToString(t)}</span>`;ax(352,Y(0)-11,g.h);ax(X(0)+13,9,g.v);ax(X(0)+(g.or?10:-9),Y(0)+10,"\\mathrm{O}");if(g.dash){const p=[];for(let i=0;i<=80;i++){const x=xs[0]+(xs[1]-xs[0])*i/80,y=g.dash(x);p.push([x,y])}o+=path(p,'stroke="var(--sub)" stroke-dasharray="3 4"')}
-f.forEach(p=>o+=path(p,'stroke="var(--main)" stroke-width="3"'));if(g.k){o+=`<path d="M20 ${Y(g.k[0])}H340" stroke="#d9772b" stroke-width="2"/>`;ax(326,Y(g.k[0])-11,g.k[1])}
+f.forEach((p,i)=>o+=path(p,`stroke="${["var(--main)","#2f6fd6","#a23fb5","#d0342c"][(g.col?g.col[i]:i)%4]}" stroke-width="3"`));if(g.k){o+=`<path d="M20 ${Y(g.k[0])}H340" stroke="#d9772b" stroke-width="2"/>`;ax(326,Y(g.k[0])-11,g.k[1])}
 for(const [x,t,y] of (g.xl||[])){const a=X(x),z=Y(0),up=y<0;o+=`<path d="M${a} ${z}V${Y(y)}" stroke="var(--sub)" stroke-dasharray="4 3"/><path d="M${a} ${z-4}v8" stroke="var(--ink)"/>`;L+=`<span class="lb" style="left:${a/3.6}%;top:${z/2.5}%;transform:translate(-50%,${up?"calc(-100% - 6px)":"6px"})">${katex.renderToString(t)}</span>`}
 g.pt.forEach(([x,y,t,open],i)=>{const a=X(x),b=Y(y),end=a>270?"end":a<90?"start":"middle";o+=`<path d="M${a} ${Y(0)}V${b}" stroke="var(--sub)" stroke-dasharray="4 3"/><circle cx="${a}" cy="${b}" r="4" stroke="var(--main)" stroke-width="2" fill="${open?"var(--card)":"var(--main)"}"/>`;if(t)L+=`<span class="lb" style="left:${a/3.6}%;top:${b/2.5}%;transform:translate(${x===0?"calc(-100% - 8px),-50%":(a>270?"-90%":a<90?"-10%":"-50%")+","+(y<=0?"8px":"calc(-100% - 6px)")})">${katex.renderToString(t,{throwOnError:false})}</span>`});
 return `<div class="gw">${o}</svg>${L}</div>`}
