@@ -1475,12 +1475,13 @@ $$3x<9\ \Rightarrow\ x<3$$
 ⅱ) $2x>a$ 에서
 $$x>\dfrac a2$$
 $$\dfrac a2<x<3$$
-@N«x|(1.5:\dfrac{a}{2}~inf);(-inf~3)|1;2»
+@N«x|(1.5:\dfrac{a}{2}~inf);(-inf~3)|1-;2+»
 정수 해가 $2$ 하나이려면
 $$1\le\dfrac a2<2$$
 $$\therefore\ 2\le a<4$$`,
 c:r`$a=2$: $1<x<3$ 이라 정수 $2$`,k:r`경계가 정수일 때 포함 여부를 넣어 본다.`,a:r`① $2\le a<4$`},
-527:{h:r`소금의 양으로 부등식을 세워요.`,
+527:{h:r`소금물을 섞어도 녹아 있는 소금의 양은 일정해요.
+(소금의 양)$=$(소금물의 양)$\times\dfrac{\text{농도}}{100}$`,
 p:r`$25\%$ 소금물 $200$g 에 $10\%$ 소금물 섞기
 $15\%$ 이상 $20\%$ 미만
 구하는 것: $10\%$ 소금물의 양`,
@@ -1503,6 +1504,7 @@ $6$명씩 앉으면 의자 $1$개가 남음
 d:r`① 학생 수 ② 마지막 의자의 인원 ③ 연립`,
 s:r`의자의 개수를 $x$ 라 하면 학생 수는
 $$5x+8$$
+@C«의자|6|x|1»
 $6$명씩 앉으면 의자 $1$개가 남으므로
 $x-2$ 개는 가득 차고
 마지막 의자에는 $1$명 이상 $6$명 이하
@@ -1513,21 +1515,22 @@ $$6(x-2)+1\le5x+8\le6(x-2)+6$$
 $$14\le x\le19$$
 따라서 의자의 최대 개수는 $19$`,
 k:r`남는 의자 뒤의 “마지막 의자” 인원 범위`,a:r`⑤ $19$`},
-529:{h:r`방이 $a$개이면 학생은 $4a+16$명이에요.`,
+529:{h:r`방이 $x$개이면 학생은 $4x+16$명이에요.`,
 p:r`한 방에 $4$명씩 자면 $16$명이 남음
 $5$명씩 자면 방 $4$개가 남음
 구하는 것: 방 개수의 최솟값과 최댓값의 합`,
 d:r`① 학생 수 ② 마지막 방의 인원 ③ 연립`,
-s:r`방의 개수를 $a$ 라 하면 학생 수는
-$$4a+16$$
+s:r`방의 개수를 $x$ 라 하면 학생 수는
+$$4x+16$$
+@C«방|5|x|4»
 $5$명씩 자면 방 $4$개가 남으므로
-$a-5$ 개는 가득 차고
+$x-5$ 개는 가득 차고
 마지막 방에는 $1$명 이상 $5$명 이하
-$$5(a-5)+1\le4a+16\le5(a-5)+5$$
-왼쪽에서 $a\le40$
-오른쪽에서 $a\ge36$
-@N«a|[36~inf);(-inf~40]»
-$$36\le a\le40$$
+$$5(x-5)+1\le4x+16\le5(x-5)+5$$
+왼쪽에서 $x\le40$
+오른쪽에서 $x\ge36$
+@N«x|[36~inf);(-inf~40]»
+$$36\le x\le40$$
 $$\therefore\ 36+40=76$$`,
 k:r`마지막 방은 $1$명 이상 $5$명 이하`,a:r`② $76$`},
 530:{h:r`$|A|<k$ 는 사이, $|A|>k$ 는 바깥이에요.`,
@@ -1573,7 +1576,7 @@ $$-4<x<5$$
 $$a=-4,\quad b=5$$
 $$\therefore\ a+b=1$$`,
 k:r`$|ax+b|<c$ $\Leftrightarrow$ $-c<ax+b<c$`,a:r`$1$`},
-532:{h:r`$4x-5$ 가 $0$ 이 되는 $\dfrac54$ 로 나눠요.`,
+532:{h:r`절댓값 옆에 $x$ 가 있으면 한 번에 못 풀어요. 범위 나누기!`,
 p:r`$|4x-5|<2x+4$
 구하는 것: 정수 해의 개수`,
 d:r`① 범위 나누기 ② 합치기 ③ 정수 세기`,
@@ -1588,7 +1591,7 @@ $$x>\dfrac16$$
 $$\therefore\ \dfrac16<x<\dfrac54$$
 합치면 $\dfrac16<x<\dfrac92$
 정수는 $1,2,3,4$ 의 $4$개`,
-k:r`구간별 해는 합친다.`,a:r`$4$`},
+k:r`**왼쪽이 절댓값이고 오른쪽에 $x$ 가 있을 때는 530~531번처럼 바로 풀면 안 돼요. 꼭 범위 나누기!**`,a:r`$4$`},
 533:{h:r`$|x+3|$ 의 최솟값은 $0$ 이에요.`,
 p:r`$|x+3|-4\ge\dfrac23k$ 의 해가 모든 실수
 구하는 것: 정수 $k$ 의 최댓값`,
@@ -1614,7 +1617,7 @@ $a$ 는 양의 정수이므로
 $$a=1,\ 2,\ \cdots,\ 8$$
 따라서 $a$ 의 개수는 $8$`,
 k:r`$|x|\le k$ 의 해가 없다 $\Leftrightarrow k<0$`,a:r`$8$`},
-535:{h:r`$x=2$ 를 기준으로 나눠요.`,
+535:{h:r`절댓값 옆에 $x$ 가 있으면 한 번에 못 풀어요. 범위 나누기!`,
 p:r`$|-x+2|\le x+1$
 구하는 것: 해`,
 d:r`① 범위 나누기 ② 합치기`,
@@ -1629,7 +1632,7 @@ $$x\ge\dfrac12$$
 $$\therefore\ \dfrac12\le x<2$$
 합치면
 $$x\ge\dfrac12$$`,
-k:r`구간의 해를 합친다.`,a:r`① $x\ge\dfrac12$`},
+k:r`**왼쪽이 절댓값이고 오른쪽에 $x$ 가 있을 때는 530~531번처럼 바로 풀면 안 돼요. 꼭 범위 나누기!**`,a:r`① $x\ge\dfrac12$`},
 536:{h:r`$x=-1,\ 2$ 가 경계예요.`,
 p:r`$|x+1|+|x-2|<7$
 (1) $x<-1$
@@ -1659,70 +1662,66 @@ k:r`절댓값 두 개 → 세 구간`,a:r`$-3<x<4$`},
 537:{h:r`$\sqrt{x^2-6x+9}=|x-3|$`,
 p:r`$|x+1|\le4-\sqrt{x^2-6x+9}$
 구하는 것: 해`,
-d:r`① 절댓값으로 바꾸기 ② 구간별 풀이`,
+d:r`① 절댓값으로 바꾸기 ② 그래프 ③ $y=4$ 와 비교`,
 s:r`$\sqrt{x^2-6x+9}=\sqrt{(x-3)^2}=|x-3|$ 이므로
 $$|x+1|\le4-|x-3|$$
 $$|x+1|+|x-3|\le4$$
+$y=|x+1|+|x-3|$ 로 놓으면
 (ⅰ) $x<-1$ 일 때
-$$-(x+1)-(x-3)\le4$$
-$$-2x+2\le4$$
-$$x\ge-1$$
-$$\therefore\ \text{해 없음}$$
+$$y=-(x+1)-(x-3)=-2x+2$$
 (ⅱ) $-1\le x<3$ 일 때
-$$(x+1)-(x-3)\le4$$
-$$4\le4\ \ (\text{항상 성립})$$
-$$\therefore\ -1\le x<3$$
+$$y=(x+1)-(x-3)=4$$
 (ⅲ) $x\ge3$ 일 때
-$$(x+1)+(x-3)\le4$$
-$$x\le3$$
-$$\therefore\ x=3$$
-합치면
-$$-1\le x\le3$$`,
+$$y=(x+1)+(x-3)=2x-2$$
+@G
+해는 그래프가 직선 $y=4$ 와 만나거나 아래에 있는 부분이에요.
+$$\therefore\ -1\le x\le3$$`,
+g:{h:"x",v:"y",x:[-3.6,5.6],col:[0,0,0],k:[4,"y=4"],c:[[x=>-2*x+2,-2.6,-1],[x=>4,-1,3],[x=>2*x-2,3,4.8]],xl:[[-1,"-1",4],[3,"3",4]],pt:[]},
 k:r`$\sqrt{A^2}=|A|$`,a:r`⑤ $-1\le x\le3$`},
-538:{h:r`왼쪽 부등식을 구간별로 풀어요.`,
+538:{h:r`$y=|x+1|+|x-3|$ 의 그래프를 그려요.`,
 p:r`$|x+1|+|x-3|\le8$ 의 해와 $|x-a|\le4$ 의 해가 일치
 구하는 것: $a$`,
-d:r`① 첫 식의 해 ② 둘째 식의 해 ③ 비교`,
-s:r`$|x+1|+|x-3|\le8$ 을 풀면
+d:r`① 그래프 ② 직선 $y=8$ 과 비교 ③ 두 해 비교`,
+s:r`$y=|x+1|+|x-3|$ 로 놓으면
 (ⅰ) $x<-1$ 일 때
-$$-2x+2\le8$$
-$$\therefore\ -3\le x<-1$$
+$$y=-(x+1)-(x-3)=-2x+2$$
 (ⅱ) $-1\le x<3$ 일 때
-$$4\le8\ \ (\text{항상 성립})$$
-$$\therefore\ -1\le x<3$$
+$$y=(x+1)-(x-3)=4$$
 (ⅲ) $x\ge3$ 일 때
-$$2x-2\le8$$
-$$\therefore\ 3\le x\le5$$
-합치면 $-3\le x\le5$
+$$y=(x+1)+(x-3)=2x-2$$
+@G
+해는 그래프가 직선 $y=8$ 과 만나거나 아래에 있는 부분이에요.
+교점의 $x$ 좌표는
+$$-2x+2=8,\quad 2x-2=8$$
+$$x=-3,\quad x=5$$
+$$\therefore\ -3\le x\le5$$
 $|x-a|\le4$ 의 해는
 $$a-4\le x\le a+4$$
 두 해가 일치하므로
 $$a-4=-3,\quad a+4=5$$
 $$\therefore\ a=1$$`,
+g:{h:"x",v:"y",x:[-4.8,6.8],col:[0,0,0],k:[8,"y=8"],c:[[x=>-2*x+2,-3.6,-1],[x=>4,-1,3],[x=>2*x-2,3,5.8]],xl:[[-3,"-3",8],[5,"5",8],[-1,"-1",4],[3,"3",4]],pt:[]},
 k:r`해의 중심이 $a$`,a:r`$1$`},
-539:{h:r`$x=-1,\ 1$ 로 나눠요.`,
+539:{h:r`$y=3|x+1|+2|x-1|$ 의 그래프를 그려요.`,
 p:r`$3|x+1|+2|x-1|\le10$
 구하는 것: $x$ 의 최댓값과 최솟값의 합`,
-d:r`① 구간별 풀이 ② 합치기`,
-s:r`(ⅰ) $x<-1$ 일 때
-$$-3(x+1)-2(x-1)\le10$$
-$$-5x-1\le10$$
-$$x\ge-\dfrac{11}5$$
-$$\therefore\ -\dfrac{11}5\le x<-1$$
+d:r`① 그래프 ② 직선 $y=10$ 과 비교 ③ 최댓값·최솟값`,
+s:r`$y=3|x+1|+2|x-1|$ 로 놓으면
+(ⅰ) $x<-1$ 일 때
+$$y=-3(x+1)-2(x-1)=-5x-1$$
 (ⅱ) $-1\le x<1$ 일 때
-$$3(x+1)-2(x-1)\le10$$
-$$x+5\le10$$
-$$x\le5$$
-$$\therefore\ -1\le x<1$$
+$$y=3(x+1)-2(x-1)=x+5$$
 (ⅲ) $x\ge1$ 일 때
-$$3(x+1)+2(x-1)\le10$$
-$$5x+1\le10$$
-$$x\le\dfrac95$$
-$$\therefore\ 1\le x\le\dfrac95$$
-합치면
-$$-\dfrac{11}5\le x\le\dfrac95$$
+$$y=3(x+1)+2(x-1)=5x+1$$
+@G
+해는 그래프가 직선 $y=10$ 과 만나거나 아래에 있는 부분이에요.
+교점의 $x$ 좌표는
+$$-5x-1=10,\quad 5x+1=10$$
+$$x=-\dfrac{11}5,\quad x=\dfrac95$$
+$$\therefore\ -\dfrac{11}5\le x\le\dfrac95$$
 최댓값과 최솟값의 합은
 $$\dfrac95+\left(-\dfrac{11}5\right)=-\dfrac25$$`,
+g:{h:"x",v:"y",x:[-3,2.8],col:[0,0,0],k:[10,"y=10"],c:[[x=>-5*x-1,-2.7,-1],[x=>x+5,-1,1],[x=>5*x+1,1,2.4]],xl:[[-2.2,"-\\dfrac{11}{5}",10],[1.8,"\\dfrac95",10],[-1,"-1",4],[1,"1",6]],pt:[]},
 k:r`양 끝 구간에서 최대·최소`,a:r`② $-\dfrac25$`},
 540:{h:r`양변이 $0$ 이상이니 제곱해도 돼요.`,
 p:r`$|2x+3|<|x-4|$ 의 해가 $a<x<b$
@@ -2001,17 +2000,32 @@ $$-2\le x<2$$
 $$a=-2,\quad b=2$$
 $$\therefore\ ab=-4$$`,
 c:r`$x=2$: $4+2-6=0$ 이라 제외`,k:r`$[x]=n$ $\Leftrightarrow$ $n\le x<n+1$`,a:r`③ $-4$`},
-554:{h:r`(1)은 $|x|$, (2)는 $|x-1|$ 을 한 문자로`,
+554:{h:r`(1)은 $|x|$ 를 한 문자로, (2)는 범위를 나눠요.`,
 p:r`(1) $x^2-3|x|+2\le0$
 (2) $x^2-2x-2<2|x-1|$
 구하는 것: 각 해`,
 d:r`(1) ① $|x|$ 로 인수분해 ② $x$ 범위
-(2) ① $|x-1|=t$ 치환 ② 되돌리기`,
+(2) ① 절댓값 안의 부호로 범위 나누기 ② 합치기`,
 s:r`(1) $|x|=t$ 로 놓으면
 $$t^2-3t+2\le0$$
 $$(t-1)(t-2)\le0$$
 $$1\le|x|\le2$$
 $$-2\le x\le-1\ \text{또는}\ 1\le x\le2$$
+(2) $x^2-2x-2<2|x-1|$
+(ⅰ) $x\ge1$ 일 때
+$$x^2-2x-2<2(x-1)$$
+$$x^2-4x<0$$
+$$x(x-4)<0$$
+$$0<x<4$$
+$$\therefore\ 1\le x<4$$
+(ⅱ) $x<1$ 일 때
+$$x^2-2x-2<-2(x-1)$$
+$$x^2-4<0$$
+$$-2<x<2$$
+$$\therefore\ -2<x<1$$
+합치면
+$$-2<x<4$$
+**다른 풀이**
 (2) $x^2-2x-2=(x-1)^2-3$
 $|x-1|=t\ (t\ge0)$ 로 놓으면
 $$t^2-3<2t$$
@@ -2039,7 +2053,7 @@ $$t^2-7t+10\le0$$
 $$(t-2)(t-5)\le0$$
 $$t=2,\ 3,\ 4,\ 5$$
 $$\therefore\ 2\le x<6$$`,
-k:r`정수를 더하면 가우스 밖으로 나온다.`,a:r`(1) $-1\le x<2$
+k:r`가우스 안에 있는 정수는 밖으로 나온다.`,a:r`(1) $-1\le x<2$
 (2) $2\le x<6$`},
 556:{h:r`해가 $-1<x<4$ 인 식을 직접 만들어요.`,
 p:r`$x^2+(a+b)x+b<0$ 의 해가 $-1<x<4$
@@ -2054,7 +2068,7 @@ $$a+b=-3,\quad b=-4$$
 $$a=1$$
 $$\therefore\ a-b=1-(-4)=5$$`,
 k:r`해 → 인수 → 계수 비교`,a:r`$5$`},
-557:{h:r`부등호가 $>$ 인데 해가 사이이니 $a<0$`,
+557:{h:r`$>0$ 인데 해가 모아지면 $a$ 의 부호는?`,
 p:r`$ax^2+bx+2>0$ 의 해가 $-\dfrac14<x<2$
 ($a,\ b$는 실수)
 구하는 것: $a+b$`,
@@ -2100,7 +2114,8 @@ $$(3x-4)(x+2)<0$$
 $$-2<x<\dfrac43$$
 따라서 정수 해의 최댓값은 $1$`,
 k:r`$a>0$ 인지 부등호로 확인`,a:r`③ $1$`},
-560:{h:r`$x$ 자리에 $2x+1$ 을 넣어요.`,
+560:{h:r`부등호 방향이 같으면 바로 $x$ 대신 $2x+1$ 을 대입해요.
+$x$ 자리에 $2x+1$ 을 넣어요.`,
 p:r`$f(x)<0$ 의 해가 $3<x<7$
 구하는 것: $f(2x+1)<0$ 의 정수 해의 개수`,
 d:r`① 치환 ② 범위 ③ 정수`,
@@ -2111,7 +2126,7 @@ $$2<2x<6$$
 $$1<x<3$$
 정수는 $2$ 의 $1$개`,
 k:r`$f(ax+b)$ → $x$ 대신 $ax+b$`,a:r`$1$`},
-561:{h:r`$f(x)\le0$ 의 해를 먼저 써요.`,
+561:{h:r`부등호 방향이 다르면 먼저 같게 만들고 해를 구해요.`,
 p:r`$f(x)>0$ 의 해가 $-2<x<4$
 구하는 것: $f(2x-3)\le0$ 의 해`,
 d:r`① $f(x)\le0$ ② 치환`,
@@ -2196,12 +2211,14 @@ d:r`(1) ① $D<0$
 (2) ① 최고차항 양수로 ② $D\le0$`,
 s:r`(1) $x^2+2kx-k>0$
 $x^2$ 의 계수가 양수이므로 $D<0$
+@P«u:$D<0$»
 $$\dfrac D4=k^2+k<0$$
 $$k(k+1)<0$$
 $$-1<k<0$$
 (2) $-x^2+2kx-3k\le0$
 $$x^2-2kx+3k\ge0$$
 항상 성립하려면 $D\le0$
+@P«u:$D<0$;u0:$D=0$»
 $$\dfrac D4=k^2-3k\le0$$
 $$k(k-3)\le0$$
 $$0\le k\le3$$`,
@@ -2216,6 +2233,7 @@ d:r`① 이항 ② $D<0$`,
 s:r`$$x^2-2x+1>2ax-3$$
 $$x^2-2(a+1)x+4>0$$
 항상 성립하려면 $D<0$
+@P«u:$D<0$»
 $$\dfrac D4=(a+1)^2-4<0$$
 $$(a+3)(a-1)<0$$
 $$\therefore\ -3<a<1$$`,
@@ -2228,6 +2246,7 @@ s:r`(ⅰ) $m=1$ 일 때
 $$2>0\quad(\text{항상 성립})$$
 (ⅱ) $m\ne1$ 일 때
 $m-1>0$ 이고 $D<0$ 이어야 해요.
+@P«u:$D<0$»
 $$\dfrac D4=(m-1)^2-2(m-1)<0$$
 $$(m-1)(m-3)<0$$
 $$1<m<3$$
@@ -2243,6 +2262,7 @@ s:r`모든 실수 $x$ 에서 $kx^2-kx+1\ge0$ 이어야 해요.
 $$1\ge0\quad(\text{성립})$$
 (ⅱ) $k\ne0$ 일 때
 $k>0$ 이고 $D\le0$
+@P«u:$D<0$;u0:$D=0$»
 $$D=k^2-4k\le0$$
 $$k(k-4)\le0$$
 $$0<k\le4$$
@@ -2258,6 +2278,7 @@ $$ax^2-3<-4x-a$$
 $$ax^2+4x+a-3<0$$
 항상 음수이려면
 $$a<0,\quad D<0$$
+@P«d:$D<0$»
 $$\dfrac D4=4-a(a-3)<0$$
 $$a^2-3a-4>0$$
 $$(a-4)(a+1)>0$$
@@ -2271,6 +2292,7 @@ p:r`$x^2+(a-1)x+a-1<0$ 의 해가 없음
 d:r`① $D\le0$ ② 정수`,
 s:r`$x^2+(a-1)x+a-1<0$ 의 해가 없으려면
 모든 $x$ 에서 $x^2+(a-1)x+a-1\ge0$
+@P«u:$D<0$;u0:$D=0$»
 $$D=(a-1)^2-4(a-1)\le0$$
 $$(a-1)(a-5)\le0$$
 $$1\le a\le5$$
@@ -2284,6 +2306,7 @@ d:r`① $a<0$ ② $D<0$ ③ 정수 확인`,
 s:r`$ax^2-4x+2a-1\ge0$ 의 해가 없으려면
 모든 $x$ 에서 $ax^2-4x+2a-1<0$
 $$a<0,\quad D<0$$
+@P«d:$D<0$»
 $$\dfrac D4=4-a(2a-1)<0$$
 $$2a^2-a-4>0$$
 $a=-1$ 이면 $2+1-4=-1<0$ 이라 안 돼요.
@@ -2629,7 +2652,7 @@ $$(x-4)(x+1)\le0$$
 $$-1\le x\le4$$
 ⅱ) $x^2+(2-a)x-2a\le0$ 에서
 $$(x+2)(x-a)\le0$$
-@N«x|[-1~4];[-2~1.5:a]|0;1»
+@N«x|[-1~4];[-2~1.5:a]|-1+;0+;1+;2-»
 정수 해가 $3$개이려면
 정수 해는 $-1,\ 0,\ 1$
 $$\therefore\ 1\le a<2$$`,
@@ -2645,7 +2668,7 @@ $$x<-1\ \text{또는}\ x>2$$
 $$(2x+5)(x+k)<0$$
 두 근은 $-\dfrac52,\ -k$
 $-2$ 가 해이려면 $-\dfrac52<x<-k$ 이어야 해요.
-@N«x|(-inf~-1)U(2~inf);(-2.5:-\dfrac{5}{2}~1:-k)|-2;3»
+@N«x|(-inf~-1)U(2~inf);(-2.5:-\dfrac{5}{2}~1:-k)|-2+;3-»
 $-2$ 를 포함하려면 $-k>-2$
 $3$ 은 빠져야 하므로 $-k\le3$
 $$-2<-k\le3$$
@@ -2760,9 +2783,9 @@ $$\{x-(k+1)\}\{x-(3-k)\}<0$$
 정수가 $-1,4,5$ 의 $3$개이려면
 $$3<|k-1|\le4$$
 ① $k<1$ 이면 $k+1<x<3-k$
-@N«x|(-inf~-1]U[4~inf);(-1.5:k+1~5.5:3-k)|5»
+@N«x|(-inf~-1]U[4~inf);(-1.5:k+1~5.5:3-k)|-2-;-1+;4+;5+;6-»
 ② $k>1$ 이면 $3-k<x<k+1$
-@N«x|(-inf~-1]U[4~inf);(-1.5:3-k~5.5:k+1)|5»
+@N«x|(-inf~-1]U[4~inf);(-1.5:3-k~5.5:k+1)|-2-;-1+;4+;5+;6-»
 $$-3\le k<-2,\quad4<k\le5$$
 $$\therefore\ a+b+c+d=4$$`,
 k:r`대칭인 구간은 중심에서의 거리로 센다.`,a:r`① $4$`},
@@ -2848,6 +2871,7 @@ s:r`모든 실수 $x$ 에서 $kx^2-kx+1\ge0$ 이어야 해요.
 (ⅰ) $k=0$ 일 때
 $$1\ge0\quad(\text{성립})$$
 (ⅱ) $k>0$ 일 때
+@P«u:$D<0$;u0:$D=0$»
 $$D=k^2-4k\le0$$
 $$0<k\le4$$
 ($k<0$ 이면 음수가 되는 $x$ 가 있어요.)
@@ -2899,7 +2923,7 @@ let L="",o=`<svg viewBox="0 0 360 250" role="img" aria-label="그래프"><path d
 const ax=(x,y,t)=>L+=`<span class="ax" style="left:${x/3.6}%;top:${y/2.5}%">${katex.renderToString(t)}</span>`;ax(352,Y(0)-11,g.h);ax(X(0)+13,9,g.v);ax(X(0)+(g.or?10:-9),Y(0)+10,"\\mathrm{O}");if(g.dash){const p=[];for(let i=0;i<=80;i++){const x=xs[0]+(xs[1]-xs[0])*i/80,y=g.dash(x);p.push([x,y])}o+=path(p,'stroke="var(--sub)" stroke-dasharray="3 4"')}
 f.forEach((p,i)=>o+=path(p,`stroke="${["var(--main)","#2f6fd6","#a23fb5","#d0342c"][(g.col?g.col[i]:i)%4]}" stroke-width="3"`));if(g.k){o+=`<path d="M20 ${Y(g.k[0])}H340" stroke="#d9772b" stroke-width="2"/>`;ax(326,Y(g.k[0])-11,g.k[1])}
 for(const [x,t,y] of (g.xl||[])){const a=X(x),z=Y(0),up=y<0;o+=`<path d="M${a} ${z}V${Y(y)}" stroke="var(--sub)" stroke-dasharray="4 3"/><path d="M${a} ${z-4}v8" stroke="var(--ink)"/>`;L+=`<span class="lb" style="left:${a/3.6}%;top:${z/2.5}%;transform:translate(-50%,${up?"calc(-100% - 6px)":"6px"})">${katex.renderToString(t)}</span>`}
-g.pt.forEach(([x,y,t,open],i)=>{const a=X(x),b=Y(y),end=a>270?"end":a<90?"start":"middle";o+=`<path d="M${a} ${Y(0)}V${b}" stroke="var(--sub)" stroke-dasharray="4 3"/><circle cx="${a}" cy="${b}" r="4" stroke="var(--main)" stroke-width="2" fill="${open?"var(--card)":"var(--main)"}"/>`;if(t)L+=`<span class="lb" style="left:${a/3.6}%;top:${b/2.5}%;transform:translate(${x===0?"calc(-100% - 8px),-50%":(a>270?"-90%":a<90?"-10%":"-50%")+","+(y<=0?"8px":"calc(-100% - 6px)")})">${katex.renderToString(t,{throwOnError:false})}</span>`});
+g.pt.forEach(([x,y,t,open],i)=>{const a=X(x),b=Y(y),end=a>270?"end":a<90?"start":"middle";o+=`<path d="M${a} ${Y(0)}V${b}" stroke="var(--sub)" stroke-dasharray="4 3"/><circle cx="${a}" cy="${b}" r="4" stroke="var(--main)" stroke-width="2" fill="${open?"var(--card)":"var(--main)"}"/>`;if(t&&Math.abs(y)>1e-9&&!/f\(|[=,]/.test(t)){const z=Y(0);o+=`<path d="M${a} ${z-4}v8" stroke="var(--ink)"/>`;L+=`<span class="lb" style="left:${a/3.6}%;top:${z/2.5}%;transform:translate(-50%,${y<0?"calc(-100% - 6px)":"6px"})">${katex.renderToString(t,{throwOnError:false})}</span>`}else if(t)L+=`<span class="lb" style="left:${a/3.6}%;top:${b/2.5}%;transform:translate(${x===0?"calc(-100% - 8px),-50%":(a>270?"-90%":a<90?"-10%":"-50%")+","+(y<=0?"8px":"calc(-100% - 6px)")})">${katex.renderToString(t,{throwOnError:false})}</span>`});
 return `<div class="gw">${o}</svg>${L}</div>`}
 function fig(g){const P=Object.values(g.pts),xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),x0=Math.min(...xs),y1=Math.max(...ys),u=Math.min(290/(Math.max(...xs)-x0),200/(y1-Math.min(...ys))),H=(y1-Math.min(...ys))*u+90;
 const M={};for(const k in g.pts)M[k]=[35+(g.pts[k][0]-x0)*u,40+(y1-g.pts[k][1])*u];
@@ -2961,7 +2985,7 @@ return'<div class="syn"><table>'+h+"</table></div>"}
 function nline(spec){const[v,body,extra=""]=spec.split("|"),pos={},lab={};
 const end=t=>{t=t.trim();const i=t.indexOf(":"),n=i<0?t:t.slice(0,i);if(/inf$/.test(n))return n[0]==="-"?-Infinity:Infinity;lab[n]=i<0?n:t.slice(i+1);return pos[n]=+n};
 const sets=body.split(";").map(x=>x.split("U").map(iv=>{iv=iv.trim();const[a,b]=iv.slice(1,-1).split("~");return{a:end(a),b:end(b),ca:iv[0]==="[",cb:iv.slice(-1)==="]"}}));
-if(extra)extra.split(";").forEach(end);
+const mk={};if(extra)extra.split(";").forEach(t=>{t=t.trim();const sg=/[+-]$/.test(t)&&!/^-?[\d.]+$/.test(t)?t.slice(-1):"",u=sg?t.slice(0,-1):t;end(u);if(sg)mk[+u.split(":")[0]]=sg});
 const vals=[...new Set(Object.values(pos))].sort((a,b)=>a-b),m=vals.length,X=x=>x===-Infinity?6:x===Infinity?322:m<2?170:44+vals.indexOf(x)*(244/(m-1));
 const H=i=>30+i*20,top=H(sets.length-1)+10,Y=top,C=["#2f6fd6","#e07b1a","#8a3fb5"];
 const inSet=(S,x)=>S.some(r=>(x>r.a||(x===r.a&&r.ca))&&(x<r.b||(x===r.b&&r.cb))),all=x=>sets.every(S=>inSet(S,x));
@@ -2972,9 +2996,20 @@ let dots="";sets.forEach((S,i)=>S.forEach(r=>{const h=Y-H(i),x1=X(r.a),x2=X(r.b)
 [[r.a,r.ca],[r.b,r.cb]].forEach(([x,c])=>{if(isFinite(x))dots+=`<circle cx="${X(x)}" cy="${Y}" r="3.6" fill="${c?C[i%3]:"var(--card)"}" stroke="${C[i%3]}" stroke-width="1.6"/>`})}));
 const H2=Y+40,L=(x,y,t)=>`<div class="lb" style="left:${x/3.4}%;top:${y/H2*100}%;transform:translate(-50%,-50%);background:none">$${t}$</div>`;
 vals.forEach((x,i)=>{const l=i?(vals[i-1]+x)/2:x-1,r=i<m-1?(vals[i+1]+x)/2:x+1;if(all(x)&&!all(l)&&!all(r))dots+=`<circle cx="${X(x)}" cy="${Y}" r="6.5" fill="none" stroke="#d0342c" stroke-width="2.5"/>`});
+for(const x in mk)dots+=mk[x]==="+"?`<circle cx="${X(+x)}" cy="${Y}" r="5" fill="#d0342c" stroke="#d0342c"/>`:`<circle cx="${X(+x)}" cy="${Y}" r="5" fill="var(--card)" stroke="#d0342c" stroke-width="2.2"/>`;
 let l="";for(const n in pos)l+=L(X(pos[n]),Y+(lab[n].includes("frac")?23:15),lab[n]);l+=L(334,Y+13,v);
-return`<div class="gw nl"><svg viewBox="0 0 340 ${H2}" width="100%">${o}${dots}</svg>${l}</div>`}
-function box(title,color,text,g,F){const T=[];text=text.replace(/@N«([^»]*)»/g,(m,b)=>"@T"+(T.push(nline(b))-1)+"@");text=text.replace(/\$\$\\begin\{array\}\{r\|r+\}([\s\S]*?)\\end\{array\}\$\$/g,(m,b)=>"@T"+(T.push(syn(b))-1)+"@").replace(/\n*(@T\d+@)\n*/g,"$1");const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
+return`<div class="gw nl"><svg viewBox="0 0 340 ${H2}" width="100%">${o}${dots}</svg>${l}</div>${Object.keys(mk).length?`<div style="text-align:center;font-size:15px;color:#d0342c;margin:0 0 6px">${Object.values(mk).includes("+")?"● 들어가야 하는 수":""}${Object.values(mk).includes("+")&&Object.values(mk).includes("-")?"　　":""}${Object.values(mk).includes("-")?"○ 들어가면 안 되는 수":""}</div>`:""}`}
+function pfig(spec){const S={u:[30,-1],u0:[46,-1],u2:[62,-1],d:[62,1],d0:[46,1],d2:[30,1]};
+return'<div style="display:flex;justify-content:center;gap:18px;margin:6px 0">'+spec.split(";").map(it=>{const i=it.indexOf(":"),k=it.slice(0,i),cap=it.slice(i+1),[vy,d]=S[k];let p="";for(let j=-20;j<=20;j++){const t=j/20;p+=(j>-20?"L":"M")+(60+t*34).toFixed(1)+" "+(vy+d*28*t*t).toFixed(1)}
+return'<div style="text-align:center"><svg viewBox="'+(d>0?"0 24 120 70":"0 0 120 68")+'" width="104" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 46H110" stroke="var(--sub)" fill="none"/><path d="M116 46l-8 -3.5v7z" fill="var(--sub)"/><path d="'+p+'" stroke="#2f6fd6" stroke-width="2.5" fill="none"/>'+(k.endsWith("0")?'<circle cx="60" cy="46" r="3.6" fill="#d0342c"/>':"")+'<text x="108" y="38" font-size="13" font-style="italic" fill="var(--sub)" font-family="KaTeX_Main,serif">x</text></svg><div>'+cap+'</div></div>'}).join("")+'</div>'}
+function cfig(spec){const[u,per,v,e0]=spec.split("|"),e=+e0,rows=["f","f","d","f","m"];if(e>2)rows.push("e","d","e");else for(let i=0;i<e;i++)rows.push("e");
+const st=34,H=rows.length*st+14;let o="",l="";const L=(x,y,t)=>l+=`<span class="lb" style="left:${x/3.6}%;top:${y/H*100}%;transform:translate(-50%,-50%);background:none;text-align:center">${t}</span>`;
+const br=(x0,i0,i1,s)=>`<path d="M${x0} ${10+i0*st}h${6*s}V${10+i1*st+26}h${-6*s}" fill="none" stroke="var(--ink)" stroke-width="1.6"/>`,mid=(i0,i1)=>(10+i0*st+10+i1*st+26)/2;
+rows.forEach((r,i)=>{const y=10+i*st;if(r==="d"){L(155,y+13,"⋮");return}o+=`<rect x="95" y="${y}" width="120" height="26" rx="3" fill="${r==="m"?"#e8a33d":"none"}" fill-opacity=".25" stroke="var(--ink)" stroke-width="1.8"${r==="e"?' stroke-dasharray="5 4"':""}/>`;if(r==="f")L(155,y+13,`$${per}$명`);if(r==="m")L(155,y+13,`$1$~$${per}$명`)});
+const n=rows.length-1;o+=br(86,0,n,-1)+br(222,0,3,1)+br(222,5,n,1);
+L(40,mid(0,n),`${u}<br>$${v}$개`);L(300,mid(0,3),`$(${v}-${e+1})$개는<br>$${per}$명씩 가득`);L(300,mid(4,4),`마지막 ${u}`);L(300,mid(5,n),`빈 ${u}<br>$${e}$개`);
+return`<div class="gw" style="max-width:360px"><svg viewBox="0 0 360 ${H}" aria-hidden="true" style="width:100%;display:block">${o}</svg>${l}</div>`}
+function box(title,color,text,g,F){const T=[];text=text.replace(/@N«([^»]*)»/g,(m,b)=>"@T"+(T.push(nline(b))-1)+"@").replace(/@P«([^»]*)»/g,(m,b)=>"@T"+(T.push(pfig(b))-1)+"@").replace(/@C«([^»]*)»/g,(m,b)=>"@T"+(T.push(cfig(b))-1)+"@");text=text.replace(/\$\$\\begin\{array\}\{r\|r+\}([\s\S]*?)\\end\{array\}\$\$/g,(m,b)=>"@T"+(T.push(syn(b))-1)+"@").replace(/\n*(@T\d+@)\n*/g,"$1");const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
 let gi=0;d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").replace(/\*\*(.+?)\*\*/g,"\u0001$1\u0002").split("$").map((t,i)=>i%2?t:t.replace(/\*\*(.+?)\*\*/g,'<span class="em">$1</span>').replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/[ \t]*→[ \t]*/g," →\u00a0")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace(/@G/g,()=>g?graph([].concat(g)[gi++]):"").replace("@F",F?fig(F):"").replace(/\u0001/g,'<span class="em">').replace(/\u0002/g,"</span>");
 d.innerHTML=d.innerHTML.replace(/@T(\d+)@/g,(m,i)=>T[i]);$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});glue(d);fit(d);so(d);document.fonts&&document.fonts.ready.then(()=>{fit(d);so(d)})}
 let cur=null;
