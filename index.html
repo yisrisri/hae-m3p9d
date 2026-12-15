@@ -1590,7 +1590,9 @@ $$-(4x-5)<2x+4$$
 $$-4x+5<2x+4$$
 $$x>\dfrac16$$
 $$\therefore\ \dfrac16<x<\dfrac54$$
-합치면 $\dfrac16<x<\dfrac92$
+합치면
+@N«x!|[1.25:\dfrac54~4.5:\dfrac92);(0.17:\dfrac16~1.25:\dfrac54)»
+$$\dfrac16<x<\dfrac92$$
 정수는 $1,2,3,4$ 의 $4$개`,
 k:r`**왼쪽이 절댓값이고 오른쪽에 $x$ 가 있을 때는 530~531번처럼 바로 풀면 안 돼요. 꼭 범위 나누기!**`,a:r`$4$`},
 533:{h:r`$|x+3|$ 의 최솟값은 $0$ 이에요.`,
@@ -1632,6 +1634,7 @@ $$-x+2\le x+1$$
 $$x\ge\dfrac12$$
 $$\therefore\ \dfrac12\le x<2$$
 합치면
+@N«x!|[2~inf);[0.5:\dfrac12~2)»
 $$x\ge\dfrac12$$`,
 k:r`**왼쪽이 절댓값이고 오른쪽에 $x$ 가 있을 때는 530~531번처럼 바로 풀면 안 돼요. 꼭 범위 나누기!**`,a:r`① $x\ge\dfrac12$`},
 536:{h:r`$x=-1,\ 2$ 가 경계예요.`,
@@ -1658,6 +1661,7 @@ $$2x-1<7$$
 $$x<4$$
 $$\therefore\ 2\le x<4$$
 합치면
+@N«x!|(-3~-1);[-1~2);[2~4)»
 $$-3<x<4$$`,
 k:r`절댓값 두 개 → 세 구간`,a:r`$-3<x<4$`},
 537:{h:r`$\sqrt{x^2-6x+9}=|x-3|$`,
@@ -1757,6 +1761,7 @@ $$-2x+11\ge1$$
 $$x\le5$$
 $$\therefore\ 3\le x\le5$$
 합치면
+@N«x!|[2~3);[3~5]»
 $$2\le x\le5$$
 정수는 $4$개`,
 k:r`구간 조건과 겹치는 부분만 해`,a:r`① $4$`},
@@ -1797,6 +1802,7 @@ $$2x+2\le x+7$$
 $$x\le5$$
 $$\therefore\ 1\le x\le5$$
 합치면
+@N«x!|[-3~1);[1~5]»
 $$-3\le x\le5$$
 $|2x-b|\le a$ 에서
 $$-a\le 2x-b\le a$$
@@ -1829,6 +1835,7 @@ $$4x-7\le9$$
 $$x\le4$$
 $$\therefore\ \dfrac52\le x\le4$$
 합치면
+@N«x!|[-0.5:-\dfrac12~1);[1~2.5:\dfrac52);[2.5:\dfrac52~4]»
 $$-\dfrac12\le x\le4$$
 $2x^2+ax+b\le0$ 의 해가 같으려면
 $$2\left(x+\dfrac12\right)(x-4)\le0$$
@@ -2025,6 +2032,7 @@ $$x^2-4<0$$
 $$-2<x<2$$
 $$\therefore\ -2<x<1$$
 합치면
+@N«x!|[1~4);(-2~1)»
 $$-2<x<4$$
 **다른 풀이**
 (2) $x^2-2x-2=(x-1)^2-3$
@@ -2252,6 +2260,7 @@ $$\dfrac D4=(m-1)^2-2(m-1)<0$$
 $$(m-1)(m-3)<0$$
 $$1<m<3$$
 (ⅰ), (ⅱ)에서
+@N«m!|[1~1];(1~3)»
 $$\therefore\ 1\le m<3$$`,
 c:r`$m=3$: $2(x-1)^2>0$ 은 $x=1$ 에서 거짓`,k:r`“부등식”이면 이차가 아닐 수도 있다.`,a:r`$1\le m<3$`},
 569:{h:r`근호 안이 항상 $0$ 이상이어야 해요.`,
@@ -2267,7 +2276,9 @@ $k>0$ 이고 그래프가 $x$ 축에 접하거나 만나지 않아야 해요.
 $$D=k^2-4k\le0$$
 $$k(k-4)\le0$$
 $$0<k\le4$$
-(ⅰ), (ⅱ)에서 $0\le k\le4$
+(ⅰ), (ⅱ)에서
+@N«k!|[0~0];(0~4]»
+$$0\le k\le4$$
 정수는 $0,1,2,3,4$ 의 $5$개`,
 k:r`$k=0$ 을 빠뜨리지 않는다.`,a:r`③ $5$`},
 570:{h:r`$ax^2-3<-4x-a$ 가 항상 성립`,
@@ -2332,6 +2343,7 @@ $$(2a-1)(a+1)<0$$
 $$-1<a<\dfrac12$$
 $a<0$ 이므로 $-1<a<0$
 (ⅰ), (ⅱ), (ⅲ)에서
+@N«a!|(0~inf);[0~0];(-1~0)»
 $$\therefore\ a>-1$$`,
 c:r`$a=-1$: $-(x+1)^2>0$ 은 해 없음`,k:r`$a=0$ 인 경우도 따져 본다.`,a:r`$a>-1$`},
 574:{h:r`$\le0$ 의 해가 하나 → 중근`,
@@ -3014,13 +3026,13 @@ if(res){if(last<len){last++;c[last]="0"}rem=last;len=last-1}else if(!i)len=last;
 h+="<tr>"+c.map((v,j)=>{const k=[];if(!j&&i<rows.length-1)k.push("dv");if(next&&j&&j<=len)k.push("ul");if(rem&&j===rem)k.push("rm");return'<td class="'+k.join(" ")+'">'+(v?"$"+v.replace(/</g,"&lt;")+"$":"")+"</td>"}).join("")+"</tr>"});
 return'<div class="syn"><table>'+h+"</table></div>"}
 /* 수직선: 부등식마다 높이를 다르게, 공통부분은 음영. "변수|구간,..;..|눈금" (괄호=열림, 대괄호=닫힘, 값:표기) */
-function nline(spec){const[v,body,extra=""]=spec.split("|"),pos={},lab={};
+function nline(spec){let[v,body,extra=""]=spec.split("|");const UN=v.endsWith("!");if(UN)v=v.slice(0,-1);const pos={},lab={};
 const end=t=>{t=t.trim();const i=t.indexOf(":"),n=i<0?t:t.slice(0,i);if(/inf$/.test(n))return n[0]==="-"?-Infinity:Infinity;lab[n]=i<0?n:t.slice(i+1);return pos[n]=+n};
 const sets=body.split(";").map(x=>x.split("U").map(iv=>{iv=iv.trim();const[a,b]=iv.slice(1,-1).split("~");return{a:end(a),b:end(b),ca:iv[0]==="[",cb:iv.slice(-1)==="]"}}));
 const mk={};if(extra)extra.split(";").forEach(t=>{t=t.trim();const sg=/[+-]$/.test(t)&&!/^-?[\d.]+$/.test(t)?t.slice(-1):"",u=sg?t.slice(0,-1):t;end(u);if(sg)mk[+u.split(":")[0]]=sg});
 const vals=[...new Set(Object.values(pos))].sort((a,b)=>a-b),m=vals.length,X=x=>x===-Infinity?6:x===Infinity?322:m<2?170:44+vals.indexOf(x)*(244/(m-1));
 const H=i=>30+i*20,top=H(sets.length-1)+10,Y=top,C=["#2f6fd6","#e07b1a","#8a3fb5"];
-const inSet=(S,x)=>S.some(r=>(x>r.a||(x===r.a&&r.ca))&&(x<r.b||(x===r.b&&r.cb))),all=x=>sets.every(S=>inSet(S,x));
+const inSet=(S,x)=>S.some(r=>(x>r.a||(x===r.a&&r.ca))&&(x<r.b||(x===r.b&&r.cb))),all=x=>UN?sets.some(S=>inSet(S,x)):sets.every(S=>inSet(S,x));
 const pts=[-Infinity,...vals,Infinity];let o="";
 for(let i=0;i<pts.length-1;i++){const a=pts[i],b=pts[i+1],mid=a===-Infinity?b-1:b===Infinity?a+1:(a+b)/2;if(all(mid))o+=`<rect x="${X(a)}" y="${Y-H(0)}" width="${X(b)-X(a)}" height="${H(0)}" fill="#d0342c" fill-opacity=".22"/>`}
 o+=`<path d="M2 ${Y}H334" stroke="#888" stroke-width="1.2" fill="none"/><path d="M340 ${Y}l-8 -3.5v7z" fill="#888"/>`;
