@@ -363,7 +363,7 @@ $$(1+2i)(1-2i)+2\{(1+2i)+(1-2i)\}=b$$
 $$b=5+4=9$$
 $$\therefore\ a+b=-4+9=5$$`,
 k:r`켤레인 두 근은 합과 곱이 실수라 계산이 쉽다.`,a:r`④ $5$`},
-462:{h:r`$\dfrac{2}{1-i}$ 의 분모를 실수화해요. (유리화가 아니에요!)`,
+462:{h:r`$\dfrac{2}{1-i}$ 의 분모를 실수화해요.`,
 p:r`$x^3+ax^2+bx-2=0$ 의 한 근이 $\dfrac{2}{1-i}$
 ($a,\ b$는 실수)
 구하는 것: $b$`,
@@ -623,9 +623,18 @@ $$=-3-4+6+1=0$$
 구하는 방정식은
 $$x^3-9x^2+11x=0$$
 $$a=-9,\quad b=11,\quad c=0$$
+$$\therefore\ a+b+c=2$$
+**다른 풀이**
+$f(x)=x^3-6x^2-4x+3$ 이라 하면
+$f(x)=0$ 의 근이 $\alpha,\ \beta,\ \gamma$ 이므로
+$f(x-1)=0$ 의 근은 $\alpha+1,\ \beta+1,\ \gamma+1$ 이에요.
+$$f(x-1)=(x-1)^3-6(x-1)^2-4(x-1)+3$$
+$$=x^3-3x^2+3x-1-6x^2+12x-6-4x+4+3$$
+$$=x^3-9x^2+11x$$
+$$a=-9,\quad b=11,\quad c=0$$
 $$\therefore\ a+b+c=2$$`,
-k:r`$x$ 대신 $x-1$ 을 넣어도 된다.`,a:r`$2$`},
-477:{h:r`역수를 근으로 하면 계수의 순서가 뒤집혀요.`,
+k:r`$f(x)=0$ 의 근이 $\alpha,\ \beta,\ \gamma$ 이면 $f(x-1)=0$ 의 근은 $\alpha+1,\ \beta+1,\ \gamma+1$ 이다.`,a:r`$2$`},
+477:{h:r`근이 역수이면 계수의 순서는?`,
 p:r`$x^3+3x^2-x+1=0$ 의 세 근 $\alpha,\ \beta,\ \gamma$
 $\dfrac1\alpha,\ \dfrac1\beta,\ \dfrac1\gamma$ 을 근으로 하는 방정식
 $x^3+ax^2+bx+c=0$
@@ -641,13 +650,14 @@ $$x^3-x^2+3x+1=0$$
 $$a=-1,\quad b=3,\quad c=1$$
 $$\therefore\ a+b+c=3$$`,
 k:r`$ax^3+bx^2+cx+d=0$ 의 역수근 → $dx^3+cx^2+bx+a=0$`,a:r`$3$`},
-478:{h:r`(1)은 계수 뒤집기, (2)는 $\dfrac1{\alpha\beta}=\dfrac{\gamma}{\alpha\beta\gamma}$ 를 이용해요.`,
+478:{h:r`(1) 계수 뒤집기
+(2) 새로운 근들의 합, 두 근끼리의 곱의 합, 곱`,
 p:r`(1) $6x^3-5x^2-2x+1=0$ 의 근의 역수를 근으로 하는 $x^3+ax^2+bx+c=0$
 (2) $x^3+ax^2+bx+c=0$ 의 근 $\alpha,\beta,\gamma$
 $\dfrac1{\alpha\beta},\ \dfrac1{\beta\gamma},\ \dfrac1{\gamma\alpha}$ 을 근으로 하는 $x^3-2x^2+3x-1=0$
 구하는 것: (1) $a+b+c$ (2) $a^2+b^2+c^2$`,
 d:r`(1) ① 계수 뒤집기
-(2) ① 새로운 근의 합·곱 ② $a,b$ 를 $c$ 로 ③ $c^2$ 구하기`,
+(2) ① 새로운 근들의 합, 두 근끼리의 곱의 합, 곱 ② $a,b$ 를 $c$ 로 ③ $c^2$ 구하기`,
 s:r`(1) 근의 역수를 근으로 하는 방정식은 계수의 순서를 뒤집어요.
 $$x^3-2x^2-5x+6=0$$
 $$a=-2,\quad b=-5,\quad c=6$$
@@ -665,7 +675,7 @@ $$\dfrac1{(\alpha\beta\gamma)^2}=\dfrac1{c^2}=1$$
 $c^2=1$ 이므로
 $$b=3c^2=3,\quad a=2c,\quad a^2=4$$
 $$\therefore\ a^2+b^2+c^2=4+9+1=14$$`,
-k:r`$\alpha\beta\gamma=-c$`,a:r`(1) ③ $-1$ (2) ① $14$`},
+k:r`세 근의 곱 $=-(\text{상수항})$ 이므로 부호에 주의한다.`,a:r`(1) ③ $-1$ (2) ① $14$`},
 479:{h:r`$f(x)+1=0$ 의 세 근이 $1,3,5$ 예요.`,
 p:r`최고차항 계수가 $1$ 인 삼차식 $f(x)$
 $f(1)=f(3)=f(5)=-1$
@@ -728,7 +738,7 @@ $$\dfrac{1-\omega}{-\omega^2}=\dfrac{-\omega^2}{-\omega^2}=1\quad(\text{참})$$
 $$\dfrac{-\omega^2}{\omega^2}+\dfrac{-\omega^2}{-\omega^2}=-1+1=0\quad(\text{거짓})$$
 따라서 옳지 않은 것은 ⑤`,
 k:r`$\omega^3=-1$ 이면 $\omega^6=1$`,a:r`⑤`},
-482:{h:r`$\overline{\omega}$ 도 $x^2+x+1=0$ 의 근이에요.`,
+482:{h:r`계수가 실수이므로 $\overline{\omega}$ 도 $x^2+x+1=0$ 의 근이에요.`,
 p:r`$x^3=1$ 의 한 허근 $\omega$
 ㄱ. $\overline{\omega}^{\,2}+\overline{\omega}+1=0$
 ㄴ. $\omega\overline{\omega}=1$ 이고 $\omega+\overline{\omega}=1$
@@ -750,15 +760,17 @@ p:r`$x^3=-1$ 의 한 허근 $\omega$
 구하는 것: (1) $\dfrac{1-\omega}{\omega^2}+\dfrac{\omega^2}{\omega-1}$
 (2) $\omega+\dfrac1\omega+\overline{\omega}+\dfrac1{\overline{\omega}}$`,
 d:r`(1) ① 관계식으로 바꾸기 ② 약분
-(2) ① 켤레근의 합·곱 ② 대입`,
+(2) ① 이차식을 $\omega$ 로 나누기 ② $\overline{\omega}$ 도 마찬가지`,
 s:r`$x^3+1=(x+1)(x^2-x+1)=0$ 이므로
 $$\omega^3=-1,\quad\omega^2-\omega+1=0$$
 (1) $1-\omega=-\omega^2,\quad\omega-1=\omega^2$
 $$\dfrac{-\omega^2}{\omega^2}+\dfrac{\omega^2}{\omega^2}=-1+1=0$$
-(2) $\omega+\overline{\omega}=1,\quad\omega\overline{\omega}=1$
-$$(\omega+\overline{\omega})+\left(\dfrac1\omega+\dfrac1{\overline{\omega}}\right)$$
-$$=(\omega+\overline{\omega})+\dfrac{\omega+\overline{\omega}}{\omega\overline{\omega}}$$
-$$=1+1=2$$`,
+(2) $\omega^2-\omega+1=0$ 의 양변을 $\omega$ 로 나누면
+$$\omega-1+\dfrac1\omega=0$$
+$$\omega+\dfrac1\omega=1$$
+$\overline{\omega}$ 도 $x^2-x+1=0$ 의 근이므로 마찬가지로
+$$\overline{\omega}+\dfrac1{\overline{\omega}}=1$$
+$$\therefore\ \left(\omega+\dfrac1\omega\right)+\left(\overline{\omega}+\dfrac1{\overline{\omega}}\right)=1+1=2$$`,
 k:r`분자를 $\omega$ 의 거듭제곱 하나로 바꾸면 약분된다.`,a:r`(1) $0$ (2) $2$`},
 484:{h:r`$\omega^3=-1,\ \overline{\omega}=1-\omega=-\omega^2$`,
 p:r`$x^3+1=0$ 의 한 허근 $\omega$
@@ -774,9 +786,19 @@ s:r`ㄱ. $\dfrac11=1$ 참
 $\omega^2-1=\omega-2$
 $\omega^4-1=-\omega-1,\ \omega^5-1=-\omega$
 곱하면 $-6$ 으로 참
-ㄹ. 좌변은 $\omega^{2n}$
-우변은 $\overline{\omega}^{\,n}=(-1)^n\omega^{2n}$
-두 식이 같으려면 $n$ 이 짝수이므로 $50$ 개, 참`,
+ㄹ. $\omega^2-\omega+1=0$ 의 두 허근이므로
+$$\omega+\overline{\omega}=1$$
+우변의 분모가 $1$ 이므로
+$$\dfrac{\overline{\omega}}{\omega+\overline{\omega}}=\overline{\omega}=-\omega^2$$
+$\omega-1=\omega^2$ 이므로 좌변은
+$$(\omega-1)^n=(\omega^2)^n=\omega^{2n}$$
+우변은
+$$(-\omega^2)^n=(-1)^n\omega^{2n}$$
+$\omega^{2n}\ne0$ 이므로 두 식이 같으려면
+$$(-1)^n=1$$
+$n$ 이 짝수일 때이므로
+$$n=2,\ 4,\ 6,\ \cdots,\ 100$$
+$50$ 개이므로 참`,
 k:r`$\omega-1=\omega^2$ 을 쓰면 빠르다.`,a:r`⑤ ㄱ, ㄷ, ㄹ`},
 485:{h:r`$\omega$ 는 $x^3=1$ 의 허근이에요.`,
 p:r`$\omega=\dfrac{-1-\sqrt3\,i}{2}$
@@ -804,10 +826,14 @@ p:r`$x^2-x+1=0$ 의 한 근 $\omega$
 d:r`① $n=1\sim6$ 계산 ② 주기 ③ 더하기`,
 s:r`$x^2-x+1=0$ 의 양변에 $x+1$ 을 곱하면 $x^3+1=0$
 $$\omega^3=-1,\quad\omega^6=1$$
-$\omega+\dfrac1\omega=1$
 $f(n)=\omega^n+\dfrac1{\omega^n}$ 이라 하면
-$$f(1)=1,\quad f(2)=-1,\quad f(3)=-2$$
-$$f(4)=-1,\quad f(5)=1,\quad f(6)=2$$
+$x^2-x+1=0$ 의 양변을 $x$ 로 나누면 $x-1+\dfrac1x=0$ 이므로
+$$f(1)=\omega+\dfrac1\omega=1$$
+$$f(2)=\left(\omega+\dfrac1\omega\right)^2-2=1-2=-1$$
+$$f(3)=\omega^3+\dfrac1{\omega^3}=-1+\dfrac1{-1}=-2$$
+$$f(4)=\omega^3\cdot\omega+\dfrac1{\omega^3\cdot\omega}=-\left(\omega+\dfrac1\omega\right)=-1$$
+$$f(5)=\omega^3\cdot\omega^2+\dfrac1{\omega^3\cdot\omega^2}=-\left(\omega^2+\dfrac1{\omega^2}\right)=1$$
+$$f(6)=\omega^6+\dfrac1{\omega^6}=1+1=2$$
 $6$개마다 반복되고 제곱의 합은
 $$1+1+4+1+1+4=12$$
 $20=6\times3+2$ 이므로
@@ -823,12 +849,12 @@ $$\omega^3=8,\quad\omega^2+2\omega+4=0$$
 $$\omega+\overline{\omega}=-2,\quad\omega\overline{\omega}=4$$
 $\omega^4=8\omega,\ \overline{\omega}^{\,4}=8\overline{\omega}$ 이므로
 $$(\text{식})=8\left(\dfrac{\overline{\omega}}{1+\omega}+\dfrac{\omega}{1+\overline{\omega}}\right)$$
-통분하면 분자는
+통분하면 분모는
+$$(1+\omega)(1+\overline{\omega})=1+(\omega+\overline{\omega})+\omega\overline{\omega}=1-2+4=3$$
+분자는
 $$\overline{\omega}(1+\overline{\omega})+\omega(1+\omega)$$
 $$=(\omega+\overline{\omega})+(\omega^2+\overline{\omega}^{\,2})$$
 $$=-2+\{(-2)^2-2\cdot4\}=-6$$
-분모는
-$$(1+\omega)(1+\overline{\omega})=1-2+4=3$$
 $$\therefore\ 8\times\dfrac{-6}{3}=-16$$`,
 k:r`$x^3=a^3$ 의 허근: $\omega^2+a\omega+a^2=0$`,a:r`① $-16$`},
 489:{h:r`상자의 밑면은 가로 $12-2x$, 세로 $9-2x$ 예요.`,
@@ -855,7 +881,11 @@ d:r`① 세로를 $x$ 로 놓기 ② 직각삼각형의 세 변 ③ 피타고라
 s:r`@F세로를 $x$ 라 하면 색칠한 직각삼각형의 한 변 $\overline{\mathrm{PD}}=x$
 넓이가 $24$ 이므로
 $$\overline{\mathrm{PQ}}=\dfrac{48}{x}$$
-접은 도형이라 $\overline{\mathrm{QB}}=\overline{\mathrm{QD}}$ 이고
+$\angle\mathrm{CBD}=\angle\mathrm{QBD}$ (접음)
+$\angle\mathrm{CBD}=\angle\mathrm{BDQ}$ (엇각)
+$\angle\mathrm{QBD}=\angle\mathrm{BDQ}$ 이므로
+$\triangle\mathrm{QBD}$ 는 이등변삼각형이에요.
+$$\therefore\ \overline{\mathrm{QB}}=\overline{\mathrm{QD}}$$
 $$\overline{\mathrm{QD}}=16-\dfrac{48}{x}$$
 직각삼각형 $\mathrm{PQD}$ 에서
 $$\left(16-\dfrac{48}{x}\right)^2=\left(\dfrac{48}{x}\right)^2+x^2$$
@@ -864,8 +894,8 @@ $x=8$ 이 근이므로 조립제법
 $$\begin{array}{r|rrrr} 8 & 1 & 0 & -256 & 1536 \\  & & 8 & 64 & -1536 \\ \hline  & 1 & 8 & -192 & 0 \end{array}$$
 $$(x-8)(x^2+8x-192)=0$$
 $x$ 는 자연수이므로 $x=8$`,
-f:{pts:{A:[0,8],B:[0,0],C:[16,0],D:[16,8],Q:[6,8],P:[9.6,12.8]},lines:[["A","B"],["B","C"],["C","D"],["D","A"],["B","D"],["B","P"],["P","D"]],fill:["P","Q","D"],right:[["Q","P","D"]],len:[["B","C","16"],["P","D","x"],["P","Q","\\dfrac{48}{x}"]]},
-k:r`접기 문제는 합동인 변을 먼저 표시한다.`,a:r`$8$`},
+f:{pts:{A:[0,8],B:[0,0],C:[16,0],D:[16,8],Q:[6,8],P:[9.6,12.8]},lines:[["A","B"],["B","C"],["C","D"],["D","A"],["B","D"],["B","P"],["P","D"]],fill:["P","Q","D"],right:[["Q","P","D"]],len:[["B","C","16"],["P","D","x"],["P","Q","\\dfrac{48}{x}"]],eq:[["Q","B",1],["Q","D",1]],ang:[["C","B","D",1,32],["D","B","Q",1,44],["B","D","Q",1,38]]},
+k:r`접기 문제는 길이가 같은 변을 먼저 표시한다.`,a:r`$8$`},
 491:{h:r`A의 물의 부피와 B에 담긴 물의 부피가 같아요.`,
 p:r`A: 밑면 반지름 $4$ 높이 $16$ (물이 가득)
 B: 밑면 반지름과 높이가 모두 $x$
@@ -2854,6 +2884,8 @@ for(const [a,v,b] of (g.right||[])){const V=M[v],p=un(V,M[a]),q=un(V,M[b]);o+=`<
 for(const [a,b,t] of (g.len||[])){const A=M[a],B=M[b],d=un(A,B),m=[(A[0]+B[0])/2,(A[1]+B[1])/2];let n=[-d[1],d[0]];if(n[0]*(m[0]-cx)+n[1]*(m[1]-cy)<0||(a+b)=="CH")n=[-n[0],-n[1]];if((a+b)=="CH")n=[1,0];
 o+=`<path d="M${A}Q${m[0]+n[0]*32} ${m[1]+n[1]*32} ${B}" fill="none" stroke="var(--main)" stroke-dasharray="4 3"/>`;
 L+=`<span class="lb" style="left:${(m[0]+n[0]*25)/3.6}%;top:${(m[1]+n[1]*25)/H*100}%;transform:translate(-50%,-50%)">${katex.renderToString(t,{throwOnError:false})}</span>`}
+for(const [a,b,n] of (g.eq||[])){const A=M[a],B=M[b],d=un(A,B),m=[(A[0]+B[0])/2,(A[1]+B[1])/2],nn=[-d[1],d[0]];for(let i=0;i<n;i++){const t=(i-(n-1)/2)*5;o+=`<path d="M${m[0]+d[0]*t-nn[0]*6} ${m[1]+d[1]*t-nn[1]*6}L${m[0]+d[0]*t+nn[0]*6} ${m[1]+d[1]*t+nn[1]*6}" stroke="#d0342c" stroke-width="2" fill="none"/>`}}
+for(const [a,v,b,n,r0] of (g.ang||[])){const V=M[v],p=un(V,M[a]),q=un(V,M[b]),sw=(p[0]*q[1]-p[1]*q[0])>0?1:0;for(let i=0;i<(n||1);i++){const r=(r0||30)+i*5;o+=`<path d="M${V[0]+p[0]*r} ${V[1]+p[1]*r}A${r} ${r} 0 0 ${sw} ${V[0]+q[0]*r} ${V[1]+q[1]*r}" fill="none" stroke="#d0342c" stroke-width="1.8"/>`}}
 for(const k in M){if((g.hid||[]).includes(k))continue;const d=un([cx,cy],M[k]);o+=`<circle cx="${M[k][0]}" cy="${M[k][1]}" r="2.5"/><text x="${M[k][0]+d[0]*13}" y="${M[k][1]+d[1]*13+5}" text-anchor="middle">${k}</text>`}
 return `<div class="gw">${o}</svg>${L}</div>`}
 const $=id=>document.getElementById(id);
