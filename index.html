@@ -466,14 +466,19 @@ k:r`삼차방정식의 중근은 두 경우를 모두 본다.`,a:r`② $\dfrac7{
 468:{h:r`$k$ 를 없애려면 $x$ 에 얼마를 대입해야 할까요?`,
 p:r`$2x^3+2x^2+kx+k=0$ 이 한 실근과 두 허근
 구하는 것: 정수 $k$ 의 최솟값`,
-d:r`① 두 항씩 묶기 ② 이차식이 허근 ③ 최소 정수`,
-s:r`$$2x^2(x+1)+k(x+1)=0$$
+d:r`① 조립제법 ② 이차식이 허근 ③ 최소 정수`,
+s:r`$k$ 와 관계없이 $x=-1$ 을 넣으면 $0$ 이므로 조립제법
+$$\begin{array}{r|rrrr} -1 & 2 & 2 & k & k \\  & & -2 & 0 & -k \\ \hline  & 2 & 0 & k & 0 \end{array}$$
 $$(x+1)(2x^2+k)=0$$
 $x=-1$ 이 실근이므로
 $2x^2+k=0$ 은 허근을 가져야 해요.
 $$D=0-4\cdot2\cdot k<0$$
 $$-8k<0\ \Rightarrow\ k>0$$
-따라서 정수 $k$ 의 최솟값은 $1$`,
+따라서 정수 $k$ 의 최솟값은 $1$
+**다른 풀이**
+앞의 두 항과 뒤의 두 항을 묶으면
+$$2x^2(x+1)+k(x+1)=0$$
+$$(x+1)(2x^2+k)=0$$`,
 c:r`$k=0$ 이면 $x=0$ 이 중근이라 안 된다`,k:r`$x^2=-\dfrac k2<0$ 이면 허근`,a:r`$1$`},
 469:{h:r`$k$ 를 없애려면 $x$ 에 얼마를 대입해야 할까요?`,
 p:r`$kx^3+(k+4)x^2+(1-k)x-k-5=0$ 이 서로 다른 세 실근
@@ -501,7 +506,7 @@ d:r`먼저 근과 계수의 관계
 (1) 곱셈공식 변형
 (2) 곱셈공식 변형
 (3) $\alpha+\beta+\gamma=1$ 을 이용하여 변형
-(4) 근을 식에 대입`,
+(4) 근을 식에 대입하면 세제곱 공식 없이 풀 수 있어요`,
 s:r`근과 계수의 관계에서
 $$\alpha+\beta+\gamma=1$$
 $$\alpha\beta+\beta\gamma+\gamma\alpha=-3$$
@@ -892,7 +897,14 @@ $\angle\mathrm{CBD}=\angle\mathrm{BDQ}$ (엇각)
 $\angle\mathrm{QBD}=\angle\mathrm{BDQ}$ 이므로
 $\triangle\mathrm{QBD}$ 는 이등변삼각형이에요.
 $$\therefore\ \overline{\mathrm{QB}}=\overline{\mathrm{QD}}$$
-$$\overline{\mathrm{QD}}=16-\dfrac{48}{x}$$
+$\triangle\mathrm{ABQ}$ 와 $\triangle\mathrm{PDQ}$ 에서
+$\overline{\mathrm{AB}}=\overline{\mathrm{PD}}=x$
+$\angle\mathrm{A}=\angle\mathrm{P}=90^\circ$
+$\angle\mathrm{AQB}=\angle\mathrm{PQD}$ (맞꼭지각)
+이므로 $\triangle\mathrm{ABQ}\equiv\triangle\mathrm{PDQ}$ (AAS 합동)
+$$\therefore\ \overline{\mathrm{AQ}}=\overline{\mathrm{PQ}}=\dfrac{48}{x}$$
+$\overline{\mathrm{AD}}=16$ 이므로
+$$\overline{\mathrm{QD}}=16-\overline{\mathrm{AQ}}=16-\dfrac{48}{x}$$
 직각삼각형 $\mathrm{PQD}$ 에서
 $$\left(16-\dfrac{48}{x}\right)^2=\left(\dfrac{48}{x}\right)^2+x^2$$
 $$x^3-256x+1536=0$$
@@ -900,7 +912,7 @@ $x=8$ 이 근이므로 조립제법
 $$\begin{array}{r|rrrr} 8 & 1 & 0 & -256 & 1536 \\  & & 8 & 64 & -1536 \\ \hline  & 1 & 8 & -192 & 0 \end{array}$$
 $$(x-8)(x^2+8x-192)=0$$
 $x$ 는 자연수이므로 $x=8$`,
-f:{pts:{A:[0,8],B:[0,0],C:[16,0],D:[16,8],Q:[6,8],P:[9.6,12.8]},lines:[["A","B"],["B","C"],["C","D"],["D","A"],["B","D"],["B","P"],["P","D"]],fill:["P","Q","D"],right:[["Q","P","D"]],len:[["B","C","16"],["P","D","x"],["P","Q","\\dfrac{48}{x}"]],eq:[["Q","B",2],["Q","D",2]],ang:[["C","B","D",1],["D","B","Q",1],["B","D","Q",1]]},
+f:{pts:{A:[0,8],B:[0,0],C:[16,0],D:[16,8],Q:[6,8],P:[9.6,12.8]},lines:[["A","B"],["B","C"],["C","D"],["D","A"],["B","D"],["B","P"],["P","D"]],fill:["P","Q","D"],right:[["Q","P","D"]],len:[["B","C","16"],["P","D","x"],["P","Q","\\dfrac{48}{x}"]],eq:[["Q","B",2],["Q","D",2],["A","Q",1],["P","Q",1]],ang:[["C","B","D",1],["D","B","Q",1],["B","D","Q",1]]},
 k:r`접기 문제는 길이가 같은 변을 먼저 표시한다.`,a:r`$8$`},
 491:{h:r`A의 물의 부피와 B에 담긴 물의 부피가 같아요.`,
 p:r`A: 밑면 반지름 $4$ 높이 $16$ (물이 가득)
