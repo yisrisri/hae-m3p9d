@@ -1487,6 +1487,9 @@ $15\%$ 이상 $20\%$ 미만
 구하는 것: $10\%$ 소금물의 양`,
 d:r`① 섞는 양 $x$ ② 소금의 양 ③ 연립`,
 s:r`$10\%$ 소금물의 양을 $x$g 이라 하면
+컵 그림에 $(\text{농도},\ \text{양})$ 을 써서 나타내면
+@S«$(25\%,\ 200\text{g})$|소금 $50$g;$(10\%,\ x\text{g})$|소금 $\dfrac{x}{10}$g;$(15\sim20\%,\ 200+x\text{g})$|소금 $50+\dfrac{x}{10}$g»
+두 컵을 섞어도 소금의 양은 그대로이므로
 (소금의 양)
 $$\dfrac{25}{100}\times200+\dfrac{10}{100}x=50+\dfrac{x}{10}$$
 (농도) 가 $15\%$ 이상 $20\%$ 미만이므로
@@ -1502,8 +1505,7 @@ p:r`한 의자에 $5$명씩 앉으면 $8$명이 남음
 $6$명씩 앉으면 의자 $1$개가 남음
 구하는 것: 의자의 최대 개수`,
 d:r`① 학생 수 ② 마지막 의자의 인원 ③ 연립`,
-s:r`의자의 개수를 $x$ 라 하면 학생 수는
-$$5x+8$$
+s:r`의자의 개수를 $x$ 라 하면 학생 수는 $5x+8$
 @C«의자|6|x|1»
 $6$명씩 앉으면 의자 $1$개가 남으므로
 $x-2$ 개는 가득 차고
@@ -1520,8 +1522,7 @@ p:r`한 방에 $4$명씩 자면 $16$명이 남음
 $5$명씩 자면 방 $4$개가 남음
 구하는 것: 방 개수의 최솟값과 최댓값의 합`,
 d:r`① 학생 수 ② 마지막 방의 인원 ③ 연립`,
-s:r`방의 개수를 $x$ 라 하면 학생 수는
-$$4x+16$$
+s:r`방의 개수를 $x$ 라 하면 학생 수는 $4x+16$
 @C«방|5|x|4»
 $5$명씩 자면 방 $4$개가 남으므로
 $x-5$ 개는 가득 차고
@@ -2033,7 +2034,7 @@ $$(t-3)(t+1)<0$$
 $t\ge0$ 이므로 $0\le t<3$
 $$|x-1|<3$$
 $$-2<x<4$$`,
-k:r`$x^2-2x=(x-1)^2-1$`,a:r`(1) $-2\le x\le-1,\ 1\le x\le2$
+k:r`공통부분은 언제나 치환하기.`,a:r`(1) $-2\le x\le-1,\ 1\le x\le2$
 (2) $-2<x<4$`},
 555:{h:r`$[x-1]=[x]-1$`,
 p:r`(1) $2[x]^2-[x]-6<0$
@@ -2114,8 +2115,7 @@ $$(3x-4)(x+2)<0$$
 $$-2<x<\dfrac43$$
 따라서 정수 해의 최댓값은 $1$`,
 k:r`$a>0$ 인지 부등호로 확인`,a:r`③ $1$`},
-560:{h:r`부등호 방향이 같으면 바로 $x$ 대신 $2x+1$ 을 대입해요.
-$x$ 자리에 $2x+1$ 을 넣어요.`,
+560:{h:r`부등호 방향이 같으면 바로 $x$ 대신 $2x+1$ 을 대입해요.`,
 p:r`$f(x)<0$ 의 해가 $3<x<7$
 구하는 것: $f(2x+1)<0$ 의 정수 해의 개수`,
 d:r`① 치환 ② 범위 ③ 정수`,
@@ -2137,7 +2137,7 @@ $x$ 대신 $2x-3$ 을 넣으면
 $$2x-3\le-2\ \text{또는}\ 2x-3\ge4$$
 $$2x\le1\ \text{또는}\ 2x\ge7$$
 $$\therefore\ x\le\dfrac12\ \text{또는}\ x\ge\dfrac72$$`,
-k:r`반대 부등식의 해는 여집합`,a:r`$x\le\dfrac12$ 또는 $x\ge\dfrac72$`},
+k:r`부등호 방향에 주의하자.`,a:r`$x\le\dfrac12$ 또는 $x\ge\dfrac72$`},
 562:{h:r`축이 $x=3$ 이니 $f(0)=f(6)$`,
 p:r`위로 볼록한 $y=f(x)$ 가 $x=1,\ 5$ 에서 $x$축과 만남
 $f(-2x+3)>f(0)$
@@ -2146,13 +2146,14 @@ d:r`① 축 ② $f(t)>f(0)$ 인 $t$ ③ $x$`,
 s:r`@G위로 볼록하고 $x$축과 $x=1,\ 5$ 에서 만나므로
 축은 $x=3$
 $$f(0)=f(6)$$
-$f(t)>f(0)$ 인 범위는 $0<t<6$
+$f(t)>f(0)$ 은 그래프가 직선 $y=f(0)$ 보다 위쪽인 범위이므로
+$$0<t<6$$
 $t=-2x+3$ 이므로
 $$0<-2x+3<6$$
 $$-3<-2x<3$$
 $$-\dfrac32<x<\dfrac32$$
 정수는 $-1,0,1$ 의 $3$개`,
-g:{h:"x",v:"y",x:[-0.8,7],c:[[x=>-(x-1)*(x-5),-0.1,6.1]],pt:[[1,0,"1"],[5,0,"5"],[6,-5,"6"]]},
+g:{h:"x",v:"y",x:[-0.8,7],k:[-5,"y=f(0)"],kx:105,c:[[x=>-(x-1)*(x-5),-0.1,6.1]],pt:[[1,0,"1"],[5,0,"5"],[6,-5,"6"],[0,-5,""]]},
 k:r`같은 높이의 점은 축에 대칭`,a:r`① $3$`},
 563:{h:r`$f(x)\le0$ 의 해는 $-2\le x\le3$`,
 p:r`$y=f(x)$ 는 아래로 볼록하고 $(-2,\,0),\ (3,\,0)$ 을 지남
@@ -2210,14 +2211,14 @@ p:r`(1) $x^2+2kx-k>0$ 이 모든 실수에서 성립
 d:r`(1) ① $D<0$
 (2) ① 최고차항 양수로 ② $D\le0$`,
 s:r`(1) $x^2+2kx-k>0$
-$x^2$ 의 계수가 양수이므로 $D<0$
+$x^2$ 의 계수가 양수이므로 그래프가 $x$ 축과 만나지 않아야 해요.
 @P«u:$D<0$»
 $$\dfrac D4=k^2+k<0$$
 $$k(k+1)<0$$
 $$-1<k<0$$
 (2) $-x^2+2kx-3k\le0$
 $$x^2-2kx+3k\ge0$$
-항상 성립하려면 $D\le0$
+항상 성립하려면 그래프가 $x$ 축에 접하거나 만나지 않아야 해요.
 @P«u:$D<0$;u0:$D=0$»
 $$\dfrac D4=k^2-3k\le0$$
 $$k(k-3)\le0$$
@@ -2232,7 +2233,7 @@ p:r`$x^2-2x+1>2ax-3$ 이 모든 실수에서 성립
 d:r`① 이항 ② $D<0$`,
 s:r`$$x^2-2x+1>2ax-3$$
 $$x^2-2(a+1)x+4>0$$
-항상 성립하려면 $D<0$
+항상 성립하려면 그래프가 $x$ 축과 만나지 않아야 해요.
 @P«u:$D<0$»
 $$\dfrac D4=(a+1)^2-4<0$$
 $$(a+3)(a-1)<0$$
@@ -2245,7 +2246,7 @@ d:r`① $m=1$ ② $m>1$ 에서 $D<0$ ③ 합치기`,
 s:r`(ⅰ) $m=1$ 일 때
 $$2>0\quad(\text{항상 성립})$$
 (ⅱ) $m\ne1$ 일 때
-$m-1>0$ 이고 $D<0$ 이어야 해요.
+$m-1>0$ 이고 그래프가 $x$ 축과 만나지 않아야 해요.
 @P«u:$D<0$»
 $$\dfrac D4=(m-1)^2-2(m-1)<0$$
 $$(m-1)(m-3)<0$$
@@ -2261,7 +2262,7 @@ s:r`모든 실수 $x$ 에서 $kx^2-kx+1\ge0$ 이어야 해요.
 (ⅰ) $k=0$ 일 때
 $$1\ge0\quad(\text{성립})$$
 (ⅱ) $k\ne0$ 일 때
-$k>0$ 이고 $D\le0$
+$k>0$ 이고 그래프가 $x$ 축에 접하거나 만나지 않아야 해요.
 @P«u:$D<0$;u0:$D=0$»
 $$D=k^2-4k\le0$$
 $$k(k-4)\le0$$
@@ -2277,7 +2278,8 @@ s:r`그래프가 직선보다 항상 아래이므로
 $$ax^2-3<-4x-a$$
 $$ax^2+4x+a-3<0$$
 항상 음수이려면
-$$a<0,\quad D<0$$
+$$a<0$$
+그래프가 $x$ 축과 만나지 않아야 해요.
 @P«d:$D<0$»
 $$\dfrac D4=4-a(a-3)<0$$
 $$a^2-3a-4>0$$
@@ -2305,7 +2307,8 @@ p:r`$ax^2-4x+2a-1\ge0$ 의 해가 없음
 d:r`① $a<0$ ② $D<0$ ③ 정수 확인`,
 s:r`$ax^2-4x+2a-1\ge0$ 의 해가 없으려면
 모든 $x$ 에서 $ax^2-4x+2a-1<0$
-$$a<0,\quad D<0$$
+$$a<0$$
+그래프가 $x$ 축과 만나지 않아야 해요.
 @P«d:$D<0$»
 $$\dfrac D4=4-a(2a-1)<0$$
 $$2a^2-a-4>0$$
@@ -2774,20 +2777,26 @@ k:r`작지 않다 $\Leftrightarrow$ 크거나 같다`,a:r`② $x\ge4$`},
 p:r`$\begin{cases}x^2-3x-4\ge0\\x^2-4x-k^2+2k+3<0\end{cases}$ 의 정수 해가 $3$개
 $k$ 의 범위 $a\le k<b,\ c<k\le d$
 구하는 것: $a+b+c+d$`,
-d:r`① 인수분해 ② 중심 $x=2$ ③ 정수 $3$개`,
+d:r`① 인수분해 ② $|k-1|=t$ ③ 정수 $3$개`,
 s:r`ⅰ) $x^2-3x-4\ge0$ 에서
+$$(x-4)(x+1)\ge0$$
 $$x\le-1\ \text{또는}\ x\ge4$$
 ⅱ) $x^2-4x-k^2+2k+3<0$ 에서
 $$\{x-(k+1)\}\{x-(3-k)\}<0$$
-둘째 식의 해는 $2$ 에서의 거리가 $|k-1|$ 보다 작은 범위
-정수가 $-1,4,5$ 의 $3$개이려면
+두 근 $k+1,\ 3-k$ 의 가운데는 $x=2$ 이므로
+$|k-1|=t$ 로 놓으면 해는
+$$2-t<x<2+t$$
+@N«x|(-inf~-1]U[4~inf);(-1.5:2-t~5.5:2+t)|-2-;-1+;4+;5+;6-»
+정수 해가 $-1,\ 4,\ 5$ 의 $3$개이려면
+$-2$ 는 빠지고 $-1$ 은 들어가야 하므로
+$$-2\le2-t<-1$$
+$$3<t\le4$$
 $$3<|k-1|\le4$$
-① $k<1$ 이면 $k+1<x<3-k$
-@N«x|(-inf~-1]U[4~inf);(-1.5:k+1~5.5:3-k)|-2-;-1+;4+;5+;6-»
-② $k>1$ 이면 $3-k<x<k+1$
-@N«x|(-inf~-1]U[4~inf);(-1.5:3-k~5.5:k+1)|-2-;-1+;4+;5+;6-»
-$$-3\le k<-2,\quad4<k\le5$$
-$$\therefore\ a+b+c+d=4$$`,
+$k-1>0$ 일 때
+$$4<k\le5$$
+$k-1<0$ 일 때
+$$-3\le k<-2$$
+$$\therefore\ a+b+c+d=(-3)+(-2)+4+5=4$$`,
 k:r`대칭인 구간은 중심에서의 거리로 센다.`,a:r`① $4$`},
 603:{h:r`**교재 오타!** ㉡ $x^2+12x+35<0$ 이 아니라 $x^2+12x+36<0$ 으로 고쳐서 풀어요.
 각 식의 판별식이나 인수분해를 확인해요.`,
@@ -2921,7 +2930,7 @@ const X=x=>20+(x-xs[0])/(xs[1]-xs[0])*320,Y=y=>230-(y-lo)/(hi-lo)*220;
 const path=(p,st)=>`<path d="M${p.map(q=>X(q[0])+" "+Y(q[1])).join("L")}" fill="none" ${st}/>`;
 let L="",o=`<svg viewBox="0 0 360 250" role="img" aria-label="그래프"><path d="M358 ${Y(0)}l-11 -5v10zM${X(0)} 1l-5 11h10z" fill="var(--sub)"/><path d="M10 ${Y(0)}H350M${X(0)} 6V240" stroke="var(--sub)" fill="none"/>`;
 const ax=(x,y,t)=>L+=`<span class="ax" style="left:${x/3.6}%;top:${y/2.5}%">${katex.renderToString(t)}</span>`;ax(352,Y(0)-11,g.h);ax(X(0)+13,9,g.v);ax(X(0)+(g.or?10:-9),Y(0)+10,"\\mathrm{O}");if(g.dash){const p=[];for(let i=0;i<=80;i++){const x=xs[0]+(xs[1]-xs[0])*i/80,y=g.dash(x);p.push([x,y])}o+=path(p,'stroke="var(--sub)" stroke-dasharray="3 4"')}
-f.forEach((p,i)=>o+=path(p,`stroke="${["var(--main)","#2f6fd6","#a23fb5","#d0342c"][(g.col?g.col[i]:i)%4]}" stroke-width="3"`));if(g.k){o+=`<path d="M20 ${Y(g.k[0])}H340" stroke="#d9772b" stroke-width="2"/>`;ax(326,Y(g.k[0])-11,g.k[1])}
+f.forEach((p,i)=>o+=path(p,`stroke="${["var(--main)","#2f6fd6","#a23fb5","#d0342c"][(g.col?g.col[i]:i)%4]}" stroke-width="3"`));if(g.k){o+=`<path d="M20 ${Y(g.k[0])}H340" stroke="#d9772b" stroke-width="2"/>`;ax(g.kx||326,Y(g.k[0])-11,g.k[1])}
 for(const [x,t,y] of (g.xl||[])){const a=X(x),z=Y(0),up=y<0;o+=`<path d="M${a} ${z}V${Y(y)}" stroke="var(--sub)" stroke-dasharray="4 3"/><path d="M${a} ${z-4}v8" stroke="var(--ink)"/>`;L+=`<span class="lb" style="left:${a/3.6}%;top:${z/2.5}%;transform:translate(-50%,${up?"calc(-100% - 6px)":"6px"})">${katex.renderToString(t)}</span>`}
 g.pt.forEach(([x,y,t,open],i)=>{const a=X(x),b=Y(y),end=a>270?"end":a<90?"start":"middle";o+=`<path d="M${a} ${Y(0)}V${b}" stroke="var(--sub)" stroke-dasharray="4 3"/><circle cx="${a}" cy="${b}" r="4" stroke="var(--main)" stroke-width="2" fill="${open?"var(--card)":"var(--main)"}"/>`;if(t&&Math.abs(y)>1e-9&&!/f\(|[=,]/.test(t)){const z=Y(0);o+=`<path d="M${a} ${z-4}v8" stroke="var(--ink)"/>`;L+=`<span class="lb" style="left:${a/3.6}%;top:${z/2.5}%;transform:translate(-50%,${y<0?"calc(-100% - 6px)":"6px"})">${katex.renderToString(t,{throwOnError:false})}</span>`}else if(t)L+=`<span class="lb" style="left:${a/3.6}%;top:${b/2.5}%;transform:translate(${x===0?"calc(-100% - 8px),-50%":(a>270?"-90%":a<90?"-10%":"-50%")+","+(y<=0?"8px":"calc(-100% - 6px)")})">${katex.renderToString(t,{throwOnError:false})}</span>`});
 return `<div class="gw">${o}</svg>${L}</div>`}
@@ -3001,7 +3010,9 @@ let l="";for(const n in pos)l+=L(X(pos[n]),Y+(lab[n].includes("frac")?23:15),lab
 return`<div class="gw nl"><svg viewBox="0 0 340 ${H2}" width="100%">${o}${dots}</svg>${l}</div>${Object.keys(mk).length?`<div style="text-align:center;font-size:15px;color:#d0342c;margin:0 0 6px">${Object.values(mk).includes("+")?"● 들어가야 하는 수":""}${Object.values(mk).includes("+")&&Object.values(mk).includes("-")?"　　":""}${Object.values(mk).includes("-")?"○ 들어가면 안 되는 수":""}</div>`:""}`}
 function pfig(spec){const S={u:[30,-1],u0:[46,-1],u2:[62,-1],d:[62,1],d0:[46,1],d2:[30,1]};
 return'<div style="display:flex;justify-content:center;gap:18px;margin:6px 0">'+spec.split(";").map(it=>{const i=it.indexOf(":"),k=it.slice(0,i),cap=it.slice(i+1),[vy,d]=S[k];let p="";for(let j=-20;j<=20;j++){const t=j/20;p+=(j>-20?"L":"M")+(60+t*34).toFixed(1)+" "+(vy+d*28*t*t).toFixed(1)}
-return'<div style="text-align:center"><svg viewBox="'+(d>0?"0 24 120 70":"0 0 120 68")+'" width="104" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 46H110" stroke="var(--sub)" fill="none"/><path d="M116 46l-8 -3.5v7z" fill="var(--sub)"/><path d="'+p+'" stroke="#2f6fd6" stroke-width="2.5" fill="none"/>'+(k.endsWith("0")?'<circle cx="60" cy="46" r="3.6" fill="#d0342c"/>':"")+'<text x="108" y="38" font-size="13" font-style="italic" fill="var(--sub)" font-family="KaTeX_Main,serif">x</text></svg><div>'+cap+'</div></div>'}).join("")+'</div>'}
+return'<div style="text-align:center"><svg viewBox="'+(d>0?"0 24 120 70":"0 0 120 68")+'" width="104" aria-hidden="true" style="display:block;margin:0 auto"><path d="M4 46H110" stroke="var(--sub)" fill="none"/><path d="M116 46l-8 -3.5v7z" fill="var(--sub)"/><path d="'+p+'" stroke="#2f6fd6" stroke-width="2.5" fill="none"/>'+(k.endsWith("0")?'<circle cx="60" cy="46" r="3.6" fill="#d0342c"/>':"")+'<text x="108" y="38" font-size="13" font-style="italic" fill="var(--sub)" font-family="KaTeX_Main,serif">x</text></svg><div style="font-size:12px">'+cap+'</div></div>'}).join("")+'</div>'}
+function sfig(spec){const it=spec.split(";"),cup=(i)=>{const f=i==it.length-1?"#4f9bdc":"#8ec5f0";return'<svg viewBox="0 0 64 72" width="52" aria-hidden="true" style="display:block;margin:0 auto"><path d="M10.7 26L53.3 26L48 66H16Z" fill="'+f+'" fill-opacity=".7"/><path d="M8 6L16 66H48L56 6" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-linejoin="round"/></svg>'};
+return'<div style="display:flex;justify-content:center;align-items:flex-start;gap:6px;margin:8px 0">'+it.map((t,i)=>{const[a,b]=t.split("|");return(i?'<div style="font-size:22px;margin-top:22px">'+(i==it.length-1?"=":"+")+'</div>':"")+'<div style="text-align:center;font-size:12px;line-height:1.5">'+cup(i)+'<div>'+a+'</div><div>'+b+'</div></div>'}).join("")+'</div>'}
 function cfig(spec){const[u,per,v,e0]=spec.split("|"),e=+e0,rows=["f","f","d","f","m"];if(e>2)rows.push("e","d","e");else for(let i=0;i<e;i++)rows.push("e");
 const st=34,H=rows.length*st+14;let o="",l="";const L=(x,y,t)=>l+=`<span class="lb" style="left:${x/3.6}%;top:${y/H*100}%;transform:translate(-50%,-50%);background:none;text-align:center">${t}</span>`;
 const br=(x0,i0,i1,s)=>`<path d="M${x0} ${10+i0*st}h${6*s}V${10+i1*st+26}h${-6*s}" fill="none" stroke="var(--ink)" stroke-width="1.6"/>`,mid=(i0,i1)=>(10+i0*st+10+i1*st+26)/2;
@@ -3009,7 +3020,7 @@ rows.forEach((r,i)=>{const y=10+i*st;if(r==="d"){L(155,y+13,"⋮");return}o+=`<r
 const n=rows.length-1;o+=br(86,0,n,-1)+br(222,0,3,1)+br(222,5,n,1);
 L(40,mid(0,n),`${u}<br>$${v}$개`);L(300,mid(0,3),`$(${v}-${e+1})$개는<br>$${per}$명씩 가득`);L(300,mid(4,4),`마지막 ${u}`);L(300,mid(5,n),`빈 ${u}<br>$${e}$개`);
 return`<div class="gw" style="max-width:360px"><svg viewBox="0 0 360 ${H}" aria-hidden="true" style="width:100%;display:block">${o}</svg>${l}</div>`}
-function box(title,color,text,g,F){const T=[];text=text.replace(/@N«([^»]*)»/g,(m,b)=>"@T"+(T.push(nline(b))-1)+"@").replace(/@P«([^»]*)»/g,(m,b)=>"@T"+(T.push(pfig(b))-1)+"@").replace(/@C«([^»]*)»/g,(m,b)=>"@T"+(T.push(cfig(b))-1)+"@");text=text.replace(/\$\$\\begin\{array\}\{r\|r+\}([\s\S]*?)\\end\{array\}\$\$/g,(m,b)=>"@T"+(T.push(syn(b))-1)+"@").replace(/\n*(@T\d+@)\n*/g,"$1");const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
+function box(title,color,text,g,F){const T=[];text=text.replace(/@N«([^»]*)»/g,(m,b)=>"@T"+(T.push(nline(b))-1)+"@").replace(/@P«([^»]*)»/g,(m,b)=>"@T"+(T.push(pfig(b))-1)+"@").replace(/@C«([^»]*)»/g,(m,b)=>"@T"+(T.push(cfig(b))-1)+"@").replace(/@S«([^»]*)»/g,(m,b)=>"@T"+(T.push(sfig(b))-1)+"@");text=text.replace(/\$\$\\begin\{array\}\{r\|r+\}([\s\S]*?)\\end\{array\}\$\$/g,(m,b)=>"@T"+(T.push(syn(b))-1)+"@").replace(/\n*(@T\d+@)\n*/g,"$1");const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
 let gi=0;d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").replace(/\*\*(.+?)\*\*/g,"\u0001$1\u0002").split("$").map((t,i)=>i%2?t:t.replace(/\*\*(.+?)\*\*/g,'<span class="em">$1</span>').replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/[ \t]*→[ \t]*/g," →\u00a0")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace(/@G/g,()=>g?graph([].concat(g)[gi++]):"").replace("@F",F?fig(F):"").replace(/\u0001/g,'<span class="em">').replace(/\u0002/g,"</span>");
 d.innerHTML=d.innerHTML.replace(/@T(\d+)@/g,(m,i)=>T[i]);$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});glue(d);fit(d);so(d);document.fonts&&document.fonts.ready.then(()=>{fit(d);so(d)})}
 let cur=null;
