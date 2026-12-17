@@ -54,9 +54,11 @@ svg[role=img]{display:block;width:100%;max-width:360px;margin:6px auto;fill:var(
 #nav button.v{position:relative}#nav button.v::before{content:"★";position:absolute;top:1px;left:5px;font-size:10px;line-height:1;color:#e0a100}#nav button.v[aria-pressed=true]::before{color:var(--bg)}
 .vd iframe{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:8px;margin:6px 0 2px}.vd button{width:100%;margin:6px 0 2px}.vd a{font-size:13px;color:var(--main)}.cvd summary{cursor:pointer;padding:10px 0;font-weight:700;color:var(--main)}.cvh{margin:14px 0 4px;font-weight:700}
 .vd{display:flow-root}.vd button.fold{float:right;width:auto;min-height:0;margin:0;padding:3px 10px;font-size:12px}
+.sl{max-width:360px;margin:12px auto;text-align:center;border-top:1px dashed var(--line);padding-top:8px}.sl .st{line-height:1.6}.sl .ends{display:flex;justify-content:space-between;font-size:12px;color:var(--sub);line-height:1.4}.sl input{width:100%;height:36px;accent-color:#d0342c}.sl button{width:100%;font-size:16px}
+#nav button.an{position:relative}#nav button.an::after{content:"★";position:absolute;top:1px;left:5px;font-size:10px;line-height:1;color:#8b3fd9}#nav button.v.an::after{left:16px}#nav button.an[aria-pressed=true]::after{color:#e9d2ff}
 </style></head><body><main>
 <header><img class="ch" src="iseul-character.png" alt="이슬샘"><span class="tag">학림수학</span><h1>수학은 이슬샘~!</h1><div class="sub">이슬샘 문제 해설집<br>(A반 공수1 정규수업)</div><span class="chip">문제풀이&amp;강의영상</span></header>
-<section id="gate" hidden></section><div id="app" hidden><div id="who"></div><nav id="unit"></nav><script src="/hae-x7k2q/units.js"></script><p class="intro">이 페이지는 이슬샘 수업을 듣는 친구들을 위해 만들었어요.<br>개념이 헷갈리면 <b>개념영상</b> 🎬 부터 보고 오세요!<br><b>해설부터 보면 내 실력이 안 늘어요!</b><br>끝까지 고민해 보고, 꼭 막힐 때만<br><b>힌트 → 이렇게 풀자 → 전체 해설</b> 순서로 열어 보세요.😊<br><b>🔒 외부 공유 금지!</b> 우리 반 친구들만 봐요.</p><p class="guide"><span style="color:#e0a100">★</span> 표시 문제는 <b>영상 풀이</b>가 있어요.</p><p class="guide"><b>①</b> 문제 번호 선택 → <b>②</b> 힌트 보기 → <b>③</b> 이렇게 풀자 →<br><b>④</b> 스스로 풀고 전체 해설로 확인</p>
+<section id="gate" hidden></section><div id="app" hidden><div id="who"></div><nav id="unit"></nav><script src="/hae-x7k2q/units.js"></script><p class="intro">이 페이지는 이슬샘 수업을 듣는 친구들을 위해 만들었어요.<br>개념이 헷갈리면 <b>개념영상</b> 🎬 부터 보고 오세요!<br><b>해설부터 보면 내 실력이 안 늘어요!</b><br>끝까지 고민해 보고, 꼭 막힐 때만<br><b>힌트 → 이렇게 풀자 → 전체 해설</b> 순서로 열어 보세요.😊<br><b>🔒 외부 공유 금지!</b> 우리 반 친구들만 봐요.</p><p class="guide"><span style="color:#e0a100">★</span> 표시 문제는 <b>영상 풀이</b>가 있어요.<br><span style="color:#8b3fd9">★</span> 표시 문제는 <b>움직이는 그래프</b>가 있어요.</p><p class="guide"><b>①</b> 문제 번호 선택 → <b>②</b> 힌트 보기 → <b>③</b> 이렇게 풀자 →<br><b>④</b> 스스로 풀고 전체 해설로 확인</p>
 <div id="cv"></div><div id="nav"><div id="out"></div></div>
 <footer>학림수학 김이슬T · 010-3399-3825</footer></div><iframe name="hf" hidden></iframe>
 </main>
@@ -2662,7 +2664,8 @@ $$t-2<x<t+2$$
 겹치려면
 $$t-2<-5\ \text{또는}\ t+2>2$$
 $$t<-3\ \text{또는}\ t>0$$`,
-c:r`$t=0$: $-2<x<2$ 는 안 겹침`,k:r`경계에서 등호가 되는지 확인`,a:r`③ $t<-3$ 또는 $t>0$`},
+c:r`$t=0$: $-2<x<2$ 는 안 겹침`,sl:c=>mover(c,S593),
+k:r`경계에서 등호가 되는지 확인`,a:r`③ $t<-3$ 또는 $t>0$`},
 594:{h:r`$x^2+(2-a)x-2a=(x+2)(x-a)$`,
 p:r`$\begin{cases}x^2-3x-4\le0\\x^2+(2-a)x-2a\le0\end{cases}$ 의 정수 해가 $3$개
 구하는 것: $a$ 의 범위`,
@@ -3055,6 +3058,34 @@ rows.forEach((r,i)=>{const y=10+i*st;if(r==="d"){L(155,y+13,"⋮");return}o+=`<r
 const n=rows.length-1;o+=br(86,0,n,-1)+br(222,0,3,1)+br(222,5,n,1);
 L(40,mid(0,n),`${u}<br>$${v}$개`);L(300,mid(0,3),`$(${v}-${e+1})$개는<br>$${per}$명씩 가득`);L(300,mid(4,4),`마지막 ${u}`);L(300,mid(5,n),`빈 ${u}<br>$${e}$개`);
 return`<div class="gw" style="max-width:360px"><svg viewBox="0 0 360 ${H}" aria-hidden="true" style="width:100%;display:block">${o}</svg>${l}</div>`}
+/* 값을 움직여 그림이 바뀌는 슬라이더 */
+function frac(a){let n=Math.round(a*16),m=16;while(n%2==0&&m>1){n/=2;m/=2}return katex.renderToString(m>1?(n<0?"-":"")+"\\dfrac{"+Math.abs(n)+"}{"+m+"}":String(n))}
+function mover(card,o){const d=document.createElement("div");d.className="sl";
+d.innerHTML='<div>👆 <b>'+o.v+'를 움직여 보세요</b></div><div class="st" aria-live="polite"></div><svg viewBox="0 0 360 '+o.H+'" role="img" aria-label="움직이는 그림"></svg><div class="ends"><span>← '+o.v+' 작아짐</span><span>'+o.v+' 커짐 →</span></div><input type="range" min="'+o.min+'" max="'+o.max+'" step="'+o.step+'" value="'+o.start+'" aria-label="'+o.v+'"><button type="button">▶ 자동재생</button>';
+const q=e=>d.querySelector(e),st=q(".st"),sv=q("svg"),rg=q("input"),bt=q("button");
+function draw(){const r=o.draw(+rg.value);sv.innerHTML=r.svg;st.innerHTML=r.text}
+let t=null;
+const stop=()=>{clearTimeout(t);t=null;bt.textContent="▶ 자동재생"};
+function step(){if(!d.isConnected)return stop();rg.value=+rg.value+o.step;draw();const a=+rg.value;
+if(a>=o.max)return stop();t=setTimeout(step,o.stops.includes(a)?1600:260)}
+bt.onclick=()=>{if(t)return stop();if(+rg.value>=o.max||+rg.value==o.start)rg.value=o.min;draw();bt.textContent="⏸ 멈춤";t=setTimeout(step,700)};
+rg.oninput=()=>{stop();draw()};draw();
+const g=card.querySelector(".gw");g?g.after(d):card.append(d)}
+const RED=s=>'<b style="color:#d0342c">'+s+'</b>';
+function plane(x0,x1,y0,y1,H){const X=x=>10+(x-x0)/(x1-x0)*340,Y=y=>H-10-(y-y0)/(y1-y0)*(H-20);
+return{X,Y,axes:'<path d="M6 '+Y(0)+'H354M'+X(0)+' 8V'+(H-6)+'" stroke="var(--sub)" fill="none"/><path d="M359 '+Y(0)+'l-10 -4v8zM'+X(0)+' 2l-4 10h8z" fill="var(--sub)"/><text x="'+(X(0)-13)+'" y="'+(Y(0)+16)+'">O</text><text x="348" y="'+(Y(0)-8)+'">x</text><text x="'+(X(0)+8)+'" y="14">y</text>',
+path(f,a,b,st){const p=[];for(let i=0;i<=80;i++){const x=a+(b-a)*i/80;p.push(X(x)+" "+Y(f(x)))}return '<path d="M'+p.join("L")+'" fill="none" '+st+'/>'},
+dot(x,y,c){return '<circle cx="'+X(x)+'" cy="'+Y(y)+'" r="5" fill="'+c+'" stroke="#fff" stroke-width="1.5"/>'},
+tx(x,y,t,dx=0,dy=0){return '<text x="'+(X(x)+dx)+'" y="'+(Y(y)+dy)+'" text-anchor="middle">'+t+'</text>'}}}
+/* 593번: 구간 t-2<x<t+2 */
+const S593={v:"t",H:130,min:-7,max:4,step:.25,start:-1,stops:[-3,0],draw(t){const X=x=>20+(x+10)/17*320,A=t-2,B=t+2;
+let s='<path d="M6 100H350" stroke="var(--sub)"/><path d="M359 100l-10 -4v8z" fill="var(--sub)"/><text x="350" y="120">x</text>';
+for(const [a,b] of [[A,Math.min(B,-5)],[Math.max(A,2),B]])if(b>a+1e-9)s+='<rect x="'+X(a)+'" y="30" width="'+(X(b)-X(a))+'" height="70" fill="#d0342c" opacity=".3"/>';
+s+='<path d="M8 62H'+X(-5)+'V100M352 62H'+X(2)+'V100" stroke="var(--main)" stroke-width="3" fill="none"/>';
+for(const x of [-5,2])s+='<circle cx="'+X(x)+'" cy="62" r="4.5" fill="var(--main)"/><text x="'+X(x)+'" y="118" text-anchor="middle">'+x+'</text>';
+s+='<path d="M'+X(A)+' 100V36H'+X(B)+'V100" stroke="#2747c9" stroke-width="3" fill="none"/>';
+for(const [x,l] of [[A,"t-2"],[B,"t+2"]])s+='<circle cx="'+X(x)+'" cy="36" r="4.5" fill="var(--card)" stroke="#2747c9" stroke-width="2"/><text x="'+X(x)+'" y="24" text-anchor="middle">'+l+'</text>';
+const ok=A< -5||B>2;return{svg:s,text:"t = "+frac(t)+"<br>"+(ok?RED("해가 있어요 (겹침)"):"<b>해가 없어요</b>")}}};
 function box(title,color,text,g,F){const T=[];text=text.replace(/@N«([^»]*)»/g,(m,b)=>"@T"+(T.push(nline(b))-1)+"@").replace(/@P«([^»]*)»/g,(m,b)=>"@T"+(T.push(pfig(b))-1)+"@").replace(/@C«([^»]*)»/g,(m,b)=>"@T"+(T.push(cfig(b))-1)+"@").replace(/@S«([^»]*)»/g,(m,b)=>"@T"+(T.push(sfig(b))-1)+"@");text=text.replace(/\$\$\\begin\{array\}\{r\|r+\}([\s\S]*?)\\end\{array\}\$\$/g,(m,b)=>"@T"+(T.push(syn(b))-1)+"@").replace(/\n*(@T\d+@)\n*/g,"$1");const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
 let gi=0;d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").replace(/\*\*(.+?)\*\*/g,"\u0001$1\u0002").split("$").map((t,i)=>i%2?t:t.replace(/\*\*(.+?)\*\*/g,'<span class="em">$1</span>').replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/[ \t]*→[ \t]*/g," →\u00a0")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace(/@G/g,()=>g?graph([].concat(g)[gi++]):"").replace("@F",F?fig(F):"").replace(/\u0001/g,'<span class="em">').replace(/\u0002/g,"</span>");
 d.innerHTML=d.innerHTML.replace(/@T(\d+)@/g,(m,i)=>T[i]);$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});glue(d);fit(d);so(d);document.fonts&&document.fonts.ready.then(()=>{fit(d);so(d)})}
@@ -3070,7 +3101,7 @@ let vd;const up=()=>{if(vd)while(vd.nextSibling)$("out").insertBefore(vd.nextSib
 const nx=(label,fn)=>{const b=document.createElement("button");b.id="full";b.textContent=label;b.onclick=()=>{b.remove();fn()};$("out").append(b)};
 nx("❓ 힌트 보기",()=>{log("힌트_"+sec(),n);box("❓ 힌트","#c99520",q.h);
 nx("👉 이렇게 풀자 보기",()=>{log("이렇게풀자_"+sec(),n);box("📖 문제 읽기","#6b7f99",q.p.split("$").map((t,i)=>i%2?t:t.replace(/,[ \t]*/g,"\n")).join("$"));box("👉 이렇게 풀자","#3b82c4",q.d.replace(/\s*(\(\d\))\s*(?=①)/g,"\n$1\n").replace(/\s*([①②③])/g,"\n$1").trim());
-nx("📖 전체 해설 보기",()=>{log("전체풀이_"+sec(),n);box("✏️ 이슬샘 풀이","#3f9a63",br(q.s),q.g,q.f);q.c&&box("⚠️ 여기 조심!","#d9772b",br(q.c));box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",br(q.k));box("✅ 정답","#cc5a52",q.a);fb(n)});up()});up()});vd=video(n)}
-for(const n in Q){const b=document.createElement("button");b.textContent=n;if(V[n]){b.className="v";b.title="영상 풀이 있음"}b.onclick=()=>{if(cur==n){cur=null;$("out").textContent="";b.setAttribute("aria-pressed",false)}else show(n)};$("nav").insertBefore(b,$("out"))}
+nx("📖 전체 해설 보기",()=>{log("전체풀이_"+sec(),n);box("✏️ 이슬샘 풀이","#3f9a63",br(q.s),q.g,q.f);q.sl&&q.sl($("out").lastChild);q.c&&box("⚠️ 여기 조심!","#d9772b",br(q.c));box("💡 핵심 <span class=\"pt\">POINT</span>","#c99520",br(q.k));box("✅ 정답","#cc5a52",q.a);fb(n)});up()});up()});vd=video(n)}
+for(const n in Q){const b=document.createElement("button");b.textContent=n;if(V[n]){b.className="v";b.title="영상 풀이 있음"}if(Q[n].sl){b.classList.add("an");b.title=(b.title?b.title+", ":"")+"움직이는 그래프 있음"}b.onclick=()=>{if(cur==n){cur=null;$("out").textContent="";b.setAttribute("aria-pressed",false)}else show(n)};$("nav").insertBefore(b,$("out"))}
 document.fonts.load("19px Nalgae","가").finally(()=>{try{me=JSON.parse(localStorage.getItem("iseul_code_a")||"null")}catch(e){me=null}me&&me.n&&Object.values(CODES).includes(me.c)?start():gate()});
 </script></body></html>
