@@ -2658,13 +2658,13 @@ $$x\le-5\ \text{또는}\ x\ge2$$
 ⅱ) $|x-t|<2$ 에서
 $$t-2<x<t+2$$
 ① 왼쪽에서 겹칠 때 $t-2<-5$
-@N«x|(-inf~-5]U[2~inf);(-6:t-2~-2:t+2)»
+@G
 ② 오른쪽에서 겹칠 때 $t+2>2$
-@N«x|(-inf~-5]U[2~inf);(0:t-2~4:t+2)»
+@G
 겹치려면
 $$t-2<-5\ \text{또는}\ t+2>2$$
 $$t<-3\ \text{또는}\ t>0$$`,
-c:r`$t=0$: $-2<x<2$ 는 안 겹침`,sl:c=>mover(c,S593),
+c:r`$t=0$: $-2<x<2$ 는 안 겹침`,g:[still593(-4),still593(2)],sl:c=>mover(c,S593),
 k:r`경계에서 등호가 되는지 확인`,a:r`③ $t<-3$ 또는 $t>0$`},
 594:{h:r`$x^2+(2-a)x-2a=(x+2)(x-a)$`,
 p:r`$\begin{cases}x^2-3x-4\le0\\x^2+(2-a)x-2a\le0\end{cases}$ 의 정수 해가 $3$개
@@ -2961,7 +2961,7 @@ $("gp").oninput=e=>{e.target.value=e.target.value.toUpperCase().replace(/[^A-Z0-
 $("gp").onkeydown=e=>{if(e.key=="Enter")$("go").click()};
 $("go").onclick=async()=>{const k=$("gp").value,b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(k)),c=CODES[[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")];if(!c){$("ge").hidden=false;return}me={c,n:c=="선생님"?"김이슬":k,p:""};try{localStorage.setItem("iseul_code_a",JSON.stringify(me))}catch(e){}start()}}
 function start(){$("gate").hidden=true;$("app").hidden=false;const w=$("who");w.textContent="";const s=document.createElement("span");s.textContent="👤 "+me.c+" "+me.n+" · ";const a=document.createElement("a");a.textContent="바꾸기";a.onclick=()=>{me=null;try{localStorage.removeItem("iseul_code_a")}catch(e){}gate()};w.append(s,a);log("접속","-")}
-function graph(g){
+function graph(g){if(g.svg)return '<div class="gw">'+g.svg+"</div>";
 let ys=[0],xs=g.x;const f=g.c.map(c=>{const p=[];for(let i=0;i<=60;i++){const x=c[1]+(c[2]-c[1])*i/60;p.push([x,c[0](x)]);ys.push(c[0](x))}return p});
 if(g.dash)for(let i=0;i<=80;i++)ys.push(g.dash(xs[0]+(xs[1]-xs[0])*i/80));let lo=Math.min(...ys),hi=Math.max(...ys),m=(hi-lo)*.26;lo-=m;hi+=m;
 const X=x=>20+(x-xs[0])/(xs[1]-xs[0])*320,Y=y=>230-(y-lo)/(hi-lo)*220;
@@ -3086,6 +3086,7 @@ for(const x of [-5,2])s+='<circle cx="'+X(x)+'" cy="62" r="4.5" fill="var(--main
 s+='<path d="M'+X(A)+' 100V36H'+X(B)+'V100" stroke="#2747c9" stroke-width="3" fill="none"/>';
 for(const [x,l] of [[A,"t-2"],[B,"t+2"]])s+='<circle cx="'+X(x)+'" cy="36" r="4.5" fill="var(--card)" stroke="#2747c9" stroke-width="2"/><text x="'+X(x)+'" y="24" text-anchor="middle">'+l+'</text>';
 const ok=A< -5||B>2;return{svg:s,text:"t = "+frac(t)+"<br>"+(ok?RED("해가 있어요 (겹침)"):"<b>해가 없어요</b>")}}};
+function still593(t){return {get svg(){return '<svg viewBox="0 0 360 130" role="img" aria-label="수직선">'+S593.draw(t).svg+"</svg>"}}}
 function box(title,color,text,g,F){const T=[];text=text.replace(/@N«([^»]*)»/g,(m,b)=>"@T"+(T.push(nline(b))-1)+"@").replace(/@P«([^»]*)»/g,(m,b)=>"@T"+(T.push(pfig(b))-1)+"@").replace(/@C«([^»]*)»/g,(m,b)=>"@T"+(T.push(cfig(b))-1)+"@").replace(/@S«([^»]*)»/g,(m,b)=>"@T"+(T.push(sfig(b))-1)+"@");text=text.replace(/\$\$\\begin\{array\}\{r\|r+\}([\s\S]*?)\\end\{array\}\$\$/g,(m,b)=>"@T"+(T.push(syn(b))-1)+"@").replace(/\n*(@T\d+@)\n*/g,"$1");const d=document.createElement("div");d.className="s";d.style.setProperty("--k",color);
 let gi=0;d.innerHTML="<b>"+title+"</b><br>"+text.replace(/</g,"&lt;").replace(/\*\*(.+?)\*\*/g,"\u0001$1\u0002").split("$").map((t,i)=>i%2?t:t.replace(/\*\*(.+?)\*\*/g,'<span class="em">$1</span>').replace(/(?<![①②③④⑤ \t])[ \t]+(\(\d\))[ \t]+/g,"\n$1 ").replace(/[ \t]*→[ \t]*/g," →\u00a0")).join("$").split("@G").map(t=>t.trim().replace(/\n*(\$\$[^$]*\$\$)\n*/g,"$1").replace(/\n/g,"<br>")).join("@G").replace(/@G/g,()=>g?graph([].concat(g)[gi++]):"").replace("@F",F?fig(F):"").replace(/\u0001/g,'<span class="em">').replace(/\u0002/g,"</span>");
 d.innerHTML=d.innerHTML.replace(/@T(\d+)@/g,(m,i)=>T[i]);$("out").append(d);if(window.renderMathInElement)renderMathInElement(d,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false});glue(d);fit(d);so(d);document.fonts&&document.fonts.ready.then(()=>{fit(d);so(d)})}
